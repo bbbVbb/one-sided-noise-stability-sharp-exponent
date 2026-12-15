@@ -1,16 +1,16 @@
 # Which calculations support which claim?
 
-*Paths to scripts and evidence refer to the extracted [supplement](Cui-C9.4-supplement.zip).*
+*Paths to scripts and evidence refer to the extracted [supplement](Cui-C9.5-supplement.zip).*
 
 The pinning of the exponent is one direction. The exclusion of every other counterexample through that exponent is the other. A successful computation in the first direction supplies only the majority comparison used inside the second.
 
 ## How to read the registers
 
-[ROUTE.tsv](C9.4-ROUTE.tsv) lists all 285 identifiers, relative working directories, arguments, parent groups, roles and run evidence. Ordinals are one-based within a stage. Roles describe a sufficient choice of checks, without claiming that every row of a multi-purpose program is indispensable. Columns giving parents refer to the mathematical inequalities required when applying the result. They do not prescribe an execution order. A loader may successfully consume an old record before its parent has been established.
+[ROUTE.tsv](C9.5-ROUTE.tsv) lists all 285 identifiers, relative working directories, arguments, parent groups, roles and run evidence. Ordinals are one-based within a stage. Roles describe a sufficient choice of checks, without claiming that every row of a multi-purpose program is indispensable. Columns giving parents refer to the mathematical inequalities required when applying the result. They do not prescribe an execution order. A loader may successfully consume an old record before its parent has been established.
 
-[USE.tsv](C9.4-USE.tsv) distinguishes 116 selected points from 48 alternatives. Match the key to REPLAY.tsv (`indices/REPLAY.tsv`), then use its point_cwd and point_args relative to Critical9. The ordinal in USE is the runner ordinal. The order of rows in REPLAY can differ. Earlier Max points, parent slice rows and the anchor indices are distinct populations.
+[USE.tsv](C9.5-USE.tsv) distinguishes 116 selected points from 48 alternatives. Match the key to REPLAY.tsv (`indices/REPLAY.tsv`), then use its point_cwd and point_args relative to Critical9. The ordinal in USE is the runner ordinal. The order of rows in REPLAY can differ. Earlier Max points, parent slice rows and the anchor indices are distinct populations.
 
-[COVERAGE.tsv](C9.4-COVERAGE.tsv) gives the combined status of each identifier. The run columns in ROUTE and the compactRun column in USE describe the C9.3 record only. For the complete selected set use [COMPACT.tsv](C9.4-COMPACT.tsv). The status `selected-components` joins a compact traversal to the corresponding plane and ray calculation, the corrected spectral test and the transfer relevant to that point. Mixed joins can also read earlier numerical values.
+[COVERAGE.tsv](C9.5-COVERAGE.tsv) gives the combined status of each identifier. The run columns in ROUTE and the compactRun column in USE describe the C9.3 record only. For the complete selected set use [COMPACT.tsv](C9.5-COMPACT.tsv). The status `selected-components` joins a compact traversal to the corresponding plane and ray calculation, the corrected spectral test and the transfer relevant to that point. Mixed joins can also read earlier numerical values.
 
 ## A sufficient proof route
 
@@ -47,3 +47,7 @@ The Proof49Low parent (old 30) is used in the additional narrow branch of the mu
 Branches 33 has an older propagation that clamps a lower bound to zero. The current stationary route needs no such global sign. The imported local pricing functions are still used. Branches 21 evaluates the 22 middle boxes by another route. Quick 4, the additional audit stage, diagnostic samples, the second final cover and additional derivative checks serve as comparisons. Joins 1 and 4 have mixed scope. They check additional paths beyond the selected inequalities. For the selected integral route, use the 25 direct short costs and the higher-weight chains in checks/transfer.py. In C.3 and C.4 a weaker ceiling is sufficient. In H the actual rounded total is required. For each R9 key form the ceiling of the sum of the three costs only once.
 
 The Max runner has 20 entries including two below .750. The eight points for Appendix D include 504-7500. The second starting price also needs 511-7500. The Max interface, point spectral budgets and selected compact trees are different checks. Passing checks/receipts.py or checks/route.py verifies consistency of named evidence and geometry. Neither command proves a failed or omitted parent. For the exact replay commands use the stage maps in README and the accompanying run records.
+
+## Additional checks
+
+See `review/README.md` in the supplement for the 13 additional verifications, including `logic.py` for all 229 directed applications and `prove_prices.py` for the reduced finite and infinite spectra in C and D. The old strings `Y(.75)` and `imported Y bounds` in the strip program refer to the paper’s normalized mixed deficit Z. Section 8 explains the conversion and the preliminary 1,500 steps.

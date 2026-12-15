@@ -1,0 +1,729 @@
+--- a/Cui-Upper-C9.4.tex
++++ b/Cui-Upper-C9.5.tex
+@@ -30,7 +30,7 @@
+ \pagestyle{fancy}\fancyhf{}
+ \fancyhead[L]{\small\color{ink}\textsf{One-sided noise stability}}
+ \fancyhead[R]{\small\color{ink}Fangge Cui}
+-\fancyfoot[L]{\footnotesize\color{ink}Preprint \enspace / \enspace C9.4 \enspace / \enspace 16 December 2026}
++\fancyfoot[L]{\footnotesize\color{ink}Preprint \enspace / \enspace C9.5 \enspace / \enspace 16 December 2026}
+ \fancyfoot[R]{\small\thepage}
+ \renewcommand{\headrulewidth}{.3pt}
+ \setcounter{tocdepth}{1}
+@@ -40,7 +40,7 @@
+ \begin{document}
+ \thispagestyle{plain}
+ \begin{center}
+-{\footnotesize\color{accent}\textsf{Preprint \quad C9.4 \quad 16 December 2026}}\\[15pt]
++{\footnotesize\color{accent}\textsf{Preprint \quad C9.5 \quad 16 December 2026}}\\[15pt]
+ {\LARGE\bfseries\color{ink} The sharp upper exponent for one-sided\\[4pt]
+ noise stability on the Boolean cube}\\[12pt]
+ {\large Fangge Cui}
+@@ -53,11 +53,11 @@
+ same correlation at every larger real order. This proves the upper
+ bound $b_{\rm all}\le b_A$. For the converse we reduce a violation or an
+ additional equality to a nonpositive minimum of a single function.
+-The matching all-dimensional bound and the classification of maximizers
+-are conditional on the stated certificate inequalities. We give the
+-reductions and report the verification of all 116 selected compact
+-spatial trees, together with exact spectral tests and directed estimates.
+-Section~\ref{sec:record} specifies the scope of these checks.
++We exclude such a minimum by local inequalities, polynomial
++approximation and directed integral estimates. The resulting sharp
++bound holds in every finite dimension. We classify all maximizers.
++The computer-assisted proof uses the accompanying supplement, including
++the compact spatial tests for 116 selected points.
+ \end{abstract}
+ 
+ \section{The comparison and its endpoint}\label{sec:result}
+@@ -86,7 +86,7 @@
+ This assertion uses only Section~\ref{sec:contact}.
+ \end{obstruction}
+ 
+-\begin{theorem}[Matching bound and equality, conditional on the certificates]\label{thm:main}
++\begin{theorem}[Sharp bound and equality]\label{thm:main}
+ We have $b_{\rm all}=b_A$, with the endpoint attained. For $-1\le\rho\le1$ and $2\le b\le b_A$,
+ \begin{equation}\label{eq:main}
+  \E[(T_\rho f)^b]\ \le\ (p^b+q^b)/2 .
+@@ -96,17 +96,16 @@
+  \ind_{\{\epsilon_1 X_{i_1}+\epsilon_2 X_{i_2}+\epsilon_3 X_{i_3}>0\}},
+  \qquad i_1,i_2,i_3\ \text{distinct},\quad \epsilon_j\in\{-1,1\}.
+ \]
+-Unused coordinates are allowed. Here the hypotheses are the parent inequalities in
+-Appendices A--D, the point inequalities and derivative bounds in
+-Appendices E--G and the directed estimates for the stated covers.
+-Their scope is specified in Section~\ref{sec:record}.
++Unused coordinates are allowed.
+ \end{theorem}
+ 
+ The coordinate and majority examples attain their stated equalities
+ by direct evaluation. Excluding other maximizers at $b_A$ requires
+ the strict tests for a zero minimum as well as for a negative one.
+ For $2<b<b_A$ it suffices to establish endpoint nonnegativity.
+-The case $b=2$ is unconditional.
++The case $b=2$ follows directly from Parseval.
++Section~\ref{sec:record} identifies the finite calculations used
++in the converse. The accompanying supplement forms part of the proof.
+ 
+ \subsection*{Scope and related problems}
+ For integer $b$, conditionally independent copies of $X'$ given $X$ make $\E U^b$ the probability that all $b$ outputs equal one. Agreement on either bit gives $\E[U^b+(1-U)^b]$. This distinction connects Li and M\'edard~\cite{LM} with correlation distillation~\cite{MO}. See Yu~\cite{Phi,Local} for the convex functional and local optimality. The ten-copy obstruction by majority is discussed in~\cite{MO}. Barnes and \"Ozg\"ur~\cite[Section IV]{BO} study its real-order moment gap. Javanmard, Mirrokni and Woodruff~\cite[Figure 1]{JMW} give the upper bound $9.862$ for the symmetric crossing.
+@@ -119,7 +118,7 @@
+ 
+ Both fixed correlations differ from $a_*$. We locate the least crossing order over $0<a<1$ by proving positivity at $b_A$ away from a single tangency. In particular $K(b_A,a_0)>0$ by Proposition~\ref{prop:root}, so $b_A<\alpha_{\rm maj}$ by the fixed-correlation sign rule. Establishing the matching inequality for all functions and all correlations, including its equality cases, requires the rest of the proof. We give the reductions and certificate inputs here without assuming the higher-order comparisons just cited.
+ 
+-For the symmetric endpoint comparisons at $1/2$ and $9$ see~\cite{JMW}, and for the symmetric half order also~\cite{CWY}. A bound on the sum alone need not give the sharp bound on each summand. For $0<b<1$ the comparison reverses direction. The one-sided half-order problem asks for $\E\sqrt U\ge(\sqrt p+\sqrt q)/2$. See~\cite{Yu78,YuHalf,Ky}. No half-order estimate enters the theorem or follows by the interpolation used here. Section~\ref{sec:cor} derives a symmetric result for the upper range.
++For the symmetric endpoint comparisons at $1/2$ and $9$ see~\cite{JMW}, and for the symmetric half order also~\cite{CWY}. A bound on the sum alone need not give the sharp bound on each summand. For $0<b<1$ the corresponding question asks for the reversed comparison. The one-sided half-order problem asks for $\E\sqrt U\ge(\sqrt p+\sqrt q)/2$. See~\cite{Yu78,YuHalf,Ky}. No half-order estimate enters the theorem or follows by the interpolation used here. Section~\ref{sec:cor} derives a symmetric result for the upper range.
+ 
+ \subsection*{Reading the proof}
+ Sections~\ref{sec:contact}--\ref{sec:fixed} separate the obstruction and the reduction to a single function. Section~\ref{sec:ordinary} removes regions by pointwise comparison. Sections~\ref{sec:anchors}--\ref{sec:transfer} use the same minimum throughout the remaining region. The appendices give the analytic meaning of the certificate rows, including the inherited comparisons. Short names R9, R8, R7, R6 and R5 denote directories in the accompanying supplement, respectively the certificate root, its child \file{Critical8}, then the successive children \file{Order98Round7}, \file{Round6}, \file{Round5}. Paths identify checkable data or derivations within the supplement. A finite decimal in an inequality denotes the indicated rational number.
+@@ -290,7 +289,7 @@
+ \[
+  .619,\ .626,\ .630,\ .634,\ .637,\ .641,\ .645,\ .647,\ .649,\ .650 .
+ \]
+-For the candidates under consideration, \file{pair9/verify.py} checks 36 strips, 202 triangular leaves and 7000 steps, giving a lower bound $.000131743$ in \eqref{eq:triangle} throughout $[.56,.75]$. In particular it removes the ranges $m\in[.50,.55],\, w\le.619$ and $m\in[.55,.60],\,w\le.64$ by interpolation.
++For the candidates under consideration, \file{pair9/verify.py} checks 36 strips and 202 triangular leaves, with 1500 preliminary steps above $.75$ and 7000 steps on $[.56,.75]$, giving a lower bound $.000131743$ in \eqref{eq:triangle} throughout $[.56,.75]$. In particular it removes the ranges $m\in[.50,.55],\, w\le.619$ and $m\in[.55,.60],\,w\le.64$ by interpolation.
+ 
+ \subsection{The remaining closed rectangles}\label{sec:cells}
+ For $.49\le m\le.50$ the gap $.61<w<.619$ between two of the preceding tests is covered by the monotone comparison in \file{R8/loww8/freeze62}, valid for $.40\le m\le.50,\ .61\le w\le.62,\ s_3\le1.25,\ s_5\le1.675$. Both prefix conditions hold by \eqref{eq:prefix}. The extension from $.725$ to $.75$ uses monotonicity of this same representative. For $.52<m\le.55$ the head tests in $R_5/\file{cap/Middle}$ on $[.50,.53]$ and $[.53,.55]$ give $w<.6785$ and $w<.679$, respectively. With Certificate~\ref{cert:outer} this leaves the following cover. The two subdivisions in the last pair of rows are made at $.665$ independently of the cutoffs for smaller $m$.
+@@ -418,19 +417,27 @@
+ This contradicts \eqref{eq:anchor} for every $s$ in the interval. Split integrals at every correlation breakpoint and kernel sign change. Use the same exponential majorant on the \emph{whole} nonnegative polynomial factor. For $|z|\le1$ it suffices to take
+ \[
+  e^z\le\sum_{j=0}^{N-1}\frac{z^j}{j!}+3\frac{z^N}{N!}
+- \qquad (N=12\text{ or }20)
++ Replace just the parenthetical factor on line 421.
++ \qquad (N=12,14\text{ or }20)
+ \]
+ by Taylor's theorem with $N$ even. The integrated result is rational. On each weight interval test both ends and all internal knots, since a maximum of affine costs is convex on each piece. The choice of which radii to try carries no proof burden. Every chosen radius is separately checked.
+ 
++Insert after line 423.
++The one-sided and extended tests in the primary assembly take
++$N=20$ and $N=12$, respectively. The direct calculation in
++\file{checks/transfer.py} takes $N=14$ in both tests. All three choices
++bound the integrand because the remainder after degree $N-1$ is
++$e^\theta z^N/N!$ with $|\theta|\le1$, and each kernel has already
++been given its nonnegative sign on the integration piece.
++
+ The appendix table of intervals is transcribed from \file{latch.log}. The script \file{latch.py} reconstructs the six lists, including containment of each rectangle in the input labels and both directed costs. Each chain starts at $.56$, consecutive intervals meet, and the last reaches $.75$. The tightest junction is in row two, where $[.57606,.59533]$ meets $[.59508,.61229]$. The minimum overlap is $.00025$ and the minimum excess in \eqref{eq:strict} is at least $1165183\cdot10^{-12}$. It is an excess in a contradiction argument, with no implication of a uniform positive lower bound on the original moment gap.
+ 
+ \begin{proof}[Completion of Theorem~\ref{thm:main}]
+-An unlisted equality or a violation at $b_A$ would give \eqref{eq:min} on the fixed representative. The initial exclusions leave $.56<t<.90$. Pointwise positivity first removes $[.75,.90]$, supplying the right data for the subsequent ordinary comparisons. Those leave only the six rectangles. For any remaining $t$, one of the 46 intervals contradicts \eqref{eq:anchor} by \eqref{eq:strict}. This proves the endpoint assertion subject to the certificate obligations above. The sorting argument recovers the original equality classification. Equations~\eqref{eq:inter} and \eqref{eq:parseval} give strictness below the endpoint for every interior non-coordinate. Proposition~\ref{prop:root} proves attainability by majority at contact and failure at all higher real orders.
++An unlisted equality or a violation at $b_A$ would give \eqref{eq:min} on the fixed representative. The initial exclusions leave $.56<t<.90$. Pointwise positivity first removes $[.75,.90]$, supplying the right data for the subsequent ordinary comparisons. Those leave only the six rectangles. For any remaining $t$, one of the 46 intervals contradicts \eqref{eq:anchor} by \eqref{eq:strict}. This proves the endpoint assertion, including strictness for every unlisted case. The sorting argument recovers the original equality classification. Equations~\eqref{eq:inter} and \eqref{eq:parseval} give strictness below the endpoint for every interior non-coordinate. Proposition~\ref{prop:root} proves attainability by majority at contact and failure at all higher real orders.
+ \end{proof}
+ 
+ \section{Consequences}\label{sec:cor}
+-Both corollaries below assume the forward comparison and the
+-equality classification of Theorem~\ref{thm:main}.
++We apply both the inequality and the equality cases of Theorem~\ref{thm:main}.
+ 
+ \begin{corollary}[Complementary powers]
+ For $2\le b\le b_A$ one has $\E[U^b+(1-U)^b]\le p^b+q^b$, with exactly the same equality cases. Its upper endpoint is $b_A$ and its largest admissible integer order is nine.
+@@ -450,34 +457,100 @@
+ 
+ \clearpage
+ \section{Verification record and dependencies}\label{sec:record}
+-This is a candidate computer-assisted proof. Its mathematical inputs are the reductions here, the implementation of the finite inequalities, and the specified tables. In particular, the following uses of hypercontractivity are the classical Boolean-cube theorem~\cite{Bonami,OD}. For $1<u\le v$ and $0\le r\le\sqrt{(u-1)/(v-1)}$, we have $\|T_r h\|_v\le\|h\|_u$. The semigroup law follows by multiplying Walsh coefficients. The entropy estimate in Appendix~\ref{app:R7} follows by right differentiation at equality.
+-
+-\paragraph{Order of inference.}
+-The contact computation establishes the upper bound without any of
+-the lower-bound certificates. For the converse use the following
+-order. A reference to a calculation means that its inequalities must
+-hold on their stated parameter sets. The appearance of its name in
+-a ledger does not discharge that hypothesis.
++The proof uses the analytic reductions in this paper and finite computations on the tables in the supplement. In particular, the following uses of hypercontractivity are the classical Boolean-cube theorem~\cite{Bonami,OD}. For $1<u\le v$ and $0\le r\le\sqrt{(u-1)/(v-1)}$, we have $\|T_r h\|_v\le\|h\|_u$. The semigroup law follows by multiplying Walsh coefficients. The entropy estimate in Appendix~\ref{app:R7} follows by right differentiation at equality.
++
++\paragraph{Finite verification used in the proof.}
++We spell out how to reproduce the finite part of the argument. All
++paths refer to the accompanying supplement. The integer data are
++part of the proof. The command list specifies the loops, including
++the interval endpoints, degrees and stopping tests. For a direct
++calculation use the working directory and arguments for the indicated
++stage and ordinal in \file{indices/ROUTE.tsv}, with assertions enabled.
++The table in \file{DEPENDENCIES.md} selects the following uses.
+ \begin{enumerate}
+-\item Apply the gate, head, influence and outer comparisons of
+-Appendix A. On the fixed representative exclude stationary values by
+-Appendix B and the adjoining derivative test in Appendix A. The
+-seven low rows require their original spatial and spectral estimates.
+-\item Use Appendix C, including the 25 short tests, for the location of
+-the minimum. In particular $.56$ supplies no ordinary initial value.
+-The ordinary comparison on $[.75,.90]$ in Section~\ref{sec:ordinary}
+-and Appendix D comes before propagation from $.80$.
+-\item At $.80$ use $Z>-.018$ only after the preceding high comparison.
+-The other initial data for these strips come from the two repriced
+-Max inputs at $.75$. In the separate large-influence argument,
+-a barrier ending at $.77$ has an interior node at $.75$. Its last
+-height cannot be used at that node. Keep the actual endpoint heights
+-in rows two to four of the subdivision in Appendix A.
+-\item For each use of an anchor, including those in Appendix C, prove
+-the bounded and exterior spatial inequalities and the matching
+-spectral upper bound. Apply Appendix G throughout each integration
+-interval. Only then do the directed costs exclude the proposed minimum.
++\item Verify the contact of Section~\ref{sec:contact} by \texttt{quick} 3. For the ends and small weight use \texttt{old} 3--9. For the
++balls use \texttt{old} 11--14 and \texttt{branches} 1--13, including
++all consecutive price intervals in the five-bit outer calculation.
++The support estimates of Appendix A hold before maximizing over
++ordered lists. Consequently the resulting comparisons apply on the
++entire stated balls. Use \texttt{old} 15--23, 27--31, 46 and
++\texttt{branches} 14--20, 22--32 for the caps and large influence.
++Intersect the resulting constraints on the same sorted representative.
++\item For the stationary rows use \texttt{old} 31--33,
++\texttt{quick} 1 and \texttt{branches} 34--35. The lower and
++upper estimates of Appendix B are incompatible at the proposed
++stationary point. The last two-anchor test in Appendix A uses the
++\emph{negative} lower value $-.023$ at $.45$.
++For $[.90,.97]$ use \texttt{branches} 40 with the fixed coefficient
++$.61$. For the lower weights in Appendix C use \texttt{old} 31,
++34--45 and \texttt{branches} 36--38. Use \texttt{old} 28--29,
++\texttt{branches} 43--45, \texttt{joins} 2 and \texttt{quick} 2
++with the earlier anchors below. These tests give
++Certificate~\ref{cert:outer}. The lower end of the remaining range
++is a restriction on the minimum.
++\item For Appendix D use the original slice and Max parents in
++\texttt{old} 19, 24--26, 45 and \texttt{branches} 41--42, 46.
++Together with the higher-weight bounds of Appendix C, the comparisons in \texttt{ordinary} 1--2 give the
++right data used in \texttt{ordinary} 3 with \texttt{old} 28--29. Check the weight and
++density band before each use of a slice. There are 55 high
++comparison intervals and 590 slice-row uses. The resulting
++rectangles are those of Section~\ref{sec:cells}.
++\item Use \texttt{old} 1--2, 18 and the head and fourth-moment bounds above for the point estimates. For the anchors select exactly the keys with
++\texttt{selected}=1 in \file{indices/USE.tsv}.
++These comprise 57 keys for C.3, 25 for C.4 and 34 for Appendix H.
++For each key regenerate the support and the six exterior tests by
++\file{checks/fold.py}, traverse every initial box by
++\file{checks/leaves.py}, and use \file{checks/spectra.py} on the
++folded coefficients. The last check includes both limiting
++parities. Taking expectations of the spatial lower bound and
++subtracting the spectral upper bound gives the anchor inequality,
++in particular Certificate~\ref{cert:anchor} for the final 34 keys.
++No minimum of the approximating polynomial is assumed.
++\item Apply \texttt{curves} 1 and 6 and the additional polynomial
++test in C.3 on their stated domains. With the continuous bounds of
++Appendix G, \file{checks/transfer.py} gives the strict comparisons
++at the required radii. The $112$, $25$ and $92$ directed uses in
++C.3, C.4 and H have positive margins, including both ends of each
++closed interval. The six final chains use the actual cost $U_c$.
+ \end{enumerate}
++In particular the computations use all 211 entries marked
++\texttt{primary} in \file{indices/COVERAGE.tsv}, including the
++116 point entries. The two link checks in \texttt{branches} 13
++and 32 check connections between calculations. The two mixed
++assemblies in \texttt{joins} 1 and 4 include alternatives, and the
++selected estimates are tested separately as just described.
++
++The anchor and derivative calculations in the last two items are
++local inequalities for arbitrary functions satisfying the indicated
++bounds. They can therefore be used in the preceding items without
++assuming any of the exclusions they prove. The supplementary
++\file{review/README.md} describes further rational checks, including
++a reconstruction of all 229 transfers. The counts below distinguish
++the full traversals from the additional checks.
++
++\paragraph{Reading the starting values.}
++Keep $Y=512\Delta_{b_A}$ and $Z=2G/(5q^{10})$ distinct.
++In the output of \file{pair9/verify.py}, the strings
++\texttt{imported Y bounds} and \texttt{Y(.75)} refer to $Z$.
++Indeed $D_0=256q^{10}Z$, so a lower bound $h$ for $D_0-B$ at
++$.75$ gives $(h+B(.75))/(256(7/8)^{10})$ for $Z(.75)$.
++Six strips start at $.75$, three from each of the two lift bounds.
++The other thirty first use the ordinary high-correlation comparison on
++the same representative. At $.80$ this gives
++$\Delta_{9.8},\Delta_9\ge0$ by interpolation, hence $Z>-.018$.
++Those strips each take 50 preliminary steps to $.75$ in the 630 table.
++The reported $7{,}000$ steps count only the subsequent comparisons on
++$[.56,.75]$ across all 36 strips.
++
++The same convention applies to \texttt{Y gap} in
++\file{pairref/mid\_low.py} and \texttt{nonnegative Y} in
++\file{pairmid8/Upper/check.py} under $R_8$.
++The first is the clearance of a lower barrier for $Z$ over its
++power threshold. The second requires the sign of $G$ at $.75$ and
++$.99$, since $G=(5/2)q^{10}Z$. These signs come respectively from
++the middle comparison and the tenth-moment comparison followed by
++interpolation to nine. Neither argument assumes the conclusion of
++Theorem~\ref{thm:main}.
+ 
+ \paragraph{Inherited tree calculations.}
+ In the C9.2 record, for each indexed anchor a run of the original point program from the integer input reconstructed the spatial tree and the rounded costs. The partition counts, fingerprints and prices agreed with the journals. The first line includes alternative joins. The counts exclude calculations outside these two indices.
+@@ -506,9 +579,9 @@
+ $-p_{50}ea^3$. Charging only $|L|/4$ for $Lyz$ would omit the second
+ term. The calculation retains both contributions on all six branches.
+ 
+-\paragraph{Scope of the computations in C9.4.}
++\paragraph{Scope of the recorded computations.}
+ The supplement lists the original 285 command identifiers in
+-\file{indices/ROUTE.tsv}. The new \file{indices/COVERAGE.tsv} separates
++\file{indices/ROUTE.tsv}. The file \file{indices/COVERAGE.tsv} separates
+ 71 direct runs recorded in C9.3 from 32 further direct runs on the
+ same inputs. One five-bit calculation was run in five batches. The
+ remaining entries comprise 116 selected point commands checked by
+@@ -563,10 +636,9 @@
+ For the final 46 pairs of directed estimates use the total cost rounded
+ up once at each anchor. The least slack is at least
+ $1{,}165{,}183\cdot10^{-12}$. Substitution of the acceptance ceiling
+-would lose strictness in 84 of the 92 directions. The checks described below evaluate specific
+-inequalities. Their applicability over the stated ranges and the
+-remaining parent implications are hypotheses of
+-Theorem~\ref{thm:main} and its corollaries.
++would lose strictness in 84 of the 92 directions. Each direction
++uses its own weight range, sign and error allowance. These bounds
++exclude a zero minimum as well as a negative one.
+ 
+ \paragraph{An inherited label change.}
+ In \file{pair8/Proof/low49.py},
+@@ -667,8 +739,8 @@
+ \(R_7=R_8/\texttt{Order98Round7}\),
+ \(R_6=R_7/\texttt{Round6}\) and \(R_5=R_6/\texttt{Round5}\).
+ Unprefixed paths here start at \(R_8\). The numerical inequalities below
+-are finite certificate obligations. The accompanying derivations, tables
+-and checkers supply the detailed row inequalities. We give the reductions
++are obtained by finite calculations. The derivations, tables
++and checkers specify the individual rows. We give the reductions
+ and the joins, including which quantity is differentiated at each join.
+ 
+ \subsection{Changing the weight of the ninth moment}
+@@ -799,6 +871,45 @@
+ tables give \(256\Delta_{10}\ge.001\) wherever \(\Delta_{10}'\ge0\)
+ and \(w\le.75\). A minimum on this interval has the required sign at
+ the left end or in the interior. The right end has just been handled.
++
++\paragraph{Uniformity of the adjacent-level bound.}
++For the basic antipodal identities use
++$R_5$/\texttt{out/G/Rows.md}, Sections 4--7, changing the objective and
++its differentiated row together. In the seven additional rows of
++$R_5$/\texttt{upper/Upper/Upper.md}, the level-one edge cancels against
++the $L^2g_2$ term. Put $x_n=\|g_n\|_2$. Cauchy--Schwarz over the
++$n+1$ deletions of an output set gives
++$|\E Lg_ng_{n+1}|\le\sqrt{(n+1)W}\,x_nx_{n+1}$.
++At any control the signs on the adjacent entries may be realized
++by successive sign choices along the chain. Since
++$\sum x_n^2=1$, an operator bound suffices. This also applies to
++signed Bernstein controls by first representing the actual signed
++matrix as a convex combination and then taking quadratic forms.
++
++Here is a direct error check for \texttt{adjacent.py}.
++In local time $t\in[0,1]$, all coefficients of
++$(l+(h-l)t)^j$ are nonnegative. Truncation and flooring retain
++coefficientwise lower bounds. An upper rounding of $h^j$ minus
++their sum bounds all lost mass. Multiplication by a signed
++polynomial costs at most this loss times its absolute coefficient
++sum. For $k\ge K\ge4$ the condition $(K+1)^2h\le K^2$ makes
++$k^ih^k$ nonincreasing for $0\le i\le2$.
++The off-diagonal estimate uses
++$\sqrt{(k+1)W}\le k+1$ before division by two, so the omitted
++edge can be bounded using $(k+1)(A+kB)h^k$ and the corresponding
++term in $h^{2k}$. Include the edge between the retained part and
++the tail. If $g_d,g_e$ are the maximum diagonal and doubled-edge
++errors in common units, the total error is at most $g_d+g_e$,
++since $2|x_nx_{n+1}|\le x_n^2+x_{n+1}^2$.
++Retain both constant parity bounds in the tail. For each finite
++control round the diagonal and squared off-diagonal entries up
++in units $10^{-18}$ and $10^{-36}$ respectively. With proposed
++upper bound $T$, start at $T-d_1$ and successively take
++$T-d_{i+1}-\lceil e_i^2/p_i\rceil$ in integer units.
++Each accepted pivot $p_i$ is a lower bound on the actual pivot
++by induction. Strict positivity before the last pivot and
++nonnegativity of the last give the required quadratic form bound.
++The error $g_d+g_e$ is added after the test.
+ 
+ \paragraph{Small \(w\).}
+ For \(w\le.44\), \(m\le\sqrt{.44}<.72\).
+@@ -1022,6 +1133,138 @@
+ The 3 and 36 intervals of \texttt{weighted8/joint8.py} and \texttt{weighted8/close8.py}
+ test degree-50 Bernstein coefficients with this rule.
+ 
++\paragraph{The two outer support tables.}
++Here are direct checks of the interpolation and discrete maxima
++for \file{major8/freeze/check8.py} and \file{five8/outer.py}.
++Write $A_i$ for the posterior at core weight $i$ and $h=3,5$.
++For $i<h/2$, summing $K_{xy}$ gives the following Bernstein
++coefficients of $-2^h A_i'(a)$ in $a^2$ on $[0,1]$, in order of $i$.
++\[
++\begin{array}{c|ccc}
++h=3&(6,0)&(2,8)&\\
++h=5&(30,0,0)&(18,24,0)&(6,12,48).
++\end{array}
++\]
++For the other weights use $A_{h-i}=1-A_i$. Thus the interpolation
++fraction between two node posteriors is increasing even when both
++its numerator and denominator are negative. For either exponent
++the coordinate benchmark is increasing, so its lower bound uses
++the left endpoint.
++
++In three bits, control separately the possible inclusion of the
++extreme atom and the number of included one-bit atoms in each list.
++Within a fixed observed weight the first kernel sum increases with
++the overlap of the observed ones and the chosen one-bit atoms.
++The second increases with overlap using the complementary observation.
++Choosing initial segments for both lists orders these sums oppositely.
++At observed weight one compare the unique one, and at weight two
++compare the unique zero. This attains the adverse pairing for a
++negative product and for a convex power of the sum of an increasing
++and a decreasing function. The single-side terms are invariant under
++these permutations. This gives the seven nonempty types used on
++each side, without imposing a joint law on the tail indicators.
++
++In five bits the allowed moves on the negative core are adding a one
++and moving a one to an earlier position, staying at weight at most
++two. For deletions complement the core first. The first $n$ entries in
++a density ordering with ties resolved along these moves form an upper
++set containing the atom $00011$ (the lowest bit comes first).
++Testing the implications of every such move on the $2^{16}-1$ nonempty
++masks gives 32 possibilities. With normalized weights let $K$ be their
++sum on the set and $k$ the weight of its first atom. At $\tau=1$ the
++ordered source equals $K$ with probability $1/n$ and zero otherwise.
++At $\tau=8/5$ we need $n\ge2$. It equals $K$ with probability
++$8/(5n)$ and otherwise zero, or equals $K$ with probability
++$3/(5(n-1))$ and otherwise $k$. This gives $2(32-1)=62$ profiles.
++The maximizing profile is shared by all observations on one side.
++
++\paragraph{Rounding the two outer majority shells.}
++We verify the directions of rounding in the three-bit routine
++\file{major8/freeze/check8.py} and the five-bit kernel
++\file{Qcheck.py} called by \file{five8/outer.py}.
++Let $D=10^{18},10^{20}$ respectively and interpret a stored number as
++an integer divided by $D$. The power of a base in $[0,1]$ is decreasing
++in its exponent. Round the fractional part of a nonnegative exponent
++down to a multiple of $2^{-22},2^{-19}$ respectively for an upper
++bound and up for a lower bound, allowing a carry of one. Read its
++binary digits in order, taking successive square roots of the base
++and multiplying the selected roots. Positive products and square
++roots are rounded outwards, using integer square roots of the
++scaled numerator. For bases above one take a lower bound on the
++reciprocal power before inverting for an upper bound. In the five-bit
++target itself $80785/8192$ has exact binary digits. The space check
++uses the upper evaluation and the benchmark uses the lower evaluation
++at the left endpoint, where the coordinate moment is smallest.
++For $0\le z\le64$ the degree-thirteen Taylor polynomial for
++$e^{-z/512}$ is a lower bound with error at most
++$8^{-14}/14!<D^{-1}$. Use interval arithmetic in the nested
++polynomial (the inner factors are positive), add one unit to its
++upper endpoint, and square outwards nine times.
++
++In the spatial test write $L_0$ for the convex part of a support and
++take its center value from below. If $d_i$ is a lower derivative
++bound there with error at most $e_i$, the affine tangent can be
++bounded from below at displacement $v$ by
++\[
++ L_{0,\rm low}+\sum_i(d_i v_i-e_i|v_i|).
++\]
++For $-cu^{j/8}$ with $0<j<8$, $c\ge0$, enclose $u^{j/8}$ in
++$[l,h]$ by three square roots and positive products. Use $-ch$ and
++the derivative interval $[-cjh/(8u),-cjl/(8u)]$ at the positive
++center coordinate $u$. For the exponential use the lower value for
++the positive derivative and the upper value for the negative one.
++For an integer power or a quadratic the derivative rounding costs at
++most one unit per term. In the three-bit case the minimum over each
++source coordinate of its affine term plus nonnegative hinges is
++attained at an endpoint or at the first change of slope through zero.
++The resulting minimum is concave in the two posterior coordinates,
++being an infimum of affine functions. Subtracting the convex target
++still gives a concave lower bound, so four vertices suffice even on
++rectangles meeting an axis.
++
++To price the source on a correlation interval $[l,h]$, divide all
++kernel entries by the same positive factor. The odds $(1+a)/(1-a)$
++then range between $u/w$ and $v/w$, where
++$u=(1+l)(1-h)$, $v=(1+h)(1-l)$ and $w=(1-l)(1-h)$.
++For five bits a distance-$j$ entry has bounds $w^ju^{5-j}$ and
++$w^jv^{5-j}$ in this common scale. For three bits cancel a further
++common power of the odds, leaving exponents $0,1,2$.
++For a subset and its complement with respective sum intervals
++$[A_-,A_+]$, $[B_-,B_+]$, use
++\[
++ [A_-/(A_-+B_+),\ A_+/(A_++B_-)] .
++\]
++Use signed floor and ceiling division for the interpolation ratios
++and maximize the affine price over this enclosing interval.
++
++For clarity, in the five-bit exponential rows let $r$ be an upward
++rounding of the squared correlation. Holding the source weights
++fixed, passage to $\sqrt r$ is valid by conditional Jensen and the
++semigroup law. With ordered addition and deletion sources $X,Y$,
++write $L=\E e^{r\lambda(X-1)}$ and
++$M=e^{-r\lambda}(\E e^{-r\mu Y}-1)$. The exponential bound above
++and the source split give $(L+M)_+^{1/r}$. For any fixed $c$ and
++$0<\theta<1$ this is bounded by
++\[
++ \theta((L+c)/\theta)_+^{1/r}
++ +(1-\theta)((M-c)/(1-\theta))_+^{1/r}.
++\]
++In \texttt{terms\_for} the offsets in tenths are
++$t(p'+q')-10p'$ and $(10-t)(p'+q')-10q'$ with the same integers
++$p',q'$. They sum to zero for every choice of those integers. The factor multiplying the nonpositive difference
++in $M$ is rounded down, the difference up and capped at zero.
++For the $4/3$ power in a quadratic price, \texttt{p43} starts
++above the cube root of $\lfloor x^4/D\rfloor$ for a stored integer
++$x$. The floored Newton step stays at least the floor of that
++root by the arithmetic--geometric mean inequality. It strictly
++decreases an integer above the root, so adding one at termination
++gives an upper bound for $(x^4/D)^{1/3}$.
++
++For the three-bit joint evaluation the three exponential weights
++are $1-\tau/n-\tau/k,\tau/n,\tau/k$ for support sizes $n,k$.
++They are nonnegative since $\tau\le1/2$. This also explains the
++common endpoint of $\tau$ in each paired calculation.
++
+ 
+ \subsection{Bounding the first level outside the balls}
+ \label{sec:earlyheads}
+@@ -1551,6 +1794,62 @@
+ inequality. This completes the exclusion through \(.45\), using the
+ derivative of the real-power deficit at the proposed minimum.
+ 
++\paragraph{Details of the cost and the two endpoints.}
++For a row $[l,h]\subset[.4,.45]$ let $m_\pm$ bound $\lambda_{32}$
++from below and above, respectively. Set $Q=q(h)$, $P_{\max}=p(l)$,
++$V=v(l)$, $S=1-m_-l(1-l)/5$ and $K=m_+h(1-h^2)/5$.
++Use $r_0=.861349$, $r_1=.861350$, $\alpha_0=1-r_1$,
++$\alpha_1=1-r_0$. Put
++\[
++ T_*=.50025,\quad
++ E=\frac{h(9+r_0)}{8Q(8+r_0)}-\frac{.34648}{9+r_1},
++ \qquad t_*=E/T_*.
++\]
++Indeed $T\le(1+(3/7)^9)/2<T_*$ and
++$T\log T\le T_*\log T_*<-.34648$ by the first six odd terms
++for $2\operatorname{atanh}((1-T_*)/(1+T_*))$.
++The rows give $0\le t_*\le.13$, $.90\le\sigma\le S$.
++For $F(x)=4e^{(1-r)x}+\sigma e^{-rx}$ take
++$C=-F'(t_*)$, $A=F(t_*)+Ct_*$. Then
++\[
++ \begin{aligned}
++ C&\le C_*:=Sr_1(1-r_0t_*+(r_0t_*)^2/2)
++             -4\alpha_0(1+\alpha_0t_*),\\
++ F(0)-A&=\int_0^{t_*}u F''(u)\,du
++ \le G_*:=\frac{t_*^2}2
++      \left(\frac{4\alpha_1^2}{1-\alpha_1t_*}+Sr_1^2\right).
++ \end{aligned}
++\]
++The lower estimate $.90r_0(1-r_1t_*)-4\alpha_1/(1-\alpha_1t_*)$
++for $C$ is positive. Using $v^r\ge v(1+2a\alpha_0)$ gives
++\[
++ P\le128Q^{10}\left\{
++ V^9\frac h{1+h}[1-5(1-h)\alpha_0]+T_*G_*+C_*E
++ \right\}+32KP_{\max}^8Q(9-8v(h)).
++\]
++At either anchor set $l=h$ and use its own endpoint multiplier.
++Here $4+S(1-r_1t_*)\le A\le4+S$ and
++$-.5\le(1+\log\xi)/b\le.62$. Substitution gives
++$1.08<\mu<1.30$ and $.09<\gamma<.10$. The respective net
++lower estimates rounded down to nine decimals are $.155038871$
++and $-.022727255$.
++
++For the expansion put $\delta=\mu-10\gamma$ and $s=u-t$.
++After multiplication of the endpoint inequality by $e^{-10s}$,
++the coefficients of $Y(t),Y'(t),Z''(t)$ are
++$\mu-10\delta s,\delta s-\gamma,\delta s^2/2-\gamma s$.
++The remaining integral is
++\[
++ \int_0^s
++ \{\delta(s-v)^2/2-\gamma(s-v)\}Z'''(t+v)\,dv .
++\]
++The orientation is reversed for $s<0$. Its upper bounds for
++$s=-x,y$ are respectively
++$3000x^2(.1+.2x)/(1-10x)$ and $300y^2$.
++Use $.15e^{10x}\ge.15(1+10x)$ and
++$-.023e^{-10y}\ge-.023$. The least difference between the lower
++and upper bounds on the 25 subintervals is $2906600/125419$.
++
+ 
+ \section{A direct stationary test at low correlation}\label{app:R7}
+ 
+@@ -1563,7 +1862,7 @@
+ 
+ \begin{lemma}\label{lem:lowstationary}
+ Let \(m\le .60\), \(.44\le w\le .685\), and
+-\(.225\le a\le .4\). Subject to the certificate inequalities below,
++\(.225\le a\le .4\). Then
+ \(\Delta_{b_A}(a)\le0\) and \(\Delta'_{b_A}(a)=0\)
+ cannot hold together.
+ \end{lemma}
+@@ -2066,6 +2365,53 @@
+ $H(c)-\lambda H'(c)\ge T-U_*-C_*-A(c)+\lambda A'(c)$.
+ Only zero multipliers are used on the upper portion where the
+ obstacle changes branch at $.66$.
++
++\paragraph{Accounting for a change in the upper weight.}
++In the case $W>W_0$ let $j=p_{82}(W-W_0)$. The additional charge
++is $30j(W/4-x)$. Thus inside the joint maximization only,
++replace the coefficient $z$ of $-2x$ by $z+15j$ and add $30jW/4$
++to the constant. The term $3zw^2$ still uses the original $z$.
++This is the distinction between the copied and original vectors
++in the calculation. For $W\le W_0$ the analogous charge is
++$-30p_{82}(W_0-W)(\ell/4-x)$. Both follow from $x\le w/4$.
++In the separate Max application below, the selected rows always
++have $w\le W\le V$ when using $30(V-w)w/4$.
++
++\paragraph{Spectral budgets in the earlier repricing.}
++For clarity we specify how to apply Appendix~\ref{sec:spectral}
++to these reduced inputs and to the lift in Appendix~\ref{app:ordinary}.
++Write $[\ell_s,W_s]$ for the interval actually sent to the spectral
++test and $E$ for the even-level indicator. In the three
++\texttt{loww8} calculations row 74 contributes
++$p_{74}(.75-I-.43E)$ to $A_d$, where $I=\mathbf1_{\{d=1\}}$.
++For row 32, with $p_{32}$ now the converted multiplier, add
++\[
++ p_{32}\,\frac{a(1-a^2)}4\,
++ \frac{d}{da}\frac{P(a,a)+P(a,-a)}2
++\]
++to each $A_d$. The lift calculations use $p_{74}(1-I)$ and
++$p_{32}=0$. In both cases omit the extra commutator saving of
++Appendix~\ref{sec:spectral}. Use
++$L_d=\ell_s-2\min(dM_0^2,W_s)$, strengthened to
++$\max(-W_s,L_d)$ in the first case, with $M_0=.50,.52$ respectively.
++For the first case $C_d$ is bounded below by $-w\mu_d$ directly
++from the commutator identity. The second case is justified in
++Appendix~\ref{app:ordinary}. In the tail put
++\[
++ w_*=\max(\ell_s,\min(W_s,1/2)),\qquad
++ \texttt{tail}=(1-\ell_s)\rho_0+\eta w_*(1-w_*)+10^{-10}.
++\]
++Indeed $w-w^2$ has its maximum at this clipped argument.
++This includes bands below $1/2$.
++
++A separate rational check in \file{review/prove\_prices.py} evaluates
++the product terms at $(P_d,R_d)=(1,0),(0,1),(1,1)$ to recover
++their mixed coefficient, clears denominators in each principal
++minor and propagates the tail bound with the outgoing cost rounded
++up in units of $10^{-20}$. It checks 338 calls from the three
++\texttt{loww8} programs, the two lift families and \texttt{smallw9}.
++The 299 distinct inputs give 16,603 finite blocks, 36,119 explicit
++tail layers and 598 limiting parity tests.
+ 
+ \paragraph{Continuous test for the auxiliary deficit.}
+ We give the details because this minimum has a different objective from
+@@ -2509,8 +2855,8 @@
+ It measures the strict contradiction under \eqref{eq:min}.
+ In particular this argument supplies no pointwise lower bound
+ at $.56$. The supplemental \texttt{verify\_middle.py} checks
+-the labels, price data and rational inequalities above, conditional
+-on the individual anchor proofs and the derivative bounds.
++the labels, price data and rational inequalities above. It takes as
++inputs the anchor and derivative bounds of Appendices E--G.
+ 
+ \paragraph{Alternative check at the join.}
+ The original \texttt{thirdref} tests use the first two anchors in
+@@ -3085,6 +3431,25 @@
+ higher coefficients by zero. These pointwise tests keep the old
+ number $V=\texttt{wh}/10^4$ in $X_{82}=L^6-(15V-2)L^4$.
+ They do not require $w$ to be in the old interval.
++
++\paragraph{Ranges in the integer square completion.}
++The selected tables all have the original label
++$\texttt{mh}=5000$, so $15V-2$ is unchanged.
++In \texttt{Max/space.py} the stored input controls have magnitude
++at most $10^9$, their ordinary multipliers below $3\cdot10^9$,
++and the two separate linear constants below $4\cdot10^9$.
++The local constant and linear controls in \texttt{hdata} have
++magnitude below $2\cdot10^8$. The estimate for the constant
++including the two local roundings is $1+2+4\cdot5+11<40$.
++Each linear error is bounded by $1+2(1+5)<18$.
++The two enlarged magnitudes are checked below $3\cdot10^9$
++before squaring. The positive denominator floors lie between
++$1000$ and $10^{10}$, so the numerators including the ceiling
++adjustment are below $9\cdot10^{18}+10^{10}<2^{63}$.
++The divisions precede the addition of the two quotients.
++The total magnitude after subtraction is bounded by
++$2\cdot10^{12}+2(9\cdot10^{15}+1)$, also allowing a factor four
++within signed range for the second differences used to split cells.
+ 
+ Let $[\ell,W]$ now denote the spectral range and $p_i$ the original
+ row multipliers. Keep rows 0--74 and 247 onwards. Adjust slots
+@@ -4266,14 +4631,15 @@
+  J=\max_{z\in\mathcal P}\sum_i\tilde v_i z_i,\qquad
+  u=(\ell+W)/2,\quad R_0=45\ell^2-3/2.
+ \]
+-Here $M$ is the spectral label of the point and $G_{10}$ is the
+-Gaussian upper price at cutoff $5/2$ and variance $W$ for row 234.
+-In the units of the input integers the two increments before rounding
+-are
++Here $M_0=\texttt{mh}/10^4$ is the same bound as in row 82.
++For instance, Blade uses $M_0=.50$ here and $M=.49$ in the phase estimates.
++Let $G_{10}$ be the Gaussian upper price at cutoff $5/2$ and variance $W$
++for row 234. In the units of the input integers the two increments before
++rounding are
+ \begin{align*}
+- A_0={}&J+v_{82}(60u^3-24M^2u^2-R_0W)
++ A_0={}&J+v_{82}(60u^3-24M_0^2u^2-R_0W)
+              -3v_{80}\ell W+v_{234}G_{10},\\
+- A_{15}={}&v_{82}(-90u^2+48M^2u+R_0)+3v_{80}(\ell+W).
++ A_{15}={}&v_{82}(-90u^2+48M_0^2u+R_0)+3v_{80}(\ell+W).
+ \end{align*}
+ Thus $q_0=v_0+\lceil A_0\rceil$,
+ $q_{15}=v_{15}+\lceil A_{15}\rceil$, $q_8=v_8+o$ and $q_{32}=0$.
+@@ -4383,6 +4749,19 @@
+ Rounding the minimum down is safe. This saving uses neither of
+ the upper commutator terms reserved for row 74.
+ 
++Insert after line 4384.
++\paragraph{Earlier forms of the commutator test.}
++In \texttt{Six} and \texttt{High}, $p_{74}=0$ and the earlier code uses
++$L'_d=\ell-2\min(dM_0^2,W)$ without a further subtraction.
++This is valid because $X_d\le\min(dM_0^2,W)\mu_d$.
++In \texttt{Peak}, \texttt{Echo}, \texttt{Wide} and \texttt{Link}
++one may use $L_d$ and omit the lower commutator saving as well.
++The upper commutator allocations in the rows using $p_{74}$ are still
++required. In \texttt{Blade}, \texttt{Block}, \texttt{Forge} and
++\texttt{Gain} the original finite test also uses the saving.
++One may also verify the displayed inequalities with the full
++saving for all these families, as in \file{checks/spectra.py}.
++
+ \paragraph{Matrix test.}
+ For every $1\le d\le D_0$ the resulting quadratic form is compared
+ with $\lambda_0(G_d^2+P_d^2/(dW)+R_d^2/((d+1)W))$, $\lambda_0\ge0$.
+@@ -4441,10 +4820,9 @@
+  \texttt{tail}=(1-\ell)(\rho_0+\eta\ell)+10^{-10}.
+ \]
+ Round the sum of \texttt{finite}, \texttt{tangent} and \texttt{tail}
+-up to a multiple of $10^{-12}$. This proves the spectral implication
+-used by the anchors provided the indicated integer and interval
+-tests pass on the specified tables. No uniform degree bound on $g$
+-was assumed.
++up to a multiple of $10^{-12}$. This gives the spectral upper
++bound for the anchors by the finite checks in
++Section~\ref{sec:record}. There is no uniform degree assumption on $g$.
+ \paragraph{The two limiting layers.}
+ After the decaying terms have been removed, $J=F=\alpha_d=0$ for
+ $d>K$ in the tail form. Completing the square leaves no outgoing
+@@ -4506,6 +4884,28 @@
+ twice. The usual lower bound $\cos(fb)^{1/b^2}$ for
+ $b\ge\max |y_i|$, $fb<\pi/2$, follows by integrating the increasing
+ ratio $\tan r/r$. The all-frequency estimate above is also available.
++
++Insert after line 4508.
++For clarity, the intermediate branch of \texttt{Triple/test.py}
++uses the following consequence of the same folding argument.
++Suppose $f\max_i|y_i|<3\pi/2$ and exactly $k>0$ angles have negative
++cosine. Write $z$ for the mean of the corresponding $|y_i|$, and let
++$\bar z\ge z$ be a certified upper bound. Then
++\[
++ |\phi(f)|\le
++ [-\cos(\min(f\bar z,\pi))]_+^k
++ \exp\bigl(-f^2(1-k\bar z^2)_+/2\bigr).
++\]
++Indeed the sum of the squared folded angles is
++$f^2(1-kz^2)+k(\pi-fz)^2$.
++Jensen's inequality for $-\log\cos r-r^2/2$ on the $k$ folded
++angles gives the displayed bound first at $\bar z=z$, with $|\,\pi-fz\,|$
++in the cosine. Both upper factors after capping are nondecreasing in
++$\bar z$. The case $k=0$ costs at most $e^{-f^2/2}$ for positive sign.
++Only the required parity and $k<4f^2/\pi^2$ need be considered.
++The mean of the ten largest moduli also bounds the mean of the
++$k$ largest for $k>10$ by ordering. The trivial bound one suffices outside
++this branch when the largest angle may reach $3\pi/2$.
+ If $Q$ bounds $C+B+\sum_f\lambda_f\phi(f)$, verify
+ $m^2+(Q-tm)_+^2<\ell$ at the two endpoints of each substrip.
+ Convexity gives the contradiction throughout.
+@@ -4808,6 +5208,13 @@
+ coefficients of the second derivative at the right endpoint for its
+ upper bound. Powers are rounded outward in units $10^{-25}$, and
+ inconclusive intervals are subdivided. These tests cover all 51 rows.
++
++Insert after line 4810.
++In particular the integer rows may be supplied as data. Given a row,
++the spatial inequalities check its coefficients for both labels, and
++\eqref{eq:deriv-spec} verifies the five proposed budgets over the
++entire correlation band. How these coefficients were chosen is
++irrelevant to the two inequalities.
+ 
+ For the ordinary comparisons beyond $.75$ one also needs
+ $\mathcal L^2D\le2810$ on $[.75,.77]$ when $w\ge.65$.

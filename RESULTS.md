@@ -1,14 +1,14 @@
-# C9.4 verification record
+# C9.5 verification record
 
-*Paths to scripts and evidence refer to the extracted [supplement](Cui-C9.4-supplement.zip).*
+*Paths to scripts and evidence refer to the extracted [supplement](Cui-C9.5-supplement.zip).*
 
 **16 December 2026 · Windows x64 · CPython 3.12.14 · NumPy 2.3.5**
 
-Section 2 gives the upper bound. The matching comparison and the classification of maximizers are conditional on the certificate inequalities specified in Theorem 1.1. This record identifies the numerical tests for that implication. The argument and the range of every inequality are given in the paper and [dependency guide](DEPENDENCIES.md).
+Section 2 gives the upper bound. The matching bound and equality classification in Theorem 1.1 use the finite tests recorded here. The article supplies the analytic reductions and the application of the tests. The argument and the range of every inequality are given in the paper and [dependency guide](DEPENDENCIES.md).
 
 ## What the counts mean
 
-[Coverage](C9.4-COVERAGE.tsv) assigns exactly one status to each of the 285 original identifiers. An identifier may include several child programs. Some complete commands also test other paths. The C9.2 cutoff record (`RECORD.md`) remains historical.
+[Coverage](C9.5-COVERAGE.tsv) assigns exactly one status to each of the 285 original identifiers. An identifier may include several child programs. Some complete commands also test other paths. The C9.2 cutoff record (`RECORD.md`) remains historical.
 
 | Status | Count | Evidence |
 |---|---:|---|
@@ -29,7 +29,7 @@ The 32 further direct calls are old 5–7, 15–17, 31–34 and 36–46, branche
 | Subsequent unrestricted traversals on C9.3 | 113 | 12,656 | 12,340,366 | 12,251,391 |
 | Selected keys | **116** | **12,992** | **12,670,696** | **12,578,004** |
 
-The selected set comprises 57 earlier keys in C.3, 25 in C.4 and 34 in Sections 6 and H. Every initial interval starts with 961 roots. For every cut, twice the leaf count less the node count equals 961. The greatest depth is 29 at Blade/ax595. At 47 keys the minimum equals the integer threshold, which is allowed. See the [per-key minima](C9.4-COMPACT.tsv) and cut records (`evidence/followup/cuts.tsv`). The latter include lower and upper endpoints, counts, depth, raw minimum, threshold and traversal digest. The original journals give cumulative counts and depths. Digests of the minimizing controls belong to the later traversal.
+The selected set comprises 57 earlier keys in C.3, 25 in C.4 and 34 in Sections 6 and H. Every initial interval starts with 961 roots. For every cut, twice the leaf count less the node count equals 961. The greatest depth is 29 at Blade/ax595. At 47 keys the minimum equals the integer threshold, which is allowed. See the [per-key minima](C9.5-COMPACT.tsv) and cut records (`evidence/followup/cuts.tsv`). The latter include lower and upper endpoints, counts, depth, raw minimum, threshold and traversal digest. The original journals give cumulative counts and depths. Digests of the minimizing controls belong to the later traversal.
 
 Each traversal shares the original coefficient and control routines. A scalar integer calculation repeats a minimizing entry on every accepted leaf. The separate polynomial check (`checks/audit_space.py`) checked 85,683 controls on 39 sample boxes from 13 families. The support check (`checks/audit_support.py`) checked 5,084 initial posterior intervals and 656 deep intervals. The sample does not give a second complete traversal of the trees.
 
@@ -39,7 +39,7 @@ The C9.3 auxiliary `checks/spectra.py` returned an integer zero for an edge belo
 
 The patch (`evidence/spectra.patch`) returns rational zero and asserts the types of all six entries. The corrected test (`checks/spectra.py`) passed 5,904 finite blocks, 8,784 explicit tail layers and 328 limiting parity representatives. The integer calculation (`checks/minors.py`) checks division types and clears a common positive denominator in each block. It tests 41,328 principal minors with a different determinant expansion and the same matrix construction. The rounded costs and the input points are unchanged.
 
-The C9.3 [FOLD table](C9.4-FOLD.tsv) records all 164 joint prices. The follow-up regenerated 198,548 planes and 696 rays for the 116 selected keys. See the selected budgets (`evidence/followup/charges.tsv`). The C9.4 joint calculation (`checks/audit_joint.py`) builds an alternative sufficient bound, sharing the phase definitions. It tested 126,745 nodes with 11,179 row-74 crossings and 976 cap crossings over all 164 keys. Every bound was at most the recorded raw price. The separate exterior calculation matched all 10,824 polynomial coefficients on 984 rays. The revision ledger (`evidence/revision/runs.jsonl`) gives the commands, times and log hashes for these and the spectral tests. The diagnostic is separate from the proof checks.
+The C9.3 [FOLD table](C9.5-FOLD.tsv) records all 164 joint prices. The follow-up regenerated 198,548 planes and 696 rays for the 116 selected keys. See the selected budgets (`evidence/followup/charges.tsv`). The C9.4 joint calculation (`checks/audit_joint.py`) builds an alternative sufficient bound, sharing the phase definitions. It tested 126,745 nodes with 11,179 row-74 crossings and 976 cap crossings over all 164 keys. Every bound was at most the recorded raw price. The separate exterior calculation matched all 10,824 polynomial coefficients on 984 rays. The revision ledger (`evidence/revision/runs.jsonl`) gives the commands, times and log hashes for these and the spectral tests. The diagnostic is separate from the proof checks.
 
 ## Parents and transfer
 
@@ -57,3 +57,17 @@ The baseline is C9.3 commit `a1379510bddfd964847cba586be3f1d978878d2e`. The sour
 The 183 serial follow-up jobs comprise 113 compact runs, 29 plane batches, 32 direct calls, seven component checks and two index checks. The follow-up export uses `python` for the interpreter path. The nine filenames in the old17 output are relative to its working directory, with the original output digest in `source_sha256`. The public digest is for the exported file. All other follow-up logs preserve the recorded bytes. The `manifest` field identifies the original C9.3 extraction. The follow-up `check_spectra` used C9.3 and is superseded by the C9.4 spectral checks.
 
 See the [instructions](README.md) for a clean replay. The package manifest is unsigned. The records cover specific numerical assertions. Their mathematical interpretation, the analytic estimates, the validity of the implementations on their stated ranges and the parent implications remain essential. A complete fresh run of all 285 commands and a wholly separate full compact implementation are outside this record.
+
+## Further checks of the proof
+
+The additional programs under `review/` are listed in `review/README.md`. The results below refer to the selected parameter domains.
+
+* Summing the core kernel reproduces the three-bit and five-bit posterior polynomials at 53 and 35 nodes. Direct closure under the five-bit moves gives 32 nonempty upper sets. At total source mass 1 and 8/5 the profile counts are 32 and 62.
+* Separate calculations check 17 mixed spectral tables in A and B and three further spectra for C. At .425 and .45 the net lower bounds rounded down to nine decimals are .155038871 and −.022727255. Both are needed for the 25-subinterval contradiction in Appendix A. The explicit short tests in C.4 have minimum slack 521/600000.
+* The three earlier low-weight programs account for 264 price calls. The two lift families and the small-weight comparison account for another 74. The 338 input records reduce to 299 distinct vectors with labels. Reconstructing the quadratic forms gives 16,603 finite checks, 36,119 explicit tail layers and 598 limiting representatives. This verification uses the projected weight for the nonconstant norm of the product with the linear part.
+* There are six strips with direct right data at .75 and thirty that begin at .80. The latter use 50 preliminary steps each in the 630 table. All 36 then use the 7,000 steps reported by the strip program. The 640 table ends at .75.
+* The sign and power checks cover 51 polynomial derivative rows and the separate real-power bounds. The three collections of directed estimates contain 112, 25 and 92 applications. The alternatives in the registers are retained for comparison.
+* A division in the historical `old` 36 calculation produces 16 binary floating-point values. On these inputs all are exactly representable integers with absolute value at most 129,024,000,000. Replacing the division by rational arithmetic reproduces the output. The use of the resulting curvature bounds still requires the appropriate independent anchors.
+
+All these checks use the same underlying certificate data. The full selected compact traversals remain those described above. The separate clean-extraction record lists the commands executed on this edition and the hashes of their output.
+

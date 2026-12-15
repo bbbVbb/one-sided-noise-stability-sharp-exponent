@@ -1,0 +1,214 @@
+C9.5 supplement clean-extraction replay
+Date 2026-12-16T03:11:03+11:00
+Windows x64, CPython 3.12.14, NumPy 2.3.5, assertions enabled, PYTHONUTF8=1, numerical thread limits 1.
+The interpreter is shown as python. Each command ran separately from C9.5. The output digests cover the full merged stdout and stderr, before excerpting.
+The compact replay below is a two-key extraction test. See RESULTS.md for the 116-key record and its provenance.
+ZIP SHA256 b96f790ba72e0184341caca72b33eb45cf22513ec6d1c95ae1dfe0a2f6c58c56
+Inner SHA256SUMS SHA256 26534a5eef61153add81fadcc875308e70e1e2d638fb52185c480f86ae1568b6
+PASS ZIP integrity, paths, manifest completeness and file hashes. The 13 review outputs are checked against the prior runs, allowing the changed inventory header.
+
+python -B verify.py index
+exit 0    seconds 1.328    output SHA256 95a167b1ffbb2c356b3eed358e463de12050c04558329f511ade83a996aa31cc
+  PASS SHA256SUMS 2185 files in C9.5
+  PASS FILES.sha256 1796 files in Critical9
+  PASS SHA256SUMS 409 files in Round5
+  PASS ledger labels, rounding and interval geometry. Stored margins only.
+  PASS indices for 164 anchors, 46 arcs, 8 Max inputs, 35 pieces and 590 parent uses.
+
+python -B verify.py list
+exit 0    seconds 0.11    output SHA256 b8d6ff3ecadb8fc42720bbc3e6b7ebbfebc403c5c1b8bcd6c29065e2f675b9cc
+  PASS 285 command lines equal to commands.txt.
+
+python -B verify.py quick
+exit 0    seconds 2.406    output SHA256 252446d4c5bef51d2197fe0a0e6a1bcc5ea5b2cafa4e7cee338bcfa2538e9a01
+  PASS SHA256SUMS 2185 files in C9.5
+  PASS FILES.sha256 1796 files in Critical9
+  PASS SHA256SUMS 409 files in Round5
+  PASS ledger labels, rounding and interval geometry. Stored margins only.
+  PASS indices for 164 anchors, 46 arcs, 8 Max inputs, 35 pieces and 590 parent uses.
+  PASS conditional stationary test on [.225,.4] for .44<=w<=.685, m<=.60
+  PASS conditional short estimate on [.45,.56], 25 derivative tables
+  PASS. Unique internal contact for the signed-majority comparison only.
+  PASS conditional on the point, curve and ordinary theorem inputs.
+  PASS conditional on the point, curve and ordinary theorem inputs.
+  PASS both assemblies on the same six closed boxes.
+  PASS quick 1 4 of 4 invocations
+
+python -B checks/contact.py
+exit 0    seconds 0.172    output SHA256 e419ba575cc448e73e246e616af8d0aa035f49a6d081bdd32bf9c195eda453ea
+  curvature >= 3845447 *10^- 6
+  -left >= 4304 *10^- 60
+  right >= 4306 *10^- 60
+  min b0 >= 862988453467864472 *10^- 80
+  -value b1 >= 693806098867866616 *10^- 80
+  exterior [slope, curvature, Taylor] [1, 0, 13] [0, 1, 14]
+  K(9.86135,1-2p0) -8.304968810071560776568232254907558496207127522801458102657703803128323620858696170204900000001E-10 -8.304968810071560776568232254907558496207127522801458102657703803128323620858696170142999999999E-10
+
+python -B checks/affine.py
+exit 0    seconds 0.047    output SHA256 d77972753765d464fca056ec3c687af22be7f7813b316eb83568ea43af2ed027
+  PASS 2 accepted, 5 rejected, including the former 5000 boundary
+
+python -B checks/joins.py
+exit 0    seconds 0.062    output SHA256 6489a21e625c0bb25a396648ccc2c28e7d60ecce8e917c7f797bf86f9f8d4a20
+  PASS old12 intervals 254 minimum 2573707257673
+  PASS branches1 intervals 1022 minimum 1069329260480
+  PASS original 57 endpoint rows and 24+14 parent spans
+  PASS 40 barriers. Minimum actual .75 height in 1e-9 units 3900520
+  PASS 5 affine sweeps and 36 starting labels, conditional on the right-hand bounds
+
+python -B checks/receipts.py
+exit 0    seconds 0.063    output SHA256 3bf550dfb43163ba942b63a3dab78f64eabdce2014f9a9939b5d8647a623bc51
+  PASS Max points 9 including the 8 small-weight points and both .75 starts. Leaves 970560
+  PASS five-bit outer shell assembled from full space and price batches. Leaves 407178, intervals 1406
+  PASS threshold gate receipt fields
+
+python -B checks/parents.py
+exit 0    seconds 0.093    output SHA256 521ae4c10b4f43dc978625502dfb0e71572c6156591012e21e2dad3c13128c93
+  PASS 35 two-slice repricings bound to fresh parent logs
+  PASS Proof49Low 34 rows, leaves 4403
+  PASS low-weight first ten spans [(2250, 2550), (2550, 2850), (2850, 3150), (3150, 3400), (3400, 3550), (3550, 3650), (3650, 3850), (3850, 3925), (3925, 3962), (3962, 4000)]
+  PASS each of the two-slice ODE parent uses has a verified file
+  PASS lift receipts and three ordinary comparisons, conditional on the stated physical rows
+
+python -B checks/route.py
+exit 0    seconds 0.532    output SHA256 0ca83ca9908974d7a45af90331dd23d8f43b6c4d24356a4c64ade91ca0799016
+  PASS 285 command links, direct commands in C9.3 71 extra runs 25
+  C9.3 open entries without a complete C9.3 invocation branches4
+  selected 116 bounded leaves 12578004
+
+python -B checks/coverage.py
+exit 0    seconds 1.187    output SHA256 6c0dc3d1f0ad4b0b3d939c791c1b73a464052ee601289c3d4893c1f1f638a60d
+  PASS C9.3 inventory, identical Critical9 files 1797 and preserved evidence 102
+  PASS selected plane counts and reduced slots for 116 keys
+  PASS revision logs for exact spectra, alternate joint bound, support, rays and control samples
+  PASS 285 command links, direct commands in C9.3 71 extra runs 25
+  all 116 12992 12670696 12578004 maxDepth 29 minExtra 0 equal 47 seconds 933.477
+  closed slab rectangles 157 conditional on the stated head caps, domains and comparisons
+  two-ended elimination .425-.4375, 25 intervals, min L-H 2906600/125419
+  selected anchors: finite, tail, limiting parities, rays, upward changes, nonzero exterior gaps 4176 6806 232 696 73 116
+  primary 92 directions; E-12 floor minimum 1165183 earlier 4003
+  PASS coverage records. For numerical replay see README.md.
+
+python -B checks/transfer.py
+exit 0    seconds 0.36    output SHA256 363638ef53a6ead10d025c16571a764a6d4b4832620a0e2d6195d7571554fd2e
+  distinct direct uses 116 Counter({'Forge': 18, 'Peak': 17, 'Blade': 16, 'Gain': 15, 'Six': 13, 'Wide': 12, 'Block': 10, 'Link': 6, 'Echo': 5, 'High': 4})
+
+python -B checks/spectra.py
+exit 0    seconds 3.937    output SHA256 ccde3a1ffb7493859427de2f8c6d5ba510437b1bfc6c28c36685be60afaa06cb
+  PASS tables, finite, tail, limiting parities 164 5904 8784 328
+
+python -B checks/minors.py
+exit 0    seconds 4.031    output SHA256 c07a94f76bc5e65221a5864daf2590501bc1c94770e5cd62ed2209e62db1513b
+  spectra.py sha256 e6045e331281674156421075350cf15b99ba47ad94aec77758989d769817989f
+  PASS tables, finite, tail, limiting parities 164 5904 8784 328
+  integer blocks, layer1, layer2, guarded divisions 5904 164 164 106312
+  PASS integer principal minors 41328
+
+python -B checks/fold.py Blade/by612 Six/p52
+exit 0    seconds 5.547    output SHA256 3df8860a4e4342a281f592becb54b09c7ab584f3b86640e5016e5bdc1ba549e0
+  PASS Blade/by612 planes 3878 slots -2688615466 305731635376 0 rays 6
+  PASS Six/p52 planes 1838 slots -112424424 259180995936 0 rays 6
+
+python -B checks/leaves.py Blade/by612 --cut 0 17
+exit 0    seconds 0.281    output SHA256 a74f408f6a1d122eaf20e04165866d69bf5866a827cf0547d1b034ef0bb75cc6
+  memory 16.95 17.857
+  verified 0 17 961 961 0 6381738 260 4a971d9908a2ec312710438b520f8867cda5382981500f028b4a3e46dfacb205
+  PASS compact only Blade/by612 cuts 1 leaves 961 full False
+
+python -B checks/selected.py ../compact Blade/by612 Six/p52
+exit 0    seconds 17.829    output SHA256 f80866c2861d7288469aba425de35951b735cf63220f3073a3a512d610229b86
+  Running Blade/by612
+  Running Six/p52
+  PASS compact 2 tables 224 cuts 218177 leaves. All per-cut traces matched.
+
+python -B checks/selected.py ../compact Blade/by612 Six/p52
+exit 0    seconds 0.046    output SHA256 1f25bbf4e082d2429ee42eadce6170a83cf3f252c58dcbad34cdfca8960d17ee
+  Rechecked saved result Blade/by612
+  Rechecked saved result Six/p52
+  PASS compact 2 tables 224 cuts 218177 leaves. All per-cut traces matched.
+
+python -B checks/replay.py --series followup ../rerun old17
+exit 0    seconds 4.672    output SHA256 96cd15f1951bb7a5f45d956b6ab9cbf8f7574cb5c29929c6cee73e7155784035
+  START old17
+  Exited 0 old17 byte-identical stdout False
+  Inspect the numerical fields. Timing and memory lines can differ.
+
+python -B checks/replay.py --series followup ../rerun old17
+exit 0    seconds 0.063    output SHA256 d6a5a12178c03f649c70eff9d9ff924d3731dbd2da66f5024928cde2d32decc9
+  Previously recorded here old17
+  Inspect the numerical fields. Timing and memory lines can differ.
+
+python -B review/logic.py .
+exit 0    seconds 1.156    output SHA256 29a5dd2f028342e64def5e53fe617e990c26c1bf0cd750bda594570bae36e50e
+  Section 8 route entries Counter({'selected-components': 116, 'C93-direct': 71, 'unselected': 48, 'local-direct': 32, 'outside': 17, 'C93-batches': 1})
+  Checks completed with the stated parent inequalities as inputs.
+
+python -B review/gates.py
+exit 0    seconds 0.125    output SHA256 3ac865f5678f5b0d90f8d6a6d568a1fc2c590d55707450a4b02e07b3b6270b5c
+  verified direct upper sets and profile counts [32, 62]
+  PASS support identities, rational inequalities and actual endpoint families
+
+python -B review/audit_ad.py .
+exit 0    seconds 4.563    output SHA256 408dc8bc47787139c8a976157fd420acc68e3c705c5a25a90c403db829697cf6
+  E-H interface: 46 intervals, 92 directed rational integrals. Overlap x10^5, slack x10^12 [(162, 2200423), (25, 1165183), (140, 15800333), (162, 6102841), (330, 9128518), (157, 7819390)]
+  Closed rectangle cover checked for [.45,.56], [.56,.75], [.75,.90].
+
+python -B review/old36.py .
+exit 0    seconds 0.89    output SHA256 6f006c84acc63dd7db7f35eafb560d0be8f374345b3e9fc2a0a5b13ad11d7cf5
+  PASS conditional on the anchor 32363/50000 6551/10000
+  PASS integer substitution including all control coefficients
+
+python -B review/prices.py
+exit 0    seconds 29.594    output SHA256 737d63e67623e7ad51aa31cfe8117d91b54f12f4b73373f28bbbe21ca1a7c191
+  verified original output D 32 calls
+  total 338 304b731daeabfca623db2f1e4bd53faf06bef4e37215776df2b210ef00e24bfc
+
+python -B review/prove_prices.py
+exit 0    seconds 23.516    output SHA256 a3b93b84ced092f0eba4513e7a31256d8210901b8e7d91ecad65ad6e48b133c4
+  distinct full reduced vectors with labels 299
+  PASS unique finite blocks, explicit tail layers, limiting representatives 16603 36119 598
+
+python -B review/audit_ef.py
+exit 0    seconds 0.89    output SHA256 24cc5e6dd3235da57b83bd1248850e0dace9421310b674a648b329fdc2c50fe5
+  spectrum 4a8a8413=Blade,Block,Echo,Pulse c8642ea8=Gain,Reach,Short,Forge 15de1370=High,Peak,Six 30a4bede=Link 00606979=Wide
+  cone_spec 981b30b2=Blade,Block 5d1a2fa6=Echo,Peak,Pulse 238bd868=Gain,Reach,Forge 737e68d0=High,Six 6db202f2=Link,Short,Wide
+
+python -B review/audit_space_all.py
+exit 0    seconds 26.953    output SHA256 7242bdf4d8c13c9fa87430d591afcc4234f487c75fd0e5cab3601e30b08929fa
+  totals 116 polynomial values 37584 posterior axes 3596 entries 186992 phase tuples 775 ceiling mismatch 0
+  totals 164 polynomial values 53136 posterior axes 5084 entries 264368 phase tuples 1095 ceiling mismatch 0
+
+python -B review/audit_spectrum.py
+exit 0    seconds 3.578    output SHA256 134296bc16936bf6aed88ba097d484817c8e38d1c87c2d5865a6afe436fd72c6
+  selected 116 finite explicit limiting 4176 6806 232 min explicit pivot floor rawE9 (841751, 'Gain/gb52')
+  all 164 finite explicit limiting 5904 8784 328 min explicit pivot floor rawE9 (841751, 'Gain/gb52')
+
+python -B review/audit_floors.py
+exit 0    seconds 2.125    output SHA256 b792fbc89cda8d808a06da68ca0355c4f19d128dfebd157e3b64a5d1e5f55aa2
+  smallgain 660 300 28722 sqrt(l)-upper floorE12 16222
+  Spread ranges, substrips, frequencies, min separation floorE12 and its strip 42 51 90 30519471 79/200 81/200 13/20 67/10000
+
+python -B review/audit_g.py
+exit 0    seconds 6.313    output SHA256 a126769165fb22d22b66d9ed06ab22d620742a135986a95f3c9d39d3e8d7e622
+  51 totals tests, pieces, leaves, second cap 28407 77183 1352 334
+  extension .75 .77 weights .65 1 146 149
+
+python -B review/audit_power.py
+exit 0    seconds 1.484    output SHA256 13bdffab8c1b5bb94d99894254de684da111929c8207e2a0841165c43971a355
+  deriv max 3 3247695/32768 12
+  V0 E1 E2 E3 L2 L3 273375/16384 18619/16000000 774147/25600000 30706307/4000000 286791/5120000 573304737/64000000
+
+python -B review/audit_h.py
+exit 0    seconds 0.359    output SHA256 a40f00e995a3cdb4ffe1faac18b03058444e099ad35dd4a08259aaa85727bf41
+  summary bridge 3 floorE12 8049747287
+  matched all 116 selected keys
+
+python -B verify.py index
+exit 0    seconds 1.36    output SHA256 95a167b1ffbb2c356b3eed358e463de12050c04558329f511ade83a996aa31cc
+  PASS SHA256SUMS 2185 files in C9.5
+  PASS FILES.sha256 1796 files in Critical9
+  PASS SHA256SUMS 409 files in Round5
+  PASS ledger labels, rounding and interval geometry. Stored margins only.
+  PASS indices for 164 anchors, 46 arcs, 8 Max inputs, 35 pieces and 590 parent uses.
+
+PASS 33 executions. Final index identical to initial index.

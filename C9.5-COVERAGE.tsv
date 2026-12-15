@@ -1,0 +1,286 @@
+id	route_role	section	key	status	C92	C93_public	direct_log_sha256	component_links	note	command
+quick1	primary	B	-	C93-direct	reduced	exit-0	195814a2646f2203ac9767d4dceb75a04f117387a77c8f43e892af35b0729ef6	-	-	quick 1 . python -B shortcut.py
+quick2	primary	C.4	-	C93-direct	reduced	exit-0	4250ec98f80f5dade368e9111b0f5e6ceea6e29a2c322480484262e392ed566c	-	-	quick 2 . python -B verify_middle.py Critical9/Critical8
+quick3	primary	2	-	C93-direct	reduced	exit-0	a33fd96e40e736fd0b16a2820b54f210357cc0e038367b8d74f798253b17977c	-	-	quick 3 Critical9/auditglobal9 python -B contact9.py
+quick4	cross-check	4,6	-	C93-direct	reduced	exit-0	cb51c0bb8ea705e766a5642465c0725e08cc57e3a0d5e49d7acd855ff2389315	-	-	quick 4 Critical9/auditglobal9 python -B mid.py --both
+old1	primary	E	-	C93-direct	same-command	exit-0	d84cf90e4beffa5e1f4b67c5013b8a620c006329c1967c3f36448ef6a5c3c3cb	-	-	old 1 Critical9/Critical8/Order98Round7/Checks/fundamental7 python -B scalars.py
+old2	primary	F	-	C93-direct	open	exit-0	bbd0b2754e8d2e335dce6baf493653028350372b4e57f097cf38a5375ef15c73	-	-	old 2 Critical9/Critical8/Order98Round7/Lower64/mid/Lower64/Audit python -B AmplitudeWide.py
+old3	primary	A	-	C93-direct	open	exit-0	ed0cf8e0a49de49d0507cd6c87469a2fee21d2e43efa10cfea7cca83364ce38f	-	-	old 3 Critical9/Critical8/Order98Round7/Round6/Round5/auditlow python -B LowCold.py
+old4	primary	A	-	C93-direct	open	exit-0	563354af37cf0d88a0cc04b011d74f88ac284261a971a017686d847ee55ed757	-	-	old 4 Critical9/Critical8/Order98Round7/Round6/Round5/auditlow python -B NearCold.py
+old5	primary	A	-	local-direct	follow-up	not-run-in-full	89d9497d9439b22a9f34ce81f84512e8330d488bb4db8e0660dc5800c6d06582	-	-	old 5 Critical9/Critical8/Order98Round7/Round6/Round5/high python -B HighTen.py
+old6	primary	A	-	local-direct	follow-up	not-run-in-full	f70f09b669b597a43a383a27879a5de7ce189bee4ff8b96a3f7390b07305936b	-	-	old 6 Critical9/Critical8/Order98Round7/Round6/Round5/upper/Upper python -B wide.py
+old7	primary	A	-	local-direct	follow-up	not-run-in-full	aa7c5729d4192bce100c2846f137b2595eea9d1368bd335699b8c32be37fcee9	-	-	old 7 Critical9/Critical8/Order98Round7/Round6/Round5/upper/Upper python -B check.py
+old8	primary	A	-	C93-direct	open	exit-0	47006be19f69099c20aef9b3b50a9e0d098cbb52ad99a7700acc0becfaba636e	-	-	old 8 Critical9/Critical8/Order98Round7/Round6/Round5/out/Low python -B verify.py
+old9	primary	A	-	C93-direct	open	exit-0	3c630b7844f9b97e022a5ba1c87baa0bff4dda1b9d508768d11c792bd30bd4d2	-	-	old 9 Critical9/Critical8/Order98Round7/Round6/Round5/lead/band python -B checkband.py
+old10	cross-check	A	-	C93-direct	open	exit-0	7a845399ab5c650256ba28940e0565624f9f10b0c3be933860ff6f8d7582797c	-	-	old 10 Critical9/Critical8/Order98Round7/Round6/Round5/critical python -B contact.py
+old11	primary	A	-	C93-direct	open	exit-0	60d5e489b9a5848894172d6cb59d06679f52d0a022e90dfacf6e909cd4ead8b5	-	-	old 11 Critical9/Critical8/Order98Round7/Round6/Round5/critical python -B join.py
+old12	primary	A	-	C93-direct	open	exit-0	caf290d29a7a5fa1157df41387562cb153af7594bff4cbb8c6f18900b04b9532	-	-	old 12 Critical9/Critical8/Order98Round7/Round6/Round5/major/ten python -B verify.py
+old13	primary	A	-	C93-direct	open	exit-0	d6feec35358b4e9ec2a905025843b030fc68c6c827224289d136fc93bcfcb739	-	-	old 13 Critical9/Critical8/Order98Round7/Round6/Round5/hunt/freeze python -B Weighted.py
+old14	primary	A	-	C93-direct	open	exit-0	89955985bff50d176636633c004bfb858594478e30d22de81bfa3cd7232d5be5	-	-	old 14 Critical9/Critical8/Order98Round7/Round6/Round5/hunt/extensions/freeze python -B BoundFinal.py
+old15	primary	A,C,F	-	local-direct	reduced	not-run-in-full	a3bc4ff12df018dfb7c6522a5987befb62d35e1f7585297a3055345560caf696	-	-	old 15 Critical9/Critical8/Order98Round7/Prior/independent7 python -B head_check.py ../../Round6
+old16	primary	A,C,F	-	local-direct	reduced	not-run-in-full	d0d5920f2f7c6c0545269feda9bea7900e6072d2cf21306258232703fbaaf7c3	-	-	old 16 Critical9/Critical8/Order98Round7/Round6/Heads/heads/Sharp python -B test.py S2_475000_500000_672912_0.json
+old17	primary	A,C,F	-	local-direct	reduced	not-run-in-full	97daa1378b7849663112576c7ebfd23f3b45481f30b76a911fc9f2166afb9a40	-	-	old 17 Critical9/Critical8/Order98Round7/Round6/Round5/cap/Middle python -B first.py
+old18	primary	A,C,F	-	C93-direct	open	exit-0	0f91e83282414890e7163c8988261f81d99d20345109d8c770979ae5a450e31e	-	-	old 18 Critical9/Critical8/Order98Round7/Round6/Heads/heads/Spread python -B check.py
+old19	primary	A,D	-	C93-direct	open	exit-0	81aa5581106568d473bdd542be34af1cc666ec1b484cc54b97ad94bed2f3d508	-	-	old 19 Critical9/Critical8/Order98Round7/Round6/Round5/near python -B Cap.py
+old20	primary	A,D	-	C93-direct	open	exit-0	eacb60354f4bb5fe4bc180a9e9fe93e512676cb11d2316d16d21ca4c60f9c1be	-	-	old 20 Critical9/Critical8/Order98Round7/Round6/Round5/near python -B near10.py
+old21	primary	A,D	-	C93-direct	open	exit-0	9f9644003d266b37c9307a92ccb525c25838b87c2296539ea536809d76503c4e	-	-	old 21 Critical9/Critical8/Order98Round7/Round6/Round5/near python -B bridge.py
+old22	primary	A,D	-	C93-direct	open	exit-0	d2909c6733b00576c65647108e8be24ad3332ce21b733a02775d1ac152c7e968	-	-	old 22 Critical9/Critical8/Order98Round7/Round6/Round5/near/ends python -B level.py
+old23	primary	A,D	-	C93-direct	open	exit-0	a7bb574a9ebb944d50fe9d421f907bb18bbe0fc1a8e9e04f61a581bab6dc99d8	-	-	old 23 Critical9/Critical8/Order98Round7/Round6/Round5/near/ends python -B vends.py
+old24	primary	D	-	C93-direct	open	exit-0	b2578974935bb8b2d15f758a5c7d6ca67a2f22bf801fb29bf2375b2f2d43602a	-	-	old 24 Critical9/Critical8/Order98Round7/Round6/Round5/near/ends python -B vga.py
+old25	primary	D	-	C93-direct	open	exit-0	d4219ab4bfa325c80e8cbaef5804bd7e85681401ed6f97d5626de9db85251c1c	-	-	old 25 Critical9/Critical8/Order98Round7/Round6/Round5/near/ends python -B vgext.py
+old26	primary	D	-	C93-direct	open	exit-0	2eb34c6388335d9b8b410b0e9fe695fe1fba991ab00a18d6991837bba5969758	-	-	old 26 Critical9/Critical8/Order98Round7/Round6/Round5/near/ends python -B vhalf.py
+old27	primary	A,D	-	C93-direct	open	exit-0	72c1ba75f4139b129662594c6e08e4a1a3e2e7dba7ef8d49f4464de6fa2831b7	-	-	old 27 Critical9/Critical8/Order98Round7/Round6/Round5/mid/ProofMid python -B check.py
+old28	primary	C,D	-	C93-direct	open	exit-0	566e9298d7397ff286b873d20f321a257aa3268c5b7f4d75455fd96f7a720e9c	-	-	old 28 Critical9/Critical8/Order98Round7/Round6/Round5/mid50/Verified630 python -B verify.py
+old29	primary	C,D	-	C93-direct	open	exit-0	43ec19e2cc7df386bf9c3dc724e7a7f1881fcc5d1964150cdf3ea2f30176864e	-	-	old 29 Critical9/Critical8/Order98Round7/Round6/Round5/mid50/Verified640 python -B verify.py
+old30	primary	A	-	C93-direct	open	exit-0	9ccb6423ccb8fa59b896025d9a20453902ef195c9b67034e6674034af379e482	-	additional narrow path	old 30 Critical9/Critical8/Order98Round7/Round6/Mid/mid/Proof49Low python -B check.py
+old31	primary	B,C	-	local-direct	reduced	not-run-in-full	a2958c18c72ba7d663cdd2ac0203a4d804f0764d99e3e23cd9c006a38cd122d6	-	-	old 31 Critical9/Critical8/Order98Round7/Round6/Round5/out/G python -B verify.py
+old32	primary	A	-	local-direct	follow-up	not-run-in-full	da6d499458b002c6c102e2a5898a7258b7999d5709775b64218b153ab3c26cbe	-	-	old 32 Critical9/Critical8/Order98Round7/Round6/Round5/out/GSharp python -B verify.py
+old33	primary	A	-	local-direct	follow-up	not-run-in-full	2693684caf17974e92d8d755797a05b34b64ffcfbcb4a0a842de0587b5815190	-	-	old 33 Critical9/Critical8/Order98Round7/Round6/Round5/out/GEdge python -B verify.py
+old34	primary	C,D	-	local-direct	follow-up	not-run-in-full	0a449785a65d2b357fe897034d2dd4a512fc855fde1b343ec923a03c7e8cfa58	-	-	old 34 Critical9/Critical8/Order98Round7/Round6/Round5/upper/G python -B check.py
+old35	primary	C,D	-	C93-direct	open	exit-0	b9f2a8f5900ef0842ad6637d018976dc72e47ce8491b07a4e12052a48cedd16c	-	-	old 35 Critical9/Critical8/Order98Round7/Round6/Round5/auditWinSpec python -B caps.py
+old36	primary	C,D	-	local-direct	follow-up	not-run-in-full	a469ab69159a7db8c25714cccb0b0b9f125b0e35e0753cb9f39b21fdadbe2db7	-	-	old 36 Critical9/Critical8/Order98Round7/Round6/Round5/center/Curvature python -B Check.py
+old37	primary	C,D	-	local-direct	follow-up	not-run-in-full	cffb578614d8e8baa904684f74fc81279e78bacd3433875993650f05539aef64	-	-	old 37 Critical9/Critical8/Order98Round7/Round6/Round5/Wide98/Left python -B cert.py
+old38	primary	C,D	-	local-direct	follow-up	not-run-in-full	94a714293a0755aebd183ee521bf95562a4d544b89098ede0f2dd09a7aa6ad60	-	-	old 38 Critical9/Critical8/Order98Round7/Round6/Round5/Wide98/Left python -B extra.py
+old39	primary	C,D	-	local-direct	follow-up	not-run-in-full	7e3bbe02445e507c53e57ec18e78c0d6a5f0a25c4c40c1b1a9caf912e44985bc	-	-	old 39 Critical9/Critical8/Order98Round7/Round6/Small/small/Low61 python -B check.py
+old40	primary	C,D	-	local-direct	follow-up	not-run-in-full	083d12d780a259d820b3dee5335093d4cbd806f49ebf40335c5bf5bdf28cb10c	-	-	old 40 Critical9/Critical8/Order98Round7/Round6/Low62/mid/Low62 python -B check.py
+old41	primary	C,D	-	local-direct	follow-up	not-run-in-full	182a7b3a6907851c4233fe3255dad10ba7c89ae327272a6de54f646484946a92	-	-	old 41 Critical9/Critical8/Order98Round7/Round6/High/upper/LowBand python -B verify.py
+old42	primary	C,D	-	local-direct	follow-up	not-run-in-full	6e9508eb043d29110ecb38df1dc7f2aa314aaf21a643e04aafe26e6d20367ca4	-	-	old 42 Critical9/Critical8/Order98Round7/Round6/High/upper/LowPlus python -B verify.py
+old43	primary	C,D	-	local-direct	follow-up	not-run-in-full	7b2e6d509767b19f7c44ee524fc1fd6ef7de23624fb48ffa7152d3a6345b2f9d	-	-	old 43 Critical9/Critical8/Order98Round7/Round6/Plus/upper/LowCaps python -B verify.py
+old44	primary	C,D	-	local-direct	follow-up	not-run-in-full	96a5ec54dbda6dc497979cecc41a6c9b902ee234b4f3e356dc4cf7a9ca70a449	-	-	old 44 Critical9/Critical8/Order98Round7/Round6/End63/upper/BandEnd python -B verify.py
+old45	primary	C,D	-	local-direct	follow-up	not-run-in-full	434e47acd247e26c62ba3e430fc3830f2c707e22ab9c5a0d1d2fbe31e575f84f	-	20 Max points	old 45 Critical9/Critical8/Order98Round7/Round6/High/upper/Max python -B verify.py
+old46	primary	A,D	-	local-direct	reduced	not-run-in-full	a5481e39f7c65148e582080bb935a4fcf76f8fe1e329c5aabb689ac0dd70104c	-	-	old 46 Critical9/Critical8/Order98Round7/Round6/Round5/near/ends python -B aextra.py
+branches1	primary	A	-	C93-direct	open	exit-0	c1955a3dad39c470defef40186ac6279057d5f5a458e138a4955d7377ca85ffa	-	-	branches 1 Critical9/Critical8/major8/freeze python -B check8.py
+branches2	primary	A	-	C93-direct	open	exit-0	ef056376a57f199cbb5fcd2d7760f3b241fddc2910cd59b714c9e7dfc68431a9	-	-	branches 2 Critical9/Critical8/five8 python -B endpoints.py
+branches3	primary	A	-	C93-direct	open	exit-0	32a0755a7d9cbc0cf51fa3ceedae8486412b2fc331c97619a2fb075197272b2e	-	-	branches 3 Critical9/Critical8/five8 python -B inner.py
+branches4	primary	A	-	C93-batches	open	not-run-in-full	-	five.tsv	-	branches 4 Critical9/Critical8/five8 python -B outer.py
+branches5	primary	A	-	C93-direct	open	exit-0	0b769bdab1cc890f3ad304dceccb315664c521a7243d0d008c47d9b1a478e588	-	-	branches 5 Critical9/Critical8/gates79 python -B final79.py 7 9
+branches6	primary	A	-	C93-direct	open	exit-0	0f539d304ff85c18abbf008794fcdc444715423a5d722118a57d9586dd16343b	-	-	branches 6 Critical9/Critical8/gates79 python -B final79.py 11 13
+branches7	primary	A	-	C93-direct	open	exit-0	35fbdfa52c59f23a4cb24a1b98cb83f4da85c18095a97ad02c4d4d12b0e62805	-	-	branches 7 Critical9/Critical8/weighted8 python -B support.py
+branches8	primary	A	-	C93-direct	open	exit-0	b3c66a40947c4b89ffb1b89ea617b5faa32945e07fcd358594e658b556d1faa2	-	-	branches 8 Critical9/Critical8/weighted8 python -B orbit8.py
+branches9	primary	A	-	C93-direct	open	exit-0	93e44f27b83f7eeec5668ddb60f6d0425d014e97ba75f5ee574249d30b9ea08e	-	-	branches 9 Critical9/Critical8/weighted8 python -B joint8.py
+branches10	primary	A	-	C93-direct	open	exit-0	43ef91916066f5b67c77a5ae1bb25cf1f2f02400060df661d57ca767af7b5754	-	-	branches 10 Critical9/Critical8/weighted8 python -B close8.py
+branches11	primary	A	-	C93-direct	open	exit-0	558f0a82d6e7b904a4e32c383801e0dadbd3b301d3ce7aeb8a4e52783de88d26	-	-	branches 11 Critical9/Critical8/weightplus python -B gate.py
+branches12	primary	A	-	C93-direct	open	exit-0	29a41e5883de0eeafa9fe5b8344758f10fb06429f5beb78809c8b9149ed87b19	-	-	branches 12 Critical9/Critical8/weightplus python -B gate13.py
+branches13	link	A	-	C93-direct	open	exit-0	6a74d297bd5ac36e3e6a11a87c3f67764022b8c7a617b6691a40417a96fccd10	-	-	branches 13 Critical9/Critical8/weightplus python -B support_plus.py
+branches14	primary	A	-	local-direct	follow-up	not-run-in-full	2f0d1914d775f45bbc05e164f4fae66bea68348355a5a56ece130363f5d4617a	-	-	branches 14 Critical9/Critical8/head8 python -B verify.py
+branches15	primary	A	-	local-direct	follow-up	not-run-in-full	3edd6ab620b2a587fbbff274bd7725c073efdc599f88e7ec8e8a94cc79c5b7e0	-	-	branches 15 Critical9/Critical8/far8 python -B bridge8.py
+branches16	primary	A	-	C93-direct	open	exit-0	02d7a23386b7226360121d54629b478c522a25922989e439308b38d99bdb6af4	-	-	branches 16 Critical9/Critical8/far8 python -B harmonic.py
+branches17	primary	A	-	C93-direct	open	exit-0	6179cd0add04ebc2dfc6697cfc3a1f8eb7eab3aa93bb91c67f4d13b64dc6974a	-	-	branches 17 Critical9/Critical8/far8 python -B harmonic20.py
+branches18	primary	A	-	C93-direct	open	exit-0	9a434b7d594c404ca2916e5ccf0003e3492aaa5df6825dc9e9c15b139f32b1b8	-	-	branches 18 Critical9/Critical8/pair8/Proof python -B check.py
+branches19	primary	A	-	C93-direct	open	exit-0	4961796376335f8eb4aabae702702ac845fb408179fe6272cbadc239e20e606d	-	-	branches 19 Critical9/Critical8/far8 python -B join8.py
+branches20	primary	A	-	C93-direct	open	exit-0	0cf275bc4d8eccb61c194d928958eeb70edbdad788aa238f7fd002793af7122d	-	-	branches 20 Critical9/Critical8/far8 python -B boost8.py
+branches21	alternative	A	-	C93-direct	open	exit-0	f8e3dd790c027192af47d18b1a3399a7b1e72c01d1b0a5bdb565177ed4414d11	-	alternative middle test	branches 21 Critical9/Critical8/pairmid8/Proof python -B main.py
+branches22	primary	A	-	C93-direct	open	exit-0	8c107ca5d8cd04e5835e1b45ac14366548178b4f75764730777b69dc6053ec6a	-	-	branches 22 Critical9/Critical8/pairref python -B mid_support.py
+branches23	primary	A	-	C93-direct	open	exit-0	5b73d69a625ffbaafe980c06f0f6affc55501f06d423be163acb2addc7926406	-	-	branches 23 Critical9/Critical8/pairref python -B mid_low.py
+branches24	primary	A	-	C93-direct	open	exit-0	1cb239c43990aca448ce0303fe55d6f4782e00d688b1a335c679e6ff1c37ed76	-	-	branches 24 Critical9/Critical8/pairref python -B mid_check.py 0 8
+branches25	primary	A	-	C93-direct	open	exit-0	891e97e00f69b5dde7b2ff36b1de2668aad46a26ab2201a4e82f0e23dba73010	-	-	branches 25 Critical9/Critical8/pairref python -B mid_check.py 8 15
+branches26	primary	A	-	C93-direct	open	exit-0	44811106caa479dfedd6ea39b8e16456388c87e946e01533c4b3eec54d7dcdf6	-	-	branches 26 Critical9/Critical8/pairref python -B mid_check.py 15 22
+branches27	primary	A	-	C93-direct	open	exit-0	de6056d11fc4f21eba88b830db3204b882e19c853763eeddeeb157172ec3abbb	-	-	branches 27 Critical9/Critical8/pairref python -B mid_below.py 0 6
+branches28	primary	A	-	C93-direct	open	exit-0	e8c65a719d6cd169c5220251d49b6c76e6c7aec7a706e81945be33a08460f098	-	-	branches 28 Critical9/Critical8/pairref python -B mid_below.py 6 11
+branches29	primary	A	-	C93-direct	open	exit-0	52282eddc9fb4687ee96e517fd36333c372508e750a9640662a024ff5a0d0b43	-	-	branches 29 Critical9/Critical8/pairref python -B mid_below.py 11 16
+branches30	primary	A	-	C93-direct	reduced	exit-0	8af747e70471d18715dda0dc179d045eeb4f8f7e1bb4764bd0285c79078e60ea	-	-	branches 30 Critical9/Critical8/pairref python -B mid_above.py
+branches31	primary	A	-	local-direct	follow-up	not-run-in-full	86ffb2a292cff30bc75e498144350d1fd5ac8c8f2703edfa1c52c4a3d890fe92	-	-	branches 31 Critical9/Critical8/pairmid8/Upper python -B check.py
+branches32	link	A	-	C93-direct	open	exit-0	c0f42e8eeb418daa6a0474e93c11dac40a5ca3f7e22e481eb639d39474b8a776	-	-	branches 32 Critical9/Critical8/pairref python -B impact60.py
+branches33	historical	B	-	C93-direct	open	exit-0	597a6fd3f85d771eab35d7c7df28fb01bdfb2802972a3afe7cc1424c22ddd5b9	-	historical sign not used	branches 33 Critical9/Critical8/low8 python -B ordinary.py
+branches34	primary	A	-	C93-direct	follow-up	exit-0	4791338d37351d26c342a8f5bb381d373ab72ec7f83db8329cd123d84c961833	-	-	branches 34 Critical9/Critical8/low8 python -B extra.py
+branches35	primary	A	-	C93-direct	follow-up	exit-0	0a0960e87cc74b4ea65a0e0bb35a87333b6bacf0a27f5d9d7e93661e0a315e89	-	-	branches 35 Critical9/Critical8/lowref python -B close.py
+branches36	primary	C	-	local-direct	follow-up	not-run-in-full	6c353c227094bc27b56043ea04cdc35d92b66320a25fc5403e0d82ac4aa67cf4	-	-	branches 36 Critical9/Critical8/loww8/freeze python -B verify.py
+branches37	primary	C	-	local-direct	follow-up	not-run-in-full	37f0b0106f3ee6f5aaa14380c68c28f1acfcac1be836d7f1175f3d42e741734b	-	-	branches 37 Critical9/Critical8/loww8/freeze61 python -B verify.py
+branches38	primary	C	-	local-direct	follow-up	not-run-in-full	d772638b500cc9d9e39ac5b5074f0f2cb726c9745044ca72cbb58e4a405f82db	-	-	branches 38 Critical9/Critical8/loww8/freeze62 python -B verify.py
+branches39	cross-check	A	-	local-direct	follow-up	not-run-in-full	9db67561a0d44dce3dc5d86e93ebf7c08625b7419a2e4cca6fa24b13602fae2a	-	fixed-theta tolerances on [.225,.715]	branches 39 Critical9/Critical8/mix8 python -B verify.py
+branches40	primary	A	-	local-direct	follow-up	not-run-in-full	c8664f26ecffc2d316c6d6d428ed5065816a8575951a19de0e2e0bc293516181	-	fixed .61 on [.90,.97], full	branches 40 Critical9/Critical8/upper8/Proof python -B verify.py
+branches41	primary	C,D	-	C93-direct	same-command	exit-0	f306e6a897bbc02921cb8846b5d6e8561593ed9def66e04093525f6dd26ee1d6	-	-	branches 41 Critical9/Critical8/upper8/Lift/Proof python -B verify.py
+branches42	primary	C,D	-	local-direct	follow-up	not-run-in-full	5e35ccd172ac41bfe4789b26a98c0323d883ccf35ad08b159737e4180db732c5	-	-	branches 42 Critical9/Critical8/upperref/Lift python -B partial.py
+branches43	primary	C,F	-	C93-direct	open	exit-0	6613df8172dc6522028d65e71e764ecd7ed03c6b0da545d12965312c81cf9622	-	-	branches 43 Critical9/Critical8/smallgain python -B verify.py
+branches44	primary	C,F	-	C93-direct	open	exit-0	e59a1a5bcbe282349c8bc20f602e90ce5383c90ac26c95263c298bd628058438	-	-	branches 44 Critical9/Critical8/smallref python -B double_check.py
+branches45	primary	C,F	-	C93-direct	open	exit-0	d938fa189912f8776c3deb31a6bec42f403f57b9c8e3ed936bdb076caf6bd61c	-	-	branches 45 Critical9/Critical8/upper8/WCost python -B Low.py
+branches46	primary	D	-	C93-direct	open	exit-0	bd2890c3f4f1a4b7d6423a52866262b02d035d3994ae4ea5fd610cd96203ff72	-	-	branches 46 Critical9/Critical8/pairmid8/Curve python -B check.py
+curves1	primary	G	-	C93-direct	same-command	exit-0	d30e6c8158ef85d6136f257eb7c4eed4ad7008c8177acf6d6d69fc9af621eedd	-	-	curves 1 Critical9/Critical8/third8 python -B verify.py
+curves2	cross-check	G	-	outside	same-command	not-run-in-full	-	-	-	curves 2 Critical9/Critical8/third8 python -B perturb.py
+curves3	cross-check	G	-	outside	same-command	not-run-in-full	-	-	-	curves 3 Critical9/Critical8/thirdref python -B layers.py
+curves4	cross-check	G	-	outside	same-command	not-run-in-full	-	-	-	curves 4 Critical9/Critical8/thirdref python -B power.py
+curves5	cross-check	G	-	outside	same-command	not-run-in-full	-	-	-	curves 5 Critical9/Critical8/thirdref python -B trans.py
+curves6	primary	G	-	C93-direct	same-command	exit-0	4035133eaa9a6af74c4f634752647cc303be8f13a817ef217018fa0a23dc61db	-	-	curves 6 Critical9/coldderive9 python -B powercold.py
+ordinary1	primary	4,D	-	C93-direct	same-command	exit-0	2dc1a0e99547fba1c473b4e9aeb69a21568eb3fa8b2071d896a307f79cf9be40	-	-	ordinary 1 Critical9/smallw9 python -B check.py
+ordinary2	primary	4,D	-	C93-direct	reduced	exit-0	710dd12d0eea487a3ca863039b4501d74ea3419acbcdbc9aa182f62ed10c4f22	-	-	ordinary 2 Critical9/smallw9 python -B double.py
+ordinary3	primary	4,D	-	C93-direct	same-command	exit-0	06eb895fb5d659c0605d60cda064c7e7996fa5302dd541b75d2b00fe9c0502a3	-	-	ordinary 3 Critical9/pair9 python -B verify.py
+parent1	primary	C.3	Six/p52	selected-components	point	not-run-in-full	-	compact local / fold_001 / revision:spectra+minors	-	parent 1 Critical9 python -B parents.py Six/p52
+parent2	primary	C.3	Six/p555	selected-components	point	not-run-in-full	-	compact local / fold_001 / revision:spectra+minors	-	parent 2 Critical9 python -B parents.py Six/p555
+parent3	primary	C.3	Six/p595	selected-components	point	not-run-in-full	-	compact local / fold_001 / revision:spectra+minors	-	parent 3 Critical9 python -B parents.py Six/p595
+parent4	primary	C.3	Six/p635	selected-components	point	not-run-in-full	-	compact local / fold_001 / revision:spectra+minors	-	parent 4 Critical9 python -B parents.py Six/p635
+parent5	primary	C.3	Six/p660	selected-components	point	not-run-in-full	-	compact C9.3 / fold_005 / revision:spectra+minors	-	parent 5 Critical9 python -B parents.py Six/p660
+parent6	primary	C.3	Six/q475	selected-components	point	not-run-in-full	-	compact local / fold_005 / revision:spectra+minors	-	parent 6 Critical9 python -B parents.py Six/q475
+parent7	primary	C.3	Six/q535	selected-components	point	not-run-in-full	-	compact local / fold_005 / revision:spectra+minors	-	parent 7 Critical9 python -B parents.py Six/q535
+parent8	primary	C.3	Six/q650	selected-components	point	not-run-in-full	-	compact local / fold_005 / revision:spectra+minors	-	parent 8 Critical9 python -B parents.py Six/q650
+parent9	primary	C.3	Six/r500	selected-components	point	not-run-in-full	-	compact local / fold_009 / revision:spectra+minors	-	parent 9 Critical9 python -B parents.py Six/r500
+parent10	primary	C.3	Six/r575	selected-components	point	not-run-in-full	-	compact local / fold_009 / revision:spectra+minors	-	parent 10 Critical9 python -B parents.py Six/r575
+parent11	primary	C.3	Six/r585	selected-components	point	not-run-in-full	-	compact local / fold_009 / revision:spectra+minors	-	parent 11 Critical9 python -B parents.py Six/r585
+parent12	primary	C.3	Six/r605	selected-components	point	not-run-in-full	-	compact local / fold_009 / revision:spectra+minors	-	parent 12 Critical9 python -B parents.py Six/r605
+parent13	primary	C.3	Six/r615	selected-components	point	not-run-in-full	-	compact local / fold_013 / revision:spectra+minors	-	parent 13 Critical9 python -B parents.py Six/r615
+parent14	alternative	other joins	Six/s1	unselected	point	not-run-in-full	-	-	-	parent 14 Critical9 python -B parents.py Six/s1
+parent15	alternative	other joins	Six/s2	unselected	point	not-run-in-full	-	-	-	parent 15 Critical9 python -B parents.py Six/s2
+parent16	primary	C.3	High/h680	selected-components	point	not-run-in-full	-	compact local / fold_013 / revision:spectra+minors	-	parent 16 Critical9 python -B parents.py High/h680
+parent17	primary	C.3	High/h740	selected-components	point	not-run-in-full	-	compact local / fold_013 / revision:spectra+minors	-	parent 17 Critical9 python -B parents.py High/h740
+parent18	primary	C.3	High/h770	selected-components	point	not-run-in-full	-	compact local / fold_013 / revision:spectra+minors	-	parent 18 Critical9 python -B parents.py High/h770
+parent19	primary	C.3	High/hs710	selected-components	point	not-run-in-full	-	compact local / fold_017 / revision:spectra+minors	-	parent 19 Critical9 python -B parents.py High/hs710
+parent20	primary	C.3	Peak/e595	selected-components	point	not-run-in-full	-	compact local / fold_017 / revision:spectra+minors	-	parent 20 Critical9 python -B parents.py Peak/e595
+parent21	primary	C.3	Peak/hx670	selected-components	point	not-run-in-full	-	compact local / fold_017 / revision:spectra+minors	-	parent 21 Critical9 python -B parents.py Peak/hx670
+parent22	primary	C.3	Peak/hx710	selected-components	point	not-run-in-full	-	compact local / fold_017 / revision:spectra+minors	-	parent 22 Critical9 python -B parents.py Peak/hx710
+parent23	primary	C.3	Peak/hx740	selected-components	point	not-run-in-full	-	compact local / fold_021 / revision:spectra+minors	-	parent 23 Critical9 python -B parents.py Peak/hx740
+parent24	primary	C.3	Peak/hx770	selected-components	point	not-run-in-full	-	compact local / fold_021 / revision:spectra+minors	-	parent 24 Critical9 python -B parents.py Peak/hx770
+parent25	primary	C.3	Peak/hy685	selected-components	point	not-run-in-full	-	compact local / fold_021 / revision:spectra+minors	-	parent 25 Critical9 python -B parents.py Peak/hy685
+parent26	alternative	other joins	Peak/hy700	unselected	point	not-run-in-full	-	-	-	parent 26 Critical9 python -B parents.py Peak/hy700
+parent27	alternative	other joins	Peak/hy730	unselected	point	not-run-in-full	-	-	-	parent 27 Critical9 python -B parents.py Peak/hy730
+parent28	alternative	other joins	Peak/hy750	unselected	point	not-run-in-full	-	-	-	parent 28 Critical9 python -B parents.py Peak/hy750
+parent29	primary	C.3	Peak/pa575	selected-components	point	not-run-in-full	-	compact local / fold_021 / revision:spectra+minors	-	parent 29 Critical9 python -B parents.py Peak/pa575
+parent30	primary	C.3	Peak/pa605	selected-components	point	not-run-in-full	-	compact local / fold_025 / revision:spectra+minors	-	parent 30 Critical9 python -B parents.py Peak/pa605
+parent31	primary	C.3	Peak/pa615	selected-components	point	not-run-in-full	-	compact local / fold_025 / revision:spectra+minors	-	parent 31 Critical9 python -B parents.py Peak/pa615
+parent32	primary	C.3	Peak/pa660	selected-components	point	not-run-in-full	-	compact local / fold_025 / revision:spectra+minors	-	parent 32 Critical9 python -B parents.py Peak/pa660
+parent33	primary	C.3	Peak/pb605	selected-components	point	not-run-in-full	-	compact local / fold_025 / revision:spectra+minors	-	parent 33 Critical9 python -B parents.py Peak/pb605
+parent34	primary	C.3	Peak/pb615	selected-components	point	not-run-in-full	-	compact local / fold_029 / revision:spectra+minors	-	parent 34 Critical9 python -B parents.py Peak/pb615
+parent35	primary	C.3	Peak/pb660	selected-components	point	not-run-in-full	-	compact local / fold_029 / revision:spectra+minors	-	parent 35 Critical9 python -B parents.py Peak/pb660
+parent36	alternative	other joins	Peak/pc498	unselected	point	not-run-in-full	-	-	-	parent 36 Critical9 python -B parents.py Peak/pc498
+parent37	primary	C.3	Peak/pc595	selected-components	point	not-run-in-full	-	compact local / fold_029 / revision:spectra+minors	-	parent 37 Critical9 python -B parents.py Peak/pc595
+parent38	alternative	other joins	Peak/pe498	unselected	point	not-run-in-full	-	-	-	parent 38 Critical9 python -B parents.py Peak/pe498
+parent39	primary	C.3	Peak/ps535	selected-components	point	not-run-in-full	-	compact local / fold_029 / revision:spectra+minors	-	parent 39 Critical9 python -B parents.py Peak/ps535
+parent40	primary	C.3	Peak/ps555	selected-components	point	not-run-in-full	-	compact local / fold_033 / revision:spectra+minors	-	parent 40 Critical9 python -B parents.py Peak/ps555
+parent41	primary	C.3	Peak/ps650	selected-components	point	not-run-in-full	-	compact local / fold_033 / revision:spectra+minors	-	parent 41 Critical9 python -B parents.py Peak/ps650
+parent42	primary	C.3	Echo/ea588	selected-components	point	not-run-in-full	-	compact local / fold_033 / revision:spectra+minors	-	parent 42 Critical9 python -B parents.py Echo/ea588
+parent43	alternative	other joins	Echo/ea590	unselected	point	not-run-in-full	-	-	-	parent 43 Critical9 python -B parents.py Echo/ea590
+parent44	primary	C.3	Echo/eb575	selected-components	point	not-run-in-full	-	compact local / fold_033 / revision:spectra+minors	-	parent 44 Critical9 python -B parents.py Echo/eb575
+parent45	primary	C.3	Echo/eb580	selected-components	point	not-run-in-full	-	compact local / fold_037 / revision:spectra+minors	-	parent 45 Critical9 python -B parents.py Echo/eb580
+parent46	alternative	other joins	Echo/eb632	unselected	point	not-run-in-full	-	-	-	parent 46 Critical9 python -B parents.py Echo/eb632
+parent47	primary	C.3	Echo/ex630	selected-components	point	not-run-in-full	-	compact local / fold_037 / revision:spectra+minors	-	parent 47 Critical9 python -B parents.py Echo/ex630
+parent48	primary	C.3	Echo/ex655	selected-components	point	not-run-in-full	-	compact local / fold_037 / revision:spectra+minors	-	parent 48 Critical9 python -B parents.py Echo/ex655
+parent49	primary	C.3	Wide/ww487	selected-components	point	not-run-in-full	-	compact local / fold_037 / revision:spectra+minors	-	parent 49 Critical9 python -B parents.py Wide/ww487
+parent50	alternative	other joins	Wide/ww500	unselected	point	not-run-in-full	-	-	-	parent 50 Critical9 python -B parents.py Wide/ww500
+parent51	primary	C.3	Wide/ww525	selected-components	point	not-run-in-full	-	compact local / fold_041 / revision:spectra+minors	-	parent 51 Critical9 python -B parents.py Wide/ww525
+parent52	primary	C.3	Wide/ww540	selected-components	point	not-run-in-full	-	compact local / fold_041 / revision:spectra+minors	-	parent 52 Critical9 python -B parents.py Wide/ww540
+parent53	primary	C.3	Wide/ww555	selected-components	point	not-run-in-full	-	compact local / fold_041 / revision:spectra+minors	-	parent 53 Critical9 python -B parents.py Wide/ww555
+parent54	primary	C.3	Wide/ww595	selected-components	point	not-run-in-full	-	compact local / fold_041 / revision:spectra+minors	-	parent 54 Critical9 python -B parents.py Wide/ww595
+parent55	primary	C.3	Wide/ww615	selected-components	point	not-run-in-full	-	compact local / fold_045 / revision:spectra+minors	-	parent 55 Critical9 python -B parents.py Wide/ww615
+parent56	primary	C.3	Wide/ww630	selected-components	point	not-run-in-full	-	compact local / fold_045 / revision:spectra+minors	-	parent 56 Critical9 python -B parents.py Wide/ww630
+parent57	primary	C.3	Wide/ww650	selected-components	point	not-run-in-full	-	compact local / fold_045 / revision:spectra+minors	-	parent 57 Critical9 python -B parents.py Wide/ww650
+parent58	primary	C.3	Wide/ww685	selected-components	point	not-run-in-full	-	compact local / fold_045 / revision:spectra+minors	-	parent 58 Critical9 python -B parents.py Wide/ww685
+parent59	primary	C.3	Wide/ww710	selected-components	point	not-run-in-full	-	compact local / fold_049 / revision:spectra+minors	-	parent 59 Critical9 python -B parents.py Wide/ww710
+parent60	primary	C.3	Wide/ww740	selected-components	point	not-run-in-full	-	compact local / fold_049 / revision:spectra+minors	-	parent 60 Critical9 python -B parents.py Wide/ww740
+parent61	primary	C.3	Wide/ww750	selected-components	point	not-run-in-full	-	compact local / fold_049 / revision:spectra+minors	-	parent 61 Critical9 python -B parents.py Wide/ww750
+parent62	primary	C.3	Link/lx505	selected-components	point	not-run-in-full	-	compact local / fold_049 / revision:spectra+minors	-	parent 62 Critical9 python -B parents.py Link/lx505
+parent63	primary	C.3	Link/lx575	selected-components	point	not-run-in-full	-	compact local / fold_053 / revision:spectra+minors	-	parent 63 Critical9 python -B parents.py Link/lx575
+parent64	primary	C.3	Link/lx586	selected-components	point	not-run-in-full	-	compact local / fold_053 / revision:spectra+minors	-	parent 64 Critical9 python -B parents.py Link/lx586
+parent65	primary	C.3	Link/lx605	selected-components	point	not-run-in-full	-	compact local / fold_053 / revision:spectra+minors	-	parent 65 Critical9 python -B parents.py Link/lx605
+parent66	primary	C.3	Link/lx662	selected-components	point	not-run-in-full	-	compact local / fold_053 / revision:spectra+minors	-	parent 66 Critical9 python -B parents.py Link/lx662
+parent67	primary	C.3	Link/lx675	selected-components	point	not-run-in-full	-	compact local / fold_057 / revision:spectra+minors	-	parent 67 Critical9 python -B parents.py Link/lx675
+parent68	alternative	other joins	Link/lx685	unselected	point	not-run-in-full	-	-	-	parent 68 Critical9 python -B parents.py Link/lx685
+parent69	alternative	other joins	Link/lx710	unselected	point	not-run-in-full	-	-	-	parent 69 Critical9 python -B parents.py Link/lx710
+parent70	alternative	other joins	Link/lx740	unselected	point	not-run-in-full	-	-	-	parent 70 Critical9 python -B parents.py Link/lx740
+parent71	primary	C.4	Block/ba52	selected-components	point	not-run-in-full	-	compact local / fold_057 / revision:spectra+minors	-	parent 71 Critical9 python -B parents.py Block/ba52
+parent72	primary	C.4	Block/ba54	selected-components	point	not-run-in-full	-	compact local / fold_057 / revision:spectra+minors	-	parent 72 Critical9 python -B parents.py Block/ba54
+parent73	primary	C.4	Block/bb54	selected-components	point	not-run-in-full	-	compact local / fold_057 / revision:spectra+minors	-	parent 73 Critical9 python -B parents.py Block/bb54
+parent74	alternative	other joins	Block/bx350	unselected	point	not-run-in-full	-	-	-	parent 74 Critical9 python -B parents.py Block/bx350
+parent75	alternative	other joins	Block/bx395	unselected	point	not-run-in-full	-	-	-	parent 75 Critical9 python -B parents.py Block/bx395
+parent76	alternative	other joins	Block/bx490	unselected	point	not-run-in-full	-	-	-	parent 76 Critical9 python -B parents.py Block/bx490
+parent77	alternative	other joins	Block/by350	unselected	point	not-run-in-full	-	-	-	parent 77 Critical9 python -B parents.py Block/by350
+parent78	primary	C.4	Block/ca56	selected-components	point	not-run-in-full	-	compact local / fold_061 / revision:spectra+minors	-	parent 78 Critical9 python -B parents.py Block/ca56
+parent79	primary	C.4	Block/cb52	selected-components	point	not-run-in-full	-	compact local / fold_061 / revision:spectra+minors	-	parent 79 Critical9 python -B parents.py Block/cb52
+parent80	primary	C.4	Block/cb56	selected-components	point	not-run-in-full	-	compact local / fold_061 / revision:spectra+minors	-	parent 80 Critical9 python -B parents.py Block/cb56
+parent81	alternative	other joins	Block/ki	unselected	point	not-run-in-full	-	-	-	parent 81 Critical9 python -B parents.py Block/ki
+parent82	alternative	other joins	Block/kj	unselected	point	not-run-in-full	-	-	-	parent 82 Critical9 python -B parents.py Block/kj
+parent83	alternative	other joins	Block/kk	unselected	point	not-run-in-full	-	-	-	parent 83 Critical9 python -B parents.py Block/kk
+parent84	alternative	other joins	Block/kl	unselected	point	not-run-in-full	-	-	-	parent 84 Critical9 python -B parents.py Block/kl
+parent85	alternative	other joins	Block/km	unselected	point	not-run-in-full	-	-	-	parent 85 Critical9 python -B parents.py Block/km
+parent86	alternative	other joins	Block/kn	unselected	point	not-run-in-full	-	-	-	parent 86 Critical9 python -B parents.py Block/kn
+parent87	alternative	other joins	Block/ko	unselected	point	not-run-in-full	-	-	-	parent 87 Critical9 python -B parents.py Block/ko
+parent88	alternative	other joins	Block/kp	unselected	point	not-run-in-full	-	-	-	parent 88 Critical9 python -B parents.py Block/kp
+parent89	alternative	other joins	Block/kq	unselected	point	not-run-in-full	-	-	-	parent 89 Critical9 python -B parents.py Block/kq
+parent90	primary	C.4	Block/ma	selected-components	point	not-run-in-full	-	compact local / fold_061 / revision:spectra+minors	-	parent 90 Critical9 python -B parents.py Block/ma
+parent91	primary	C.4	Block/mb	selected-components	point	not-run-in-full	-	compact local / fold_065 / revision:spectra+minors	-	parent 91 Critical9 python -B parents.py Block/mb
+parent92	primary	C.4	Block/mc	selected-components	point	not-run-in-full	-	compact local / fold_065 / revision:spectra+minors	-	parent 92 Critical9 python -B parents.py Block/mc
+parent93	primary	C.4	Block/md	selected-components	point	not-run-in-full	-	compact local / fold_065 / revision:spectra+minors	-	parent 93 Critical9 python -B parents.py Block/md
+parent94	alternative	other joins	Pulse/y395	unselected	point	not-run-in-full	-	-	-	parent 94 Critical9 python -B parents.py Pulse/y395
+parent95	alternative	other joins	Pulse/y490	unselected	point	not-run-in-full	-	-	-	parent 95 Critical9 python -B parents.py Pulse/y490
+parent96	alternative	other joins	Pulse/z350	unselected	point	not-run-in-full	-	-	-	parent 96 Critical9 python -B parents.py Pulse/z350
+parent97	alternative	other joins	Pulse/z395	unselected	point	not-run-in-full	-	-	-	parent 97 Critical9 python -B parents.py Pulse/z395
+parent98	alternative	other joins	Pulse/z490	unselected	point	not-run-in-full	-	-	-	parent 98 Critical9 python -B parents.py Pulse/z490
+parent99	alternative	other joins	Short/s525	unselected	point	not-run-in-full	-	-	-	parent 99 Critical9 python -B parents.py Short/s525
+parent100	alternative	other joins	Short/s526	unselected	point	not-run-in-full	-	-	-	parent 100 Critical9 python -B parents.py Short/s526
+parent101	alternative	other joins	Short/s555	unselected	point	not-run-in-full	-	-	-	parent 101 Critical9 python -B parents.py Short/s555
+parent102	alternative	other joins	Reach/rs556	unselected	point	not-run-in-full	-	-	-	parent 102 Critical9 python -B parents.py Reach/rs556
+parent103	alternative	other joins	Reach/rs640	unselected	point	not-run-in-full	-	-	-	parent 103 Critical9 python -B parents.py Reach/rs640
+parent104	primary	C.4	Gain/fa54	selected-components	point	not-run-in-full	-	compact local / fold_065 / revision:spectra+minors	-	parent 104 Critical9 python -B parents.py Gain/fa54
+parent105	primary	C.4	Gain/fa56	selected-components	point	not-run-in-full	-	compact local / fold_069 / revision:spectra+minors	-	parent 105 Critical9 python -B parents.py Gain/fa56
+parent106	primary	C.4	Gain/fb54	selected-components	point	not-run-in-full	-	compact local / fold_069 / revision:spectra+minors	-	parent 106 Critical9 python -B parents.py Gain/fb54
+parent107	primary	C.4	Gain/fb56	selected-components	point	not-run-in-full	-	compact local / fold_069 / revision:spectra+minors	-	parent 107 Critical9 python -B parents.py Gain/fb56
+parent108	primary	C.4	Gain/fc54	selected-components	point	not-run-in-full	-	compact local / fold_069 / revision:spectra+minors	-	parent 108 Critical9 python -B parents.py Gain/fc54
+parent109	primary	C.4	Gain/fc56	selected-components	point	not-run-in-full	-	compact local / fold_073 / revision:spectra+minors	-	parent 109 Critical9 python -B parents.py Gain/fc56
+parent110	primary	C.4	Gain/ga52	selected-components	point	not-run-in-full	-	compact local / fold_073 / revision:spectra+minors	-	parent 110 Critical9 python -B parents.py Gain/ga52
+parent111	primary	C.4	Gain/gb52	selected-components	point	not-run-in-full	-	compact local / fold_073 / revision:spectra+minors	-	parent 111 Critical9 python -B parents.py Gain/gb52
+parent112	primary	C.4	Gain/gc52	selected-components	point	not-run-in-full	-	compact local / fold_073 / revision:spectra+minors	-	parent 112 Critical9 python -B parents.py Gain/gc52
+parent113	alternative	other joins	Gain/i56	unselected	point	not-run-in-full	-	-	-	parent 113 Critical9 python -B parents.py Gain/i56
+parent114	alternative	other joins	Gain/i58	unselected	point	not-run-in-full	-	-	-	parent 114 Critical9 python -B parents.py Gain/i58
+parent115	alternative	other joins	Gain/i60	unselected	point	not-run-in-full	-	-	-	parent 115 Critical9 python -B parents.py Gain/i60
+parent116	alternative	other joins	Gain/j56	unselected	point	not-run-in-full	-	-	-	parent 116 Critical9 python -B parents.py Gain/j56
+parent117	alternative	other joins	Gain/j58	unselected	point	not-run-in-full	-	-	-	parent 117 Critical9 python -B parents.py Gain/j58
+parent118	alternative	other joins	Gain/j60	unselected	point	not-run-in-full	-	-	-	parent 118 Critical9 python -B parents.py Gain/j60
+parent119	alternative	other joins	Gain/ka	unselected	point	not-run-in-full	-	-	-	parent 119 Critical9 python -B parents.py Gain/ka
+parent120	alternative	other joins	Gain/kb	unselected	point	not-run-in-full	-	-	-	parent 120 Critical9 python -B parents.py Gain/kb
+parent121	alternative	other joins	Gain/kc	unselected	point	not-run-in-full	-	-	-	parent 121 Critical9 python -B parents.py Gain/kc
+parent122	alternative	other joins	Gain/kd	unselected	point	not-run-in-full	-	-	-	parent 122 Critical9 python -B parents.py Gain/kd
+parent123	alternative	other joins	Gain/ke	unselected	point	not-run-in-full	-	-	-	parent 123 Critical9 python -B parents.py Gain/ke
+parent124	alternative	other joins	Gain/kf	unselected	point	not-run-in-full	-	-	-	parent 124 Critical9 python -B parents.py Gain/kf
+parent125	primary	C.4	Gain/na	selected-components	point	not-run-in-full	-	compact local / fold_077 / revision:spectra+minors	-	parent 125 Critical9 python -B parents.py Gain/na
+parent126	primary	C.4	Gain/nb	selected-components	point	not-run-in-full	-	compact local / fold_077 / revision:spectra+minors	-	parent 126 Critical9 python -B parents.py Gain/nb
+parent127	primary	C.4	Gain/nc	selected-components	point	not-run-in-full	-	compact local / fold_077 / revision:spectra+minors	-	parent 127 Critical9 python -B parents.py Gain/nc
+parent128	primary	C.4	Gain/oa	selected-components	point	not-run-in-full	-	compact local / fold_077 / revision:spectra+minors	-	parent 128 Critical9 python -B parents.py Gain/oa
+parent129	primary	C.4	Gain/ob	selected-components	point	not-run-in-full	-	compact local / fold_081 / revision:spectra+minors	-	parent 129 Critical9 python -B parents.py Gain/ob
+parent130	primary	C.4	Gain/oc	selected-components	point	not-run-in-full	-	compact local / fold_081 / revision:spectra+minors	-	parent 130 Critical9 python -B parents.py Gain/oc
+trees1	primary	6,H	Blade/a578	selected-components	point	not-run-in-full	-	compact local / fold_081 / revision:spectra+minors	-	trees 1 Critical9 python -B trees.py Blade/a578
+trees2	primary	6,H	Blade/a612	selected-components	point	not-run-in-full	-	compact local / fold_081 / revision:spectra+minors	-	trees 2 Critical9 python -B trees.py Blade/a612
+trees3	primary	6,H	Blade/a630	selected-components	point	not-run-in-full	-	compact local / fold_085 / revision:spectra+minors	-	trees 3 Critical9 python -B trees.py Blade/a630
+trees4	primary	6,H	Blade/a650	selected-components	point	not-run-in-full	-	compact local / fold_085 / revision:spectra+minors	-	trees 4 Critical9 python -B trees.py Blade/a650
+trees5	primary	6,H	Blade/a660	selected-components	point	not-run-in-full	-	compact local / fold_085 / revision:spectra+minors	-	trees 5 Critical9 python -B trees.py Blade/a660
+trees6	primary	6,H	Blade/ax595	selected-components	point	not-run-in-full	-	compact local / fold_085 / revision:spectra+minors	-	trees 6 Critical9 python -B trees.py Blade/ax595
+trees7	primary	6,H	Blade/b630	selected-components	point	not-run-in-full	-	compact local / fold_089 / revision:spectra+minors	-	trees 7 Critical9 python -B trees.py Blade/b630
+trees8	primary	6,H	Blade/b650	selected-components	point	not-run-in-full	-	compact local / fold_089 / revision:spectra+minors	-	trees 8 Critical9 python -B trees.py Blade/b650
+trees9	primary	6,H	Blade/b660	selected-components	point	not-run-in-full	-	compact local / fold_089 / revision:spectra+minors	-	trees 9 Critical9 python -B trees.py Blade/b660
+trees10	primary	6,H	Blade/by577	selected-components	point	not-run-in-full	-	compact local / fold_089 / revision:spectra+minors	-	trees 10 Critical9 python -B trees.py Blade/by577
+trees11	primary	6,H	Blade/by595	selected-components	point	not-run-in-full	-	compact local / fold_093 / revision:spectra+minors	-	trees 11 Critical9 python -B trees.py Blade/by595
+trees12	primary	6,H	Blade/by612	selected-components	point	not-run-in-full	-	compact C9.3 / fold_093 / revision:spectra+minors	-	trees 12 Critical9 python -B trees.py Blade/by612
+trees13	primary	6,H	Blade/j672	selected-components	point	not-run-in-full	-	compact local / fold_093 / revision:spectra+minors	-	trees 13 Critical9 python -B trees.py Blade/j672
+trees14	primary	6,H	Blade/j685	selected-components	point	not-run-in-full	-	compact local / fold_093 / revision:spectra+minors	-	trees 14 Critical9 python -B trees.py Blade/j685
+trees15	primary	6,H	Blade/j710	selected-components	point	not-run-in-full	-	compact local / fold_097 / revision:spectra+minors	-	trees 15 Critical9 python -B trees.py Blade/j710
+trees16	primary	6,H	Blade/j735	selected-components	point	not-run-in-full	-	compact local / fold_097 / revision:spectra+minors	-	trees 16 Critical9 python -B trees.py Blade/j735
+trees17	primary	6,H	Forge/f12p	selected-components	point	not-run-in-full	-	compact local / fold_097 / revision:spectra+minors	-	trees 17 Critical9 python -B trees.py Forge/f12p
+trees18	primary	6,H	Forge/f12r	selected-components	point	not-run-in-full	-	compact local / fold_097 / revision:spectra+minors	-	trees 18 Critical9 python -B trees.py Forge/f12r
+trees19	primary	6,H	Forge/f12s	selected-components	point	not-run-in-full	-	compact local / fold_101 / revision:spectra+minors	-	trees 19 Critical9 python -B trees.py Forge/f12s
+trees20	primary	6,H	Forge/f12t	selected-components	point	not-run-in-full	-	compact local / fold_101 / revision:spectra+minors	-	trees 20 Critical9 python -B trees.py Forge/f12t
+trees21	primary	6,H	Forge/f12z	selected-components	point	not-run-in-full	-	compact local / fold_101 / revision:spectra+minors	-	trees 21 Critical9 python -B trees.py Forge/f12z
+trees22	primary	6,H	Forge/g1m	selected-components	point	not-run-in-full	-	compact local / fold_101 / revision:spectra+minors	-	trees 22 Critical9 python -B trees.py Forge/g1m
+trees23	primary	6,H	Forge/g1n	selected-components	point	not-run-in-full	-	compact local / fold_105 / revision:spectra+minors	-	trees 23 Critical9 python -B trees.py Forge/g1n
+trees24	primary	6,H	Forge/g2m	selected-components	point	not-run-in-full	-	compact local / fold_105 / revision:spectra+minors	-	trees 24 Critical9 python -B trees.py Forge/g2m
+trees25	primary	6,H	Forge/g2n	selected-components	point	not-run-in-full	-	compact local / fold_105 / revision:spectra+minors	-	trees 25 Critical9 python -B trees.py Forge/g2n
+trees26	primary	6,H	Forge/h34s	selected-components	point	not-run-in-full	-	compact local / fold_105 / revision:spectra+minors	-	trees 26 Critical9 python -B trees.py Forge/h34s
+trees27	primary	6,H	Forge/h34t	selected-components	point	not-run-in-full	-	compact local / fold_109 / revision:spectra+minors	-	trees 27 Critical9 python -B trees.py Forge/h34t
+trees28	primary	6,H	Forge/h34z	selected-components	point	not-run-in-full	-	compact local / fold_109 / revision:spectra+minors	-	trees 28 Critical9 python -B trees.py Forge/h34z
+trees29	primary	6,H	Forge/h3m	selected-components	point	not-run-in-full	-	compact C9.3 / fold_109 / revision:spectra+minors	-	trees 29 Critical9 python -B trees.py Forge/h3m
+trees30	primary	6,H	Forge/h3n	selected-components	point	not-run-in-full	-	compact local / fold_109 / revision:spectra+minors	-	trees 30 Critical9 python -B trees.py Forge/h3n
+trees31	primary	6,H	Forge/h3q	selected-components	point	not-run-in-full	-	compact local / fold_113 / revision:spectra+minors	-	trees 31 Critical9 python -B trees.py Forge/h3q
+trees32	primary	6,H	Forge/h4m	selected-components	point	not-run-in-full	-	compact local / fold_113 / revision:spectra+minors	-	trees 32 Critical9 python -B trees.py Forge/h4m
+trees33	primary	6,H	Forge/h4n	selected-components	point	not-run-in-full	-	compact local / fold_113 / revision:spectra+minors	-	trees 33 Critical9 python -B trees.py Forge/h4n
+trees34	primary	6,H	Forge/h4q	selected-components	point	not-run-in-full	-	compact local / fold_113 / revision:spectra+minors	-	trees 34 Critical9 python -B trees.py Forge/h4q
+joins1	mixed	C	-	local-direct	reduced	not-run-in-full	6bec4703085610701b8106d4b8ec9c677eefc53457daa31fb928c3d397bbc572	-	includes alternative paths	joins 1 Critical9/Critical8 python -B replay.py --joins --interior
+joins2	primary	C	-	C93-direct	reduced	exit-0	f0d7dd4bbb738a93ded3c693ff03e81066b2004dbc0785687f9a97f180eea226	-	-	joins 2 Critical9/Critical8/thirdref python -B ContactAffine.py
+joins3	diagnostic	E	-	outside	reduced	not-run-in-full	-	-	-	joins 3 Critical9/int9 python -B check.py --final
+joins4	mixed	6,H	-	local-direct	reduced	not-run-in-full	847f7db6417dda437023b73d5545555349a56c212f4ffdde740972b711dec06d	-	includes alternative cover	joins 4 Critical9 python -B replay.py
+audit1	cross-check	2,4-6	-	outside	same-command	not-run-in-full	-	-	-	audit 1 Critical9/highref9 python -B audit.py
+audit2	cross-check	2,4-6	-	outside	same-command	not-run-in-full	-	-	-	audit 2 Critical9/highref9 python -B doubleaudit.py
+audit3	cross-check	2,4-6	-	outside	same-command	not-run-in-full	-	-	-	audit 3 Critical9/large9 python -B double_audit.py
+audit4	cross-check	2,4-6	-	outside	same-command	not-run-in-full	-	-	-	audit 4 Critical9/pairref9 python -B square.py
+audit5	cross-check	2,4-6	-	outside	same-command	not-run-in-full	-	-	-	audit 5 Critical9/pairref9 python -B review.py
+audit6	cross-check	2,4-6	-	outside	same-command	not-run-in-full	-	-	-	audit 6 Critical9/bounds9 python -B future.py
+audit7	cross-check	2,4-6	-	outside	same-command	not-run-in-full	-	-	-	audit 7 Critical9/refcurve9 python -B base.py
+audit8	cross-check	2,4-6	-	outside	same-command	not-run-in-full	-	-	-	audit 8 Critical9/coldderive9 python -B contactcold.py
+audit9	cross-check	2,4-6	-	outside	same-command	not-run-in-full	-	-	-	audit 9 Critical9/coldderive9 python -B arccold.py
+audit10	cross-check	2,4-6	-	outside	same-command	not-run-in-full	-	-	-	audit 10 Critical9/coldattack9 python -B contact_cold.py
+audit11	cross-check	2,4-6	-	outside	same-command	not-run-in-full	-	-	-	audit 11 Critical9/bladeref9 python -B release.py
+audit12	cross-check	2,4-6	-	outside	reduced	not-run-in-full	-	-	-	audit 12 Critical9/forgeref9 python -B audit.py
