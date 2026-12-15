@@ -1,0 +1,165 @@
+stage	ordinal	key	paper	bound	compactLeaves	selected	compactRun	cwd
+parent	1	Six/p52	C.3	T-Ucap	108315	1	-	Critical9
+parent	2	Six/p555	C.3	T-Ucap	108419	1	-	Critical9
+parent	3	Six/p595	C.3	T-Ucap	108925	1	-	Critical9
+parent	4	Six/p635	C.3	T-Ucap	108674	1	-	Critical9
+parent	5	Six/p660	C.3	T-Ucap	108147	1	leaves_Six+p660	Critical9
+parent	6	Six/q475	C.3	T-Ucap	108002	1	-	Critical9
+parent	7	Six/q535	C.3	T-Ucap	108304	1	-	Critical9
+parent	8	Six/q650	C.3	T-Ucap	107998	1	-	Critical9
+parent	9	Six/r500	C.3	T-Ucap	107959	1	-	Critical9
+parent	10	Six/r575	C.3	T-Ucap	108835	1	-	Critical9
+parent	11	Six/r585	C.3	T-Ucap	109020	1	-	Critical9
+parent	12	Six/r605	C.3	T-Ucap	109499	1	-	Critical9
+parent	13	Six/r615	C.3	T-Ucap	109100	1	-	Critical9
+parent	14	Six/s1	other joins	-	108426	0	-	Critical9
+parent	15	Six/s2	other joins	-	109692	0	-	Critical9
+parent	16	High/h680	C.3	T-Ucap	107954	1	-	Critical9
+parent	17	High/h740	C.3	T-Ucap	107707	1	-	Critical9
+parent	18	High/h770	C.3	T-Ucap	107670	1	-	Critical9
+parent	19	High/hs710	C.3	T-Ucap	107783	1	-	Critical9
+parent	20	Peak/e595	C.3	T-Ucap	108487	1	-	Critical9
+parent	21	Peak/hx670	C.3	T-Ucap	108685	1	-	Critical9
+parent	22	Peak/hx710	C.3	T-Ucap	107897	1	-	Critical9
+parent	23	Peak/hx740	C.3	T-Ucap	107742	1	-	Critical9
+parent	24	Peak/hx770	C.3	T-Ucap	107677	1	-	Critical9
+parent	25	Peak/hy685	C.3	T-Ucap	108014	1	-	Critical9
+parent	26	Peak/hy700	other joins	-	107982	0	-	Critical9
+parent	27	Peak/hy730	other joins	-	107787	0	-	Critical9
+parent	28	Peak/hy750	other joins	-	107752	0	-	Critical9
+parent	29	Peak/pa575	C.3	T-Ucap	108749	1	-	Critical9
+parent	30	Peak/pa605	C.3	T-Ucap	108822	1	-	Critical9
+parent	31	Peak/pa615	C.3	T-Ucap	108703	1	-	Critical9
+parent	32	Peak/pa660	C.3	T-Ucap	108291	1	-	Critical9
+parent	33	Peak/pb605	C.3	T-Ucap	108999	1	-	Critical9
+parent	34	Peak/pb615	C.3	T-Ucap	108731	1	-	Critical9
+parent	35	Peak/pb660	C.3	T-Ucap	109259	1	-	Critical9
+parent	36	Peak/pc498	other joins	-	108760	0	-	Critical9
+parent	37	Peak/pc595	C.3	T-Ucap	108558	1	-	Critical9
+parent	38	Peak/pe498	other joins	-	109280	0	-	Critical9
+parent	39	Peak/ps535	C.3	T-Ucap	108188	1	-	Critical9
+parent	40	Peak/ps555	C.3	T-Ucap	108837	1	-	Critical9
+parent	41	Peak/ps650	C.3	T-Ucap	108506	1	-	Critical9
+parent	42	Echo/ea588	C.3	T-Ucap	108347	1	-	Critical9
+parent	43	Echo/ea590	other joins	-	108444	0	-	Critical9
+parent	44	Echo/eb575	C.3	T-Ucap	108440	1	-	Critical9
+parent	45	Echo/eb580	C.3	T-Ucap	108357	1	-	Critical9
+parent	46	Echo/eb632	other joins	-	108025	0	-	Critical9
+parent	47	Echo/ex630	C.3	T-Ucap	109748	1	-	Critical9
+parent	48	Echo/ex655	C.3	T-Ucap	107956	1	-	Critical9
+parent	49	Wide/ww487	C.3	T-Ucap	107906	1	-	Critical9
+parent	50	Wide/ww500	other joins	-	109033	0	-	Critical9
+parent	51	Wide/ww525	C.3	T-Ucap	108094	1	-	Critical9
+parent	52	Wide/ww540	C.3	T-Ucap	108090	1	-	Critical9
+parent	53	Wide/ww555	C.3	T-Ucap	108316	1	-	Critical9
+parent	54	Wide/ww595	C.3	T-Ucap	108891	1	-	Critical9
+parent	55	Wide/ww615	C.3	T-Ucap	108843	1	-	Critical9
+parent	56	Wide/ww630	C.3	T-Ucap	108273	1	-	Critical9
+parent	57	Wide/ww650	C.3	T-Ucap	108099	1	-	Critical9
+parent	58	Wide/ww685	C.3	T-Ucap	108831	1	-	Critical9
+parent	59	Wide/ww710	C.3	T-Ucap	107953	1	-	Critical9
+parent	60	Wide/ww740	C.3	T-Ucap	107776	1	-	Critical9
+parent	61	Wide/ww750	C.3	T-Ucap	107845	1	-	Critical9
+parent	62	Link/lx505	C.3	T-Ucap	107978	1	-	Critical9
+parent	63	Link/lx575	C.3	T-Ucap	108186	1	-	Critical9
+parent	64	Link/lx586	C.3	T-Ucap	108155	1	-	Critical9
+parent	65	Link/lx605	C.3	T-Ucap	108150	1	-	Critical9
+parent	66	Link/lx662	C.3	T-Ucap	107764	1	-	Critical9
+parent	67	Link/lx675	C.3	T-Ucap	108054	1	-	Critical9
+parent	68	Link/lx685	other joins	-	108323	0	-	Critical9
+parent	69	Link/lx710	other joins	-	107969	0	-	Critical9
+parent	70	Link/lx740	other joins	-	107767	0	-	Critical9
+parent	71	Block/ba52	C.4	T-Ucap	107962	1	-	Critical9
+parent	72	Block/ba54	C.4	T-Ucap	108321	1	-	Critical9
+parent	73	Block/bb54	C.4	T-Ucap	108116	1	-	Critical9
+parent	74	Block/bx350	other joins	-	108659	0	-	Critical9
+parent	75	Block/bx395	other joins	-	108287	0	-	Critical9
+parent	76	Block/bx490	other joins	-	108209	0	-	Critical9
+parent	77	Block/by350	other joins	-	108551	0	-	Critical9
+parent	78	Block/ca56	C.4	T-Ucap	109121	1	-	Critical9
+parent	79	Block/cb52	C.4	T-Ucap	107979	1	-	Critical9
+parent	80	Block/cb56	C.4	T-Ucap	108398	1	-	Critical9
+parent	81	Block/ki	other joins	-	108639	0	-	Critical9
+parent	82	Block/kj	other joins	-	108231	0	-	Critical9
+parent	83	Block/kk	other joins	-	108188	0	-	Critical9
+parent	84	Block/kl	other joins	-	108520	0	-	Critical9
+parent	85	Block/km	other joins	-	108243	0	-	Critical9
+parent	86	Block/kn	other joins	-	108213	0	-	Critical9
+parent	87	Block/ko	other joins	-	108346	0	-	Critical9
+parent	88	Block/kp	other joins	-	108168	0	-	Critical9
+parent	89	Block/kq	other joins	-	108230	0	-	Critical9
+parent	90	Block/ma	C.4	T-Ucap	107775	1	-	Critical9
+parent	91	Block/mb	C.4	T-Ucap	107757	1	-	Critical9
+parent	92	Block/mc	C.4	T-Ucap	107877	1	-	Critical9
+parent	93	Block/md	C.4	T-Ucap	107884	1	-	Critical9
+parent	94	Pulse/y395	other joins	-	108648	0	-	Critical9
+parent	95	Pulse/y490	other joins	-	108928	0	-	Critical9
+parent	96	Pulse/z350	other joins	-	109163	0	-	Critical9
+parent	97	Pulse/z395	other joins	-	108642	0	-	Critical9
+parent	98	Pulse/z490	other joins	-	108624	0	-	Critical9
+parent	99	Short/s525	other joins	-	108136	0	-	Critical9
+parent	100	Short/s526	other joins	-	108400	0	-	Critical9
+parent	101	Short/s555	other joins	-	108513	0	-	Critical9
+parent	102	Reach/rs556	other joins	-	108401	0	-	Critical9
+parent	103	Reach/rs640	other joins	-	107975	0	-	Critical9
+parent	104	Gain/fa54	C.4	T-Ucap	107918	1	-	Critical9
+parent	105	Gain/fa56	C.4	T-Ucap	108024	1	-	Critical9
+parent	106	Gain/fb54	C.4	T-Ucap	107963	1	-	Critical9
+parent	107	Gain/fb56	C.4	T-Ucap	108085	1	-	Critical9
+parent	108	Gain/fc54	C.4	T-Ucap	108136	1	-	Critical9
+parent	109	Gain/fc56	C.4	T-Ucap	108485	1	-	Critical9
+parent	110	Gain/ga52	C.4	T-Ucap	107895	1	-	Critical9
+parent	111	Gain/gb52	C.4	T-Ucap	107876	1	-	Critical9
+parent	112	Gain/gc52	C.4	T-Ucap	107987	1	-	Critical9
+parent	113	Gain/i56	other joins	-	108085	0	-	Critical9
+parent	114	Gain/i58	other joins	-	108142	0	-	Critical9
+parent	115	Gain/i60	other joins	-	108521	0	-	Critical9
+parent	116	Gain/j56	other joins	-	108249	0	-	Critical9
+parent	117	Gain/j58	other joins	-	108307	0	-	Critical9
+parent	118	Gain/j60	other joins	-	108175	0	-	Critical9
+parent	119	Gain/ka	other joins	-	108621	0	-	Critical9
+parent	120	Gain/kb	other joins	-	108702	0	-	Critical9
+parent	121	Gain/kc	other joins	-	108317	0	-	Critical9
+parent	122	Gain/kd	other joins	-	108310	0	-	Critical9
+parent	123	Gain/ke	other joins	-	108239	0	-	Critical9
+parent	124	Gain/kf	other joins	-	107954	0	-	Critical9
+parent	125	Gain/na	C.4	T-Ucap	107767	1	-	Critical9
+parent	126	Gain/nb	C.4	T-Ucap	107792	1	-	Critical9
+parent	127	Gain/nc	C.4	T-Ucap	107787	1	-	Critical9
+parent	128	Gain/oa	C.4	T-Ucap	107843	1	-	Critical9
+parent	129	Gain/ob	C.4	T-Ucap	107865	1	-	Critical9
+parent	130	Gain/oc	C.4	T-Ucap	107851	1	-	Critical9
+trees	1	Blade/a578	6,H	T-total	108755	1	-	Critical9
+trees	2	Blade/a612	6,H	T-total	108752	1	-	Critical9
+trees	3	Blade/a630	6,H	T-total	109651	1	-	Critical9
+trees	4	Blade/a650	6,H	T-total	107992	1	-	Critical9
+trees	5	Blade/a660	6,H	T-total	109364	1	-	Critical9
+trees	6	Blade/ax595	6,H	T-total	110199	1	-	Critical9
+trees	7	Blade/b630	6,H	T-total	109473	1	-	Critical9
+trees	8	Blade/b650	6,H	T-total	108080	1	-	Critical9
+trees	9	Blade/b660	6,H	T-total	109352	1	-	Critical9
+trees	10	Blade/by577	6,H	T-total	108922	1	-	Critical9
+trees	11	Blade/by595	6,H	T-total	110345	1	-	Critical9
+trees	12	Blade/by612	6,H	T-total	109862	1	leaves_Blade+by612	Critical9
+trees	13	Blade/j672	6,H	T-total	109009	1	-	Critical9
+trees	14	Blade/j685	6,H	T-total	108885	1	-	Critical9
+trees	15	Blade/j710	6,H	T-total	108001	1	-	Critical9
+trees	16	Blade/j735	6,H	T-total	108012	1	-	Critical9
+trees	17	Forge/f12p	6,H	T-total	108571	1	-	Critical9
+trees	18	Forge/f12r	6,H	T-total	109490	1	-	Critical9
+trees	19	Forge/f12s	6,H	T-total	108831	1	-	Critical9
+trees	20	Forge/f12t	6,H	T-total	108560	1	-	Critical9
+trees	21	Forge/f12z	6,H	T-total	108665	1	-	Critical9
+trees	22	Forge/g1m	6,H	T-total	108421	1	-	Critical9
+trees	23	Forge/g1n	6,H	T-total	108451	1	-	Critical9
+trees	24	Forge/g2m	6,H	T-total	108538	1	-	Critical9
+trees	25	Forge/g2n	6,H	T-total	108323	1	-	Critical9
+trees	26	Forge/h34s	6,H	T-total	108899	1	-	Critical9
+trees	27	Forge/h34t	6,H	T-total	108906	1	-	Critical9
+trees	28	Forge/h34z	6,H	T-total	109051	1	-	Critical9
+trees	29	Forge/h3m	6,H	T-total	108604	1	leaves_Forge+h3m	Critical9
+trees	30	Forge/h3n	6,H	T-total	108350	1	-	Critical9
+trees	31	Forge/h3q	6,H	T-total	109116	1	-	Critical9
+trees	32	Forge/h4m	6,H	T-total	108207	1	-	Critical9
+trees	33	Forge/h4n	6,H	T-total	108151	1	-	Critical9
+trees	34	Forge/h4q	6,H	T-total	109244	1	-	Critical9

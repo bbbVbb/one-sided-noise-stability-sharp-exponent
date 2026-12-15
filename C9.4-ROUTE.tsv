@@ -1,0 +1,286 @@
+stage	ordinal	role	paper	obligation	parents	key	C92_at_cutoff	C93_command	C93_additional	fresh_log	command
+quick	1	primary	B	low stationary contradiction	old31	-	reduced	exit-0	-	quick1.log	quick 1 . python -B shortcut.py
+quick	2	primary	C.4	short stationary transfer	Block/Gain, G	-	reduced	exit-0	-	quick2.log	quick 2 . python -B verify_middle.py Critical9/Critical8
+quick	3	primary	2	upper bound and isolation	-	-	reduced	exit-0	-	quick3.log	quick 3 Critical9/auditglobal9 python -B contact9.py
+quick	4	cross-check	4,6	alternate interval assembly	ordinary, points	-	reduced	exit-0	-	quick4.log	quick 4 Critical9/auditglobal9 python -B mid.py --both
+old	1	primary	E	scalar supports	-	-	same-command	exit-0	-	old1.log	old 1 Critical9/Critical8/Order98Round7/Checks/fundamental7 python -B scalars.py
+old	2	primary	F	amplitude box	-	-	open	exit-0	-	old2.log	old 2 Critical9/Critical8/Order98Round7/Lower64/mid/Lower64/Audit python -B AmplitudeWide.py
+old	3	primary	A	left tenth moment	-	-	open	exit-0	-	old3.log	old 3 Critical9/Critical8/Order98Round7/Round6/Round5/auditlow python -B LowCold.py
+old	4	primary	A	left tenth moment	-	-	open	exit-0	-	old4.log	old 4 Critical9/Critical8/Order98Round7/Round6/Round5/auditlow python -B NearCold.py
+old	5	primary	A	right tenth moment	-	-	follow-up	not-run-in-full	-	-	old 5 Critical9/Critical8/Order98Round7/Round6/Round5/high python -B HighTen.py
+old	6	primary	A	right tenth moment	-	-	follow-up	not-run-in-full	-	-	old 6 Critical9/Critical8/Order98Round7/Round6/Round5/upper/Upper python -B wide.py
+old	7	primary	A	small weight stationarity	old3-6	-	follow-up	not-run-in-full	-	-	old 7 Critical9/Critical8/Order98Round7/Round6/Round5/upper/Upper python -B check.py
+old	8	primary	A	small weight stationarity	old3-6	-	open	exit-0	-	old8.log	old 8 Critical9/Critical8/Order98Round7/Round6/Round5/out/Low python -B verify.py
+old	9	primary	A	small weight stationarity	old3-6	-	open	exit-0	-	old9.log	old 9 Critical9/Critical8/Order98Round7/Round6/Round5/lead/band python -B checkband.py
+old	10	cross-check	A	local majority contact arithmetic	quick3	-	open	exit-0	-	old10.log	old 10 Critical9/Critical8/Order98Round7/Round6/Round5/critical python -B contact.py
+old	11	primary	A	majority inner ball	quick3	-	open	exit-0	-	old11.log	old 11 Critical9/Critical8/Order98Round7/Round6/Round5/critical python -B join.py
+old	12	primary	A	majority inner annulus	-	-	open	exit-0	-	old12.log	old 12 Critical9/Critical8/Order98Round7/Round6/Round5/major/ten python -B verify.py
+old	13	primary	A	weighted threshold balls	-	-	open	exit-0	-	old13.log	old 13 Critical9/Critical8/Order98Round7/Round6/Round5/hunt/freeze python -B Weighted.py
+old	14	primary	A	weighted threshold balls	-	-	open	exit-0	-	old14.log	old 14 Critical9/Critical8/Order98Round7/Round6/Round5/hunt/extensions/freeze python -B BoundFinal.py
+old	15	primary	A,C,F	prefix caps and fourth sums	threshold balls	-	reduced	not-run-in-full	-	-	old 15 Critical9/Critical8/Order98Round7/Prior/independent7 python -B head_check.py ../../Round6
+old	16	primary	A,C,F	prefix caps and fourth sums	threshold balls	-	reduced	not-run-in-full	-	-	old 16 Critical9/Critical8/Order98Round7/Round6/Heads/heads/Sharp python -B test.py S2_475000_500000_672912_0.json
+old	17	primary	A,C,F	prefix caps and fourth sums	threshold balls	-	reduced	not-run-in-full	-	-	old 17 Critical9/Critical8/Order98Round7/Round6/Round5/cap/Middle python -B first.py
+old	18	primary	A,C,F	prefix caps and fourth sums	threshold balls	-	open	exit-0	-	old18.log	old 18 Critical9/Critical8/Order98Round7/Round6/Heads/heads/Spread python -B check.py
+old	19	primary	A,D	biased slices and large influence	-	-	open	exit-0	-	old19.log	old 19 Critical9/Critical8/Order98Round7/Round6/Round5/near python -B Cap.py
+old	20	primary	A,D	biased slices and large influence	-	-	open	exit-0	-	old20.log	old 20 Critical9/Critical8/Order98Round7/Round6/Round5/near python -B near10.py
+old	21	primary	A,D	biased slices and large influence	-	-	open	exit-0	-	old21.log	old 21 Critical9/Critical8/Order98Round7/Round6/Round5/near python -B bridge.py
+old	22	primary	A,D	biased slices and large influence	-	-	open	exit-0	-	old22.log	old 22 Critical9/Critical8/Order98Round7/Round6/Round5/near/ends python -B level.py
+old	23	primary	A,D	biased slices and large influence	-	-	open	exit-0	-	old23.log	old 23 Critical9/Critical8/Order98Round7/Round6/Round5/near/ends python -B vends.py
+old	24	primary	D	ga, gaext and half spatial rows	old19	-	open	exit-0	-	old24.log	old 24 Critical9/Critical8/Order98Round7/Round6/Round5/near/ends python -B vga.py
+old	25	primary	D	ga, gaext and half spatial rows	old19	-	open	exit-0	-	old25.log	old 25 Critical9/Critical8/Order98Round7/Round6/Round5/near/ends python -B vgext.py
+old	26	primary	D	ga, gaext and half spatial rows	old19	-	open	exit-0	-	old26.log	old 26 Critical9/Critical8/Order98Round7/Round6/Round5/near/ends python -B vhalf.py
+old	27	primary	A,D	SimpleG and TightG before imposing stationarity	old22	-	open	exit-0	-	old27.log	old 27 Critical9/Critical8/Order98Round7/Round6/Round5/mid/ProofMid python -B check.py
+old	28	primary	C,D	Verified630 and Verified640 physical rows	old19	-	open	exit-0	-	old28.log	old 28 Critical9/Critical8/Order98Round7/Round6/Round5/mid50/Verified630 python -B verify.py
+old	29	primary	C,D	Verified630 and Verified640 physical rows	old19	-	open	exit-0	-	old29.log	old 29 Critical9/Critical8/Order98Round7/Round6/Round5/mid50/Verified640 python -B verify.py
+old	30	primary	A	Proof49Low two-slice parent	-	-	open	exit-0	-	old30.log	old 30 Critical9/Critical8/Order98Round7/Round6/Mid/mid/Proof49Low python -B check.py
+old	31	primary	B,C	out/G incl. seven rows	-	-	reduced	not-run-in-full	-	-	old 31 Critical9/Critical8/Order98Round7/Round6/Round5/out/G python -B verify.py
+old	32	primary	A	GSharp and GEdge	old18	-	follow-up	not-run-in-full	-	-	old 32 Critical9/Critical8/Order98Round7/Round6/Round5/out/GSharp python -B verify.py
+old	33	primary	A	GSharp and GEdge	old18	-	follow-up	not-run-in-full	-	-	old 33 Critical9/Critical8/Order98Round7/Round6/Round5/out/GEdge python -B verify.py
+old	34	primary	C,D	upper/G, auxiliary caps, curvature, Wide98	-	-	follow-up	not-run-in-full	-	-	old 34 Critical9/Critical8/Order98Round7/Round6/Round5/upper/G python -B check.py
+old	35	primary	C,D	upper/G, auxiliary caps, curvature, Wide98	-	-	open	exit-0	-	old35.log	old 35 Critical9/Critical8/Order98Round7/Round6/Round5/auditWinSpec python -B caps.py
+old	36	primary	C,D	upper/G, auxiliary caps, curvature, Wide98	-	-	follow-up	not-run-in-full	-	-	old 36 Critical9/Critical8/Order98Round7/Round6/Round5/center/Curvature python -B Check.py
+old	37	primary	C,D	upper/G, auxiliary caps, curvature, Wide98	-	-	follow-up	not-run-in-full	-	-	old 37 Critical9/Critical8/Order98Round7/Round6/Round5/Wide98/Left python -B cert.py
+old	38	primary	C,D	upper/G, auxiliary caps, curvature, Wide98	-	-	follow-up	not-run-in-full	-	-	old 38 Critical9/Critical8/Order98Round7/Round6/Round5/Wide98/Left python -B extra.py
+old	39	primary	C,D	Low61, Low62, bands, caps	-	-	follow-up	not-run-in-full	-	-	old 39 Critical9/Critical8/Order98Round7/Round6/Small/small/Low61 python -B check.py
+old	40	primary	C,D	Low61, Low62, bands, caps	-	-	follow-up	not-run-in-full	-	-	old 40 Critical9/Critical8/Order98Round7/Round6/Low62/mid/Low62 python -B check.py
+old	41	primary	C,D	Low61, Low62, bands, caps	-	-	follow-up	not-run-in-full	-	-	old 41 Critical9/Critical8/Order98Round7/Round6/High/upper/LowBand python -B verify.py
+old	42	primary	C,D	Low61, Low62, bands, caps	-	-	follow-up	not-run-in-full	-	-	old 42 Critical9/Critical8/Order98Round7/Round6/High/upper/LowPlus python -B verify.py
+old	43	primary	C,D	Low61, Low62, bands, caps	-	-	follow-up	not-run-in-full	-	-	old 43 Critical9/Critical8/Order98Round7/Round6/Plus/upper/LowCaps python -B verify.py
+old	44	primary	C,D	Low61, Low62, bands, caps	-	-	follow-up	not-run-in-full	-	-	old 44 Critical9/Critical8/Order98Round7/Round6/End63/upper/BandEnd python -B verify.py
+old	45	primary	C,D	Max spatial, tail and spectral parents	-	-	follow-up	not-run-in-full	see separate Max point runs	-	old 45 Critical9/Critical8/Order98Round7/Round6/High/upper/Max python -B verify.py
+old	46	primary	A,D	biased slices and large influence	-	-	reduced	not-run-in-full	-	-	old 46 Critical9/Critical8/Order98Round7/Round6/Round5/near/ends python -B aextra.py
+branches	1	primary	A	majority outer annulus	-	-	open	exit-0	-	branches1.log	branches 1 Critical9/Critical8/major8/freeze python -B check8.py
+branches	2	primary	A	five-bit gate	-	-	open	exit-0	-	branches2.log	branches 2 Critical9/Critical8/five8 python -B endpoints.py
+branches	3	primary	A	five-bit gate	-	-	open	exit-0	-	branches3.log	branches 3 Critical9/Critical8/five8 python -B inner.py
+branches	4	primary	A	five-bit gate	-	-	open	not-run-in-full	see five-bit batch register	-	branches 4 Critical9/Critical8/five8 python -B outer.py
+branches	5	primary	A	odd gates 7 through 13	old5,6	-	open	exit-0	-	branches5.log	branches 5 Critical9/Critical8/gates79 python -B final79.py 7 9
+branches	6	primary	A	odd gates 7 through 13	old5,6	-	open	exit-0	-	branches6.log	branches 6 Critical9/Critical8/gates79 python -B final79.py 11 13
+branches	7	primary	A	weighted gates	branches2-6, old5,6	-	open	exit-0	-	branches7.log	branches 7 Critical9/Critical8/weighted8 python -B support.py
+branches	8	primary	A	weighted gates	branches2-6, old5,6	-	open	exit-0	-	branches8.log	branches 8 Critical9/Critical8/weighted8 python -B orbit8.py
+branches	9	primary	A	weighted gates	branches2-6, old5,6	-	open	exit-0	-	branches9.log	branches 9 Critical9/Critical8/weighted8 python -B joint8.py
+branches	10	primary	A	weighted gates	branches2-6, old5,6	-	open	exit-0	-	branches10.log	branches 10 Critical9/Critical8/weighted8 python -B close8.py
+branches	11	primary	A	weighted gates	branches2-6, old5,6	-	open	exit-0	-	branches11.log	branches 11 Critical9/Critical8/weightplus python -B gate.py
+branches	12	primary	A	weighted gates	branches2-6, old5,6	-	open	exit-0	-	branches12.log	branches 12 Critical9/Critical8/weightplus python -B gate13.py
+branches	13	link	A	head and interval links	branches11,12	-	open	exit-0	-	branches13.log	branches 13 Critical9/Critical8/weightplus python -B support_plus.py
+branches	14	primary	A	head caps	old15-17, threshold balls	-	follow-up	not-run-in-full	-	-	branches 14 Critical9/Critical8/head8 python -B verify.py
+branches	15	primary	A	harmonics, two-slice bridges and joins	old19-23,27-31,46	-	follow-up	not-run-in-full	-	-	branches 15 Critical9/Critical8/far8 python -B bridge8.py
+branches	16	primary	A	harmonics, two-slice bridges and joins	old19-23,27-31,46	-	open	exit-0	-	branches16.log	branches 16 Critical9/Critical8/far8 python -B harmonic.py
+branches	17	primary	A	harmonics, two-slice bridges and joins	old19-23,27-31,46	-	open	exit-0	-	branches17.log	branches 17 Critical9/Critical8/far8 python -B harmonic20.py
+branches	18	primary	A	harmonics, two-slice bridges and joins	old19-23,27-31,46	-	open	exit-0	-	branches18.log	branches 18 Critical9/Critical8/pair8/Proof python -B check.py
+branches	19	primary	A	harmonics, two-slice bridges and joins	old19-23,27-31,46	-	open	exit-0	-	branches19.log	branches 19 Critical9/Critical8/far8 python -B join8.py
+branches	20	primary	A	harmonics, two-slice bridges and joins	old19-23,27-31,46	-	open	exit-0	-	branches20.log	branches 20 Critical9/Critical8/far8 python -B boost8.py
+branches	21	alternative	A	another evaluation of 22 boxes	old27	-	open	exit-0	-	branches21.log	branches 21 Critical9/Critical8/pairmid8/Proof python -B main.py
+branches	22	primary	A	supports and low propagation	old27, branches24-30 for .40	-	open	exit-0	-	branches22.log	branches 22 Critical9/Critical8/pairref python -B mid_support.py
+branches	23	primary	A	supports and low propagation	old27, branches24-30 for .40	-	open	exit-0	-	branches23.log	branches 23 Critical9/Critical8/pairref python -B mid_low.py
+branches	24	primary	A	22+16+2 middle barriers	old27, branches22, old22,46	-	open	exit-0	-	branches24.log	branches 24 Critical9/Critical8/pairref python -B mid_check.py 0 8
+branches	25	primary	A	22+16+2 middle barriers	old27, branches22, old22,46	-	open	exit-0	-	branches25.log	branches 25 Critical9/Critical8/pairref python -B mid_check.py 8 15
+branches	26	primary	A	22+16+2 middle barriers	old27, branches22, old22,46	-	open	exit-0	-	branches26.log	branches 26 Critical9/Critical8/pairref python -B mid_check.py 15 22
+branches	27	primary	A	22+16+2 middle barriers	old27, branches22, old22,46	-	open	exit-0	-	branches27.log	branches 27 Critical9/Critical8/pairref python -B mid_below.py 0 6
+branches	28	primary	A	22+16+2 middle barriers	old27, branches22, old22,46	-	open	exit-0	-	branches28.log	branches 28 Critical9/Critical8/pairref python -B mid_below.py 6 11
+branches	29	primary	A	22+16+2 middle barriers	old27, branches22, old22,46	-	open	exit-0	-	branches29.log	branches 29 Critical9/Critical8/pairref python -B mid_below.py 11 16
+branches	30	primary	A	22+16+2 middle barriers	old27, branches22, old22,46	-	reduced	exit-0	-	branches30.log	branches 30 Critical9/Critical8/pairref python -B mid_above.py
+branches	31	primary	A	upper continuation	old5,27, branches24-30	-	follow-up	not-run-in-full	-	-	branches 31 Critical9/Critical8/pairmid8/Upper python -B check.py
+branches	32	link	A	influence coverage and recorded linkage	branches14,23-31	-	open	exit-0	-	branches32.log	branches 32 Critical9/Critical8/pairref python -B impact60.py
+branches	33	historical	B	historical global mixed propagation, module still used	unused sign hypothesis	-	open	exit-0	-	branches33.log	branches 33 Critical9/Critical8/low8 python -B ordinary.py
+branches	34	primary	A	stationary test .40 to .45	old18,32,33, curves1,6	-	follow-up	exit-0	-	branches34.log	branches 34 Critical9/Critical8/low8 python -B extra.py
+branches	35	primary	A	stationary test .40 to .45	old18,32,33, curves1,6	-	follow-up	exit-0	-	branches35.log	branches 35 Critical9/Critical8/lowref python -B close.py
+branches	36	primary	C	low-weight strips incl. freeze62	old31,34-45	-	follow-up	not-run-in-full	-	-	branches 36 Critical9/Critical8/loww8/freeze python -B verify.py
+branches	37	primary	C	low-weight strips incl. freeze62	old31,34-45	-	follow-up	not-run-in-full	-	-	branches 37 Critical9/Critical8/loww8/freeze61 python -B verify.py
+branches	38	primary	C	low-weight strips incl. freeze62	old31,34-45	-	follow-up	not-run-in-full	-	-	branches 38 Critical9/Critical8/loww8/freeze62 python -B verify.py
+branches	39	cross-check	A	fixed-theta tolerances on [.225,.715]	-	-	follow-up	not-run-in-full	-	-	branches 39 Critical9/Critical8/mix8 python -B verify.py
+branches	40	primary	A	fixed .61 on [.90,.97]	old5,6	-	follow-up	not-run-in-full	-	-	branches 40 Critical9/Critical8/upper8/Proof python -B verify.py
+branches	41	primary	C,D	lift prices incl. .75	old45, prefix bounds	-	same-command	exit-0	-	branches41.log	branches 41 Critical9/Critical8/upper8/Lift/Proof python -B verify.py
+branches	42	primary	C,D	lift prices incl. .75	old45, prefix bounds	-	follow-up	not-run-in-full	-	-	branches 42 Critical9/Critical8/upperref/Lift python -B partial.py
+branches	43	primary	C,F	floor, frequency and harmonic costs	old18	-	open	exit-0	-	branches43.log	branches 43 Critical9/Critical8/smallgain python -B verify.py
+branches	44	primary	C,F	floor, frequency and harmonic costs	old18	-	open	exit-0	-	branches44.log	branches 44 Critical9/Critical8/smallref python -B double_check.py
+branches	45	primary	C,F	floor, frequency and harmonic costs	old18	-	open	exit-0	-	branches45.log	branches 45 Critical9/Critical8/upper8/WCost python -B Low.py
+branches	46	primary	D	curvature for right-hand estimates	-	-	open	exit-0	-	branches46.log	branches 46 Critical9/Critical8/pairmid8/Curve python -B check.py
+curves	1	primary	G	polynomial derivative rows	-	-	same-command	exit-0	-	curves1.log	curves 1 Critical9/Critical8/third8 python -B verify.py
+curves	2	cross-check	G	additional perturbation or transfer checks	curves1,6	-	same-command	not-run-in-full	-	-	curves 2 Critical9/Critical8/third8 python -B perturb.py
+curves	3	cross-check	G	additional perturbation or transfer checks	curves1,6	-	same-command	not-run-in-full	-	-	curves 3 Critical9/Critical8/thirdref python -B layers.py
+curves	4	cross-check	G	additional perturbation or transfer checks	curves1,6	-	same-command	not-run-in-full	-	-	curves 4 Critical9/Critical8/thirdref python -B power.py
+curves	5	cross-check	G	additional perturbation or transfer checks	curves1,6	-	same-command	not-run-in-full	-	-	curves 5 Critical9/Critical8/thirdref python -B trans.py
+curves	6	primary	G	power and anchor error	quick3	-	same-command	exit-0	-	curves6.log	curves 6 Critical9/coldderive9 python -B powercold.py
+ordinary	1	primary	4,D	small weight and bridges	old45, branches46	-	same-command	exit-0	-	ordinary1.log	ordinary 1 Critical9/smallw9 python -B check.py
+ordinary	2	primary	4,D	35 two-slice pieces	old19,24-26	-	reduced	exit-0	-	ordinary2.log	ordinary 2 Critical9/smallw9 python -B double.py
+ordinary	3	primary	4,D	triangle estimates and ODE	old28,29, branches41, ordinary1,2, C,D high	-	same-command	exit-0	-	ordinary3.log	ordinary 3 Critical9/pair9 python -B verify.py
+parent	1	primary	C.3	point Six/p52	E,F, prefix labels	Six/p52	point	not-run-in-full	fold+6 rays+matrices	-	parent 1 Critical9 python -B parents.py Six/p52
+parent	2	primary	C.3	point Six/p555	E,F, prefix labels	Six/p555	point	not-run-in-full	fold+6 rays+matrices	-	parent 2 Critical9 python -B parents.py Six/p555
+parent	3	primary	C.3	point Six/p595	E,F, prefix labels	Six/p595	point	not-run-in-full	fold+6 rays+matrices	-	parent 3 Critical9 python -B parents.py Six/p595
+parent	4	primary	C.3	point Six/p635	E,F, prefix labels	Six/p635	point	not-run-in-full	fold+6 rays+matrices	-	parent 4 Critical9 python -B parents.py Six/p635
+parent	5	primary	C.3	point Six/p660	E,F, prefix labels	Six/p660	point	not-run-in-full	fold+6 rays+matrices+compact	-	parent 5 Critical9 python -B parents.py Six/p660
+parent	6	primary	C.3	point Six/q475	E,F, prefix labels	Six/q475	point	not-run-in-full	fold+6 rays+matrices	-	parent 6 Critical9 python -B parents.py Six/q475
+parent	7	primary	C.3	point Six/q535	E,F, prefix labels	Six/q535	point	not-run-in-full	fold+6 rays+matrices	-	parent 7 Critical9 python -B parents.py Six/q535
+parent	8	primary	C.3	point Six/q650	E,F, prefix labels	Six/q650	point	not-run-in-full	fold+6 rays+matrices	-	parent 8 Critical9 python -B parents.py Six/q650
+parent	9	primary	C.3	point Six/r500	E,F, prefix labels	Six/r500	point	not-run-in-full	fold+6 rays+matrices	-	parent 9 Critical9 python -B parents.py Six/r500
+parent	10	primary	C.3	point Six/r575	E,F, prefix labels	Six/r575	point	not-run-in-full	fold+6 rays+matrices	-	parent 10 Critical9 python -B parents.py Six/r575
+parent	11	primary	C.3	point Six/r585	E,F, prefix labels	Six/r585	point	not-run-in-full	fold+6 rays+matrices	-	parent 11 Critical9 python -B parents.py Six/r585
+parent	12	primary	C.3	point Six/r605	E,F, prefix labels	Six/r605	point	not-run-in-full	fold+6 rays+matrices	-	parent 12 Critical9 python -B parents.py Six/r605
+parent	13	primary	C.3	point Six/r615	E,F, prefix labels	Six/r615	point	not-run-in-full	fold+6 rays+matrices	-	parent 13 Critical9 python -B parents.py Six/r615
+parent	14	alternative	other joins	point Six/s1	E,F, prefix labels	Six/s1	point	not-run-in-full	fold+6 rays+matrices	-	parent 14 Critical9 python -B parents.py Six/s1
+parent	15	alternative	other joins	point Six/s2	E,F, prefix labels	Six/s2	point	not-run-in-full	fold+6 rays+matrices	-	parent 15 Critical9 python -B parents.py Six/s2
+parent	16	primary	C.3	point High/h680	E,F, prefix labels	High/h680	point	not-run-in-full	fold+6 rays+matrices	-	parent 16 Critical9 python -B parents.py High/h680
+parent	17	primary	C.3	point High/h740	E,F, prefix labels	High/h740	point	not-run-in-full	fold+6 rays+matrices	-	parent 17 Critical9 python -B parents.py High/h740
+parent	18	primary	C.3	point High/h770	E,F, prefix labels	High/h770	point	not-run-in-full	fold+6 rays+matrices	-	parent 18 Critical9 python -B parents.py High/h770
+parent	19	primary	C.3	point High/hs710	E,F, prefix labels	High/hs710	point	not-run-in-full	fold+6 rays+matrices	-	parent 19 Critical9 python -B parents.py High/hs710
+parent	20	primary	C.3	point Peak/e595	E,F, prefix labels	Peak/e595	point	not-run-in-full	fold+6 rays+matrices	-	parent 20 Critical9 python -B parents.py Peak/e595
+parent	21	primary	C.3	point Peak/hx670	E,F, prefix labels	Peak/hx670	point	not-run-in-full	fold+6 rays+matrices	-	parent 21 Critical9 python -B parents.py Peak/hx670
+parent	22	primary	C.3	point Peak/hx710	E,F, prefix labels	Peak/hx710	point	not-run-in-full	fold+6 rays+matrices	-	parent 22 Critical9 python -B parents.py Peak/hx710
+parent	23	primary	C.3	point Peak/hx740	E,F, prefix labels	Peak/hx740	point	not-run-in-full	fold+6 rays+matrices	-	parent 23 Critical9 python -B parents.py Peak/hx740
+parent	24	primary	C.3	point Peak/hx770	E,F, prefix labels	Peak/hx770	point	not-run-in-full	fold+6 rays+matrices	-	parent 24 Critical9 python -B parents.py Peak/hx770
+parent	25	primary	C.3	point Peak/hy685	E,F, prefix labels	Peak/hy685	point	not-run-in-full	fold+6 rays+matrices	-	parent 25 Critical9 python -B parents.py Peak/hy685
+parent	26	alternative	other joins	point Peak/hy700	E,F, prefix labels	Peak/hy700	point	not-run-in-full	fold+6 rays+matrices	-	parent 26 Critical9 python -B parents.py Peak/hy700
+parent	27	alternative	other joins	point Peak/hy730	E,F, prefix labels	Peak/hy730	point	not-run-in-full	fold+6 rays+matrices	-	parent 27 Critical9 python -B parents.py Peak/hy730
+parent	28	alternative	other joins	point Peak/hy750	E,F, prefix labels	Peak/hy750	point	not-run-in-full	fold+6 rays+matrices	-	parent 28 Critical9 python -B parents.py Peak/hy750
+parent	29	primary	C.3	point Peak/pa575	E,F, prefix labels	Peak/pa575	point	not-run-in-full	fold+6 rays+matrices	-	parent 29 Critical9 python -B parents.py Peak/pa575
+parent	30	primary	C.3	point Peak/pa605	E,F, prefix labels	Peak/pa605	point	not-run-in-full	fold+6 rays+matrices	-	parent 30 Critical9 python -B parents.py Peak/pa605
+parent	31	primary	C.3	point Peak/pa615	E,F, prefix labels	Peak/pa615	point	not-run-in-full	fold+6 rays+matrices	-	parent 31 Critical9 python -B parents.py Peak/pa615
+parent	32	primary	C.3	point Peak/pa660	E,F, prefix labels	Peak/pa660	point	not-run-in-full	fold+6 rays+matrices	-	parent 32 Critical9 python -B parents.py Peak/pa660
+parent	33	primary	C.3	point Peak/pb605	E,F, prefix labels	Peak/pb605	point	not-run-in-full	fold+6 rays+matrices	-	parent 33 Critical9 python -B parents.py Peak/pb605
+parent	34	primary	C.3	point Peak/pb615	E,F, prefix labels	Peak/pb615	point	not-run-in-full	fold+6 rays+matrices	-	parent 34 Critical9 python -B parents.py Peak/pb615
+parent	35	primary	C.3	point Peak/pb660	E,F, prefix labels	Peak/pb660	point	not-run-in-full	fold+6 rays+matrices	-	parent 35 Critical9 python -B parents.py Peak/pb660
+parent	36	alternative	other joins	point Peak/pc498	E,F, prefix labels	Peak/pc498	point	not-run-in-full	fold+6 rays+matrices	-	parent 36 Critical9 python -B parents.py Peak/pc498
+parent	37	primary	C.3	point Peak/pc595	E,F, prefix labels	Peak/pc595	point	not-run-in-full	fold+6 rays+matrices	-	parent 37 Critical9 python -B parents.py Peak/pc595
+parent	38	alternative	other joins	point Peak/pe498	E,F, prefix labels	Peak/pe498	point	not-run-in-full	fold+6 rays+matrices	-	parent 38 Critical9 python -B parents.py Peak/pe498
+parent	39	primary	C.3	point Peak/ps535	E,F, prefix labels	Peak/ps535	point	not-run-in-full	fold+6 rays+matrices	-	parent 39 Critical9 python -B parents.py Peak/ps535
+parent	40	primary	C.3	point Peak/ps555	E,F, prefix labels	Peak/ps555	point	not-run-in-full	fold+6 rays+matrices	-	parent 40 Critical9 python -B parents.py Peak/ps555
+parent	41	primary	C.3	point Peak/ps650	E,F, prefix labels	Peak/ps650	point	not-run-in-full	fold+6 rays+matrices	-	parent 41 Critical9 python -B parents.py Peak/ps650
+parent	42	primary	C.3	point Echo/ea588	E,F, prefix labels	Echo/ea588	point	not-run-in-full	fold+6 rays+matrices	-	parent 42 Critical9 python -B parents.py Echo/ea588
+parent	43	alternative	other joins	point Echo/ea590	E,F, prefix labels	Echo/ea590	point	not-run-in-full	fold+6 rays+matrices	-	parent 43 Critical9 python -B parents.py Echo/ea590
+parent	44	primary	C.3	point Echo/eb575	E,F, prefix labels	Echo/eb575	point	not-run-in-full	fold+6 rays+matrices	-	parent 44 Critical9 python -B parents.py Echo/eb575
+parent	45	primary	C.3	point Echo/eb580	E,F, prefix labels	Echo/eb580	point	not-run-in-full	fold+6 rays+matrices	-	parent 45 Critical9 python -B parents.py Echo/eb580
+parent	46	alternative	other joins	point Echo/eb632	E,F, prefix labels	Echo/eb632	point	not-run-in-full	fold+6 rays+matrices	-	parent 46 Critical9 python -B parents.py Echo/eb632
+parent	47	primary	C.3	point Echo/ex630	E,F, prefix labels	Echo/ex630	point	not-run-in-full	fold+6 rays+matrices	-	parent 47 Critical9 python -B parents.py Echo/ex630
+parent	48	primary	C.3	point Echo/ex655	E,F, prefix labels	Echo/ex655	point	not-run-in-full	fold+6 rays+matrices	-	parent 48 Critical9 python -B parents.py Echo/ex655
+parent	49	primary	C.3	point Wide/ww487	E,F, prefix labels	Wide/ww487	point	not-run-in-full	fold+6 rays+matrices	-	parent 49 Critical9 python -B parents.py Wide/ww487
+parent	50	alternative	other joins	point Wide/ww500	E,F, prefix labels	Wide/ww500	point	not-run-in-full	fold+6 rays+matrices	-	parent 50 Critical9 python -B parents.py Wide/ww500
+parent	51	primary	C.3	point Wide/ww525	E,F, prefix labels	Wide/ww525	point	not-run-in-full	fold+6 rays+matrices	-	parent 51 Critical9 python -B parents.py Wide/ww525
+parent	52	primary	C.3	point Wide/ww540	E,F, prefix labels	Wide/ww540	point	not-run-in-full	fold+6 rays+matrices	-	parent 52 Critical9 python -B parents.py Wide/ww540
+parent	53	primary	C.3	point Wide/ww555	E,F, prefix labels	Wide/ww555	point	not-run-in-full	fold+6 rays+matrices	-	parent 53 Critical9 python -B parents.py Wide/ww555
+parent	54	primary	C.3	point Wide/ww595	E,F, prefix labels	Wide/ww595	point	not-run-in-full	fold+6 rays+matrices	-	parent 54 Critical9 python -B parents.py Wide/ww595
+parent	55	primary	C.3	point Wide/ww615	E,F, prefix labels	Wide/ww615	point	not-run-in-full	fold+6 rays+matrices	-	parent 55 Critical9 python -B parents.py Wide/ww615
+parent	56	primary	C.3	point Wide/ww630	E,F, prefix labels	Wide/ww630	point	not-run-in-full	fold+6 rays+matrices	-	parent 56 Critical9 python -B parents.py Wide/ww630
+parent	57	primary	C.3	point Wide/ww650	E,F, prefix labels	Wide/ww650	point	not-run-in-full	fold+6 rays+matrices	-	parent 57 Critical9 python -B parents.py Wide/ww650
+parent	58	primary	C.3	point Wide/ww685	E,F, prefix labels	Wide/ww685	point	not-run-in-full	fold+6 rays+matrices	-	parent 58 Critical9 python -B parents.py Wide/ww685
+parent	59	primary	C.3	point Wide/ww710	E,F, prefix labels	Wide/ww710	point	not-run-in-full	fold+6 rays+matrices	-	parent 59 Critical9 python -B parents.py Wide/ww710
+parent	60	primary	C.3	point Wide/ww740	E,F, prefix labels	Wide/ww740	point	not-run-in-full	fold+6 rays+matrices	-	parent 60 Critical9 python -B parents.py Wide/ww740
+parent	61	primary	C.3	point Wide/ww750	E,F, prefix labels	Wide/ww750	point	not-run-in-full	fold+6 rays+matrices	-	parent 61 Critical9 python -B parents.py Wide/ww750
+parent	62	primary	C.3	point Link/lx505	E,F, prefix labels	Link/lx505	point	not-run-in-full	fold+6 rays+matrices	-	parent 62 Critical9 python -B parents.py Link/lx505
+parent	63	primary	C.3	point Link/lx575	E,F, prefix labels	Link/lx575	point	not-run-in-full	fold+6 rays+matrices	-	parent 63 Critical9 python -B parents.py Link/lx575
+parent	64	primary	C.3	point Link/lx586	E,F, prefix labels	Link/lx586	point	not-run-in-full	fold+6 rays+matrices	-	parent 64 Critical9 python -B parents.py Link/lx586
+parent	65	primary	C.3	point Link/lx605	E,F, prefix labels	Link/lx605	point	not-run-in-full	fold+6 rays+matrices	-	parent 65 Critical9 python -B parents.py Link/lx605
+parent	66	primary	C.3	point Link/lx662	E,F, prefix labels	Link/lx662	point	not-run-in-full	fold+6 rays+matrices	-	parent 66 Critical9 python -B parents.py Link/lx662
+parent	67	primary	C.3	point Link/lx675	E,F, prefix labels	Link/lx675	point	not-run-in-full	fold+6 rays+matrices	-	parent 67 Critical9 python -B parents.py Link/lx675
+parent	68	alternative	other joins	point Link/lx685	E,F, prefix labels	Link/lx685	point	not-run-in-full	fold+6 rays+matrices	-	parent 68 Critical9 python -B parents.py Link/lx685
+parent	69	alternative	other joins	point Link/lx710	E,F, prefix labels	Link/lx710	point	not-run-in-full	fold+6 rays+matrices	-	parent 69 Critical9 python -B parents.py Link/lx710
+parent	70	alternative	other joins	point Link/lx740	E,F, prefix labels	Link/lx740	point	not-run-in-full	fold+6 rays+matrices	-	parent 70 Critical9 python -B parents.py Link/lx740
+parent	71	primary	C.4	point Block/ba52	E,F, prefix labels	Block/ba52	point	not-run-in-full	fold+6 rays+matrices	-	parent 71 Critical9 python -B parents.py Block/ba52
+parent	72	primary	C.4	point Block/ba54	E,F, prefix labels	Block/ba54	point	not-run-in-full	fold+6 rays+matrices	-	parent 72 Critical9 python -B parents.py Block/ba54
+parent	73	primary	C.4	point Block/bb54	E,F, prefix labels	Block/bb54	point	not-run-in-full	fold+6 rays+matrices	-	parent 73 Critical9 python -B parents.py Block/bb54
+parent	74	alternative	other joins	point Block/bx350	E,F, prefix labels	Block/bx350	point	not-run-in-full	fold+6 rays+matrices	-	parent 74 Critical9 python -B parents.py Block/bx350
+parent	75	alternative	other joins	point Block/bx395	E,F, prefix labels	Block/bx395	point	not-run-in-full	fold+6 rays+matrices	-	parent 75 Critical9 python -B parents.py Block/bx395
+parent	76	alternative	other joins	point Block/bx490	E,F, prefix labels	Block/bx490	point	not-run-in-full	fold+6 rays+matrices	-	parent 76 Critical9 python -B parents.py Block/bx490
+parent	77	alternative	other joins	point Block/by350	E,F, prefix labels	Block/by350	point	not-run-in-full	fold+6 rays+matrices	-	parent 77 Critical9 python -B parents.py Block/by350
+parent	78	primary	C.4	point Block/ca56	E,F, prefix labels	Block/ca56	point	not-run-in-full	fold+6 rays+matrices	-	parent 78 Critical9 python -B parents.py Block/ca56
+parent	79	primary	C.4	point Block/cb52	E,F, prefix labels	Block/cb52	point	not-run-in-full	fold+6 rays+matrices	-	parent 79 Critical9 python -B parents.py Block/cb52
+parent	80	primary	C.4	point Block/cb56	E,F, prefix labels	Block/cb56	point	not-run-in-full	fold+6 rays+matrices	-	parent 80 Critical9 python -B parents.py Block/cb56
+parent	81	alternative	other joins	point Block/ki	E,F, prefix labels	Block/ki	point	not-run-in-full	fold+6 rays+matrices	-	parent 81 Critical9 python -B parents.py Block/ki
+parent	82	alternative	other joins	point Block/kj	E,F, prefix labels	Block/kj	point	not-run-in-full	fold+6 rays+matrices	-	parent 82 Critical9 python -B parents.py Block/kj
+parent	83	alternative	other joins	point Block/kk	E,F, prefix labels	Block/kk	point	not-run-in-full	fold+6 rays+matrices	-	parent 83 Critical9 python -B parents.py Block/kk
+parent	84	alternative	other joins	point Block/kl	E,F, prefix labels	Block/kl	point	not-run-in-full	fold+6 rays+matrices	-	parent 84 Critical9 python -B parents.py Block/kl
+parent	85	alternative	other joins	point Block/km	E,F, prefix labels	Block/km	point	not-run-in-full	fold+6 rays+matrices	-	parent 85 Critical9 python -B parents.py Block/km
+parent	86	alternative	other joins	point Block/kn	E,F, prefix labels	Block/kn	point	not-run-in-full	fold+6 rays+matrices	-	parent 86 Critical9 python -B parents.py Block/kn
+parent	87	alternative	other joins	point Block/ko	E,F, prefix labels	Block/ko	point	not-run-in-full	fold+6 rays+matrices	-	parent 87 Critical9 python -B parents.py Block/ko
+parent	88	alternative	other joins	point Block/kp	E,F, prefix labels	Block/kp	point	not-run-in-full	fold+6 rays+matrices	-	parent 88 Critical9 python -B parents.py Block/kp
+parent	89	alternative	other joins	point Block/kq	E,F, prefix labels	Block/kq	point	not-run-in-full	fold+6 rays+matrices	-	parent 89 Critical9 python -B parents.py Block/kq
+parent	90	primary	C.4	point Block/ma	E,F, prefix labels	Block/ma	point	not-run-in-full	fold+6 rays+matrices	-	parent 90 Critical9 python -B parents.py Block/ma
+parent	91	primary	C.4	point Block/mb	E,F, prefix labels	Block/mb	point	not-run-in-full	fold+6 rays+matrices	-	parent 91 Critical9 python -B parents.py Block/mb
+parent	92	primary	C.4	point Block/mc	E,F, prefix labels	Block/mc	point	not-run-in-full	fold+6 rays+matrices	-	parent 92 Critical9 python -B parents.py Block/mc
+parent	93	primary	C.4	point Block/md	E,F, prefix labels	Block/md	point	not-run-in-full	fold+6 rays+matrices	-	parent 93 Critical9 python -B parents.py Block/md
+parent	94	alternative	other joins	point Pulse/y395	E,F, prefix labels	Pulse/y395	point	not-run-in-full	fold+6 rays+matrices	-	parent 94 Critical9 python -B parents.py Pulse/y395
+parent	95	alternative	other joins	point Pulse/y490	E,F, prefix labels	Pulse/y490	point	not-run-in-full	fold+6 rays+matrices	-	parent 95 Critical9 python -B parents.py Pulse/y490
+parent	96	alternative	other joins	point Pulse/z350	E,F, prefix labels	Pulse/z350	point	not-run-in-full	fold+6 rays+matrices	-	parent 96 Critical9 python -B parents.py Pulse/z350
+parent	97	alternative	other joins	point Pulse/z395	E,F, prefix labels	Pulse/z395	point	not-run-in-full	fold+6 rays+matrices	-	parent 97 Critical9 python -B parents.py Pulse/z395
+parent	98	alternative	other joins	point Pulse/z490	E,F, prefix labels	Pulse/z490	point	not-run-in-full	fold+6 rays+matrices	-	parent 98 Critical9 python -B parents.py Pulse/z490
+parent	99	alternative	other joins	point Short/s525	E,F, prefix labels	Short/s525	point	not-run-in-full	fold+6 rays+matrices	-	parent 99 Critical9 python -B parents.py Short/s525
+parent	100	alternative	other joins	point Short/s526	E,F, prefix labels	Short/s526	point	not-run-in-full	fold+6 rays+matrices	-	parent 100 Critical9 python -B parents.py Short/s526
+parent	101	alternative	other joins	point Short/s555	E,F, prefix labels	Short/s555	point	not-run-in-full	fold+6 rays+matrices	-	parent 101 Critical9 python -B parents.py Short/s555
+parent	102	alternative	other joins	point Reach/rs556	E,F, prefix labels	Reach/rs556	point	not-run-in-full	fold+6 rays+matrices	-	parent 102 Critical9 python -B parents.py Reach/rs556
+parent	103	alternative	other joins	point Reach/rs640	E,F, prefix labels	Reach/rs640	point	not-run-in-full	fold+6 rays+matrices	-	parent 103 Critical9 python -B parents.py Reach/rs640
+parent	104	primary	C.4	point Gain/fa54	E,F, prefix labels	Gain/fa54	point	not-run-in-full	fold+6 rays+matrices	-	parent 104 Critical9 python -B parents.py Gain/fa54
+parent	105	primary	C.4	point Gain/fa56	E,F, prefix labels	Gain/fa56	point	not-run-in-full	fold+6 rays+matrices	-	parent 105 Critical9 python -B parents.py Gain/fa56
+parent	106	primary	C.4	point Gain/fb54	E,F, prefix labels	Gain/fb54	point	not-run-in-full	fold+6 rays+matrices	-	parent 106 Critical9 python -B parents.py Gain/fb54
+parent	107	primary	C.4	point Gain/fb56	E,F, prefix labels	Gain/fb56	point	not-run-in-full	fold+6 rays+matrices	-	parent 107 Critical9 python -B parents.py Gain/fb56
+parent	108	primary	C.4	point Gain/fc54	E,F, prefix labels	Gain/fc54	point	not-run-in-full	fold+6 rays+matrices	-	parent 108 Critical9 python -B parents.py Gain/fc54
+parent	109	primary	C.4	point Gain/fc56	E,F, prefix labels	Gain/fc56	point	not-run-in-full	fold+6 rays+matrices	-	parent 109 Critical9 python -B parents.py Gain/fc56
+parent	110	primary	C.4	point Gain/ga52	E,F, prefix labels	Gain/ga52	point	not-run-in-full	fold+6 rays+matrices	-	parent 110 Critical9 python -B parents.py Gain/ga52
+parent	111	primary	C.4	point Gain/gb52	E,F, prefix labels	Gain/gb52	point	not-run-in-full	fold+6 rays+matrices	-	parent 111 Critical9 python -B parents.py Gain/gb52
+parent	112	primary	C.4	point Gain/gc52	E,F, prefix labels	Gain/gc52	point	not-run-in-full	fold+6 rays+matrices	-	parent 112 Critical9 python -B parents.py Gain/gc52
+parent	113	alternative	other joins	point Gain/i56	E,F, prefix labels	Gain/i56	point	not-run-in-full	fold+6 rays+matrices	-	parent 113 Critical9 python -B parents.py Gain/i56
+parent	114	alternative	other joins	point Gain/i58	E,F, prefix labels	Gain/i58	point	not-run-in-full	fold+6 rays+matrices	-	parent 114 Critical9 python -B parents.py Gain/i58
+parent	115	alternative	other joins	point Gain/i60	E,F, prefix labels	Gain/i60	point	not-run-in-full	fold+6 rays+matrices	-	parent 115 Critical9 python -B parents.py Gain/i60
+parent	116	alternative	other joins	point Gain/j56	E,F, prefix labels	Gain/j56	point	not-run-in-full	fold+6 rays+matrices	-	parent 116 Critical9 python -B parents.py Gain/j56
+parent	117	alternative	other joins	point Gain/j58	E,F, prefix labels	Gain/j58	point	not-run-in-full	fold+6 rays+matrices	-	parent 117 Critical9 python -B parents.py Gain/j58
+parent	118	alternative	other joins	point Gain/j60	E,F, prefix labels	Gain/j60	point	not-run-in-full	fold+6 rays+matrices	-	parent 118 Critical9 python -B parents.py Gain/j60
+parent	119	alternative	other joins	point Gain/ka	E,F, prefix labels	Gain/ka	point	not-run-in-full	fold+6 rays+matrices	-	parent 119 Critical9 python -B parents.py Gain/ka
+parent	120	alternative	other joins	point Gain/kb	E,F, prefix labels	Gain/kb	point	not-run-in-full	fold+6 rays+matrices	-	parent 120 Critical9 python -B parents.py Gain/kb
+parent	121	alternative	other joins	point Gain/kc	E,F, prefix labels	Gain/kc	point	not-run-in-full	fold+6 rays+matrices	-	parent 121 Critical9 python -B parents.py Gain/kc
+parent	122	alternative	other joins	point Gain/kd	E,F, prefix labels	Gain/kd	point	not-run-in-full	fold+6 rays+matrices	-	parent 122 Critical9 python -B parents.py Gain/kd
+parent	123	alternative	other joins	point Gain/ke	E,F, prefix labels	Gain/ke	point	not-run-in-full	fold+6 rays+matrices	-	parent 123 Critical9 python -B parents.py Gain/ke
+parent	124	alternative	other joins	point Gain/kf	E,F, prefix labels	Gain/kf	point	not-run-in-full	fold+6 rays+matrices	-	parent 124 Critical9 python -B parents.py Gain/kf
+parent	125	primary	C.4	point Gain/na	E,F, prefix labels	Gain/na	point	not-run-in-full	fold+6 rays+matrices	-	parent 125 Critical9 python -B parents.py Gain/na
+parent	126	primary	C.4	point Gain/nb	E,F, prefix labels	Gain/nb	point	not-run-in-full	fold+6 rays+matrices	-	parent 126 Critical9 python -B parents.py Gain/nb
+parent	127	primary	C.4	point Gain/nc	E,F, prefix labels	Gain/nc	point	not-run-in-full	fold+6 rays+matrices	-	parent 127 Critical9 python -B parents.py Gain/nc
+parent	128	primary	C.4	point Gain/oa	E,F, prefix labels	Gain/oa	point	not-run-in-full	fold+6 rays+matrices	-	parent 128 Critical9 python -B parents.py Gain/oa
+parent	129	primary	C.4	point Gain/ob	E,F, prefix labels	Gain/ob	point	not-run-in-full	fold+6 rays+matrices	-	parent 129 Critical9 python -B parents.py Gain/ob
+parent	130	primary	C.4	point Gain/oc	E,F, prefix labels	Gain/oc	point	not-run-in-full	fold+6 rays+matrices	-	parent 130 Critical9 python -B parents.py Gain/oc
+trees	1	primary	6,H	point Blade/a578	E,F, prefix labels	Blade/a578	point	not-run-in-full	fold+6 rays+matrices	-	trees 1 Critical9 python -B trees.py Blade/a578
+trees	2	primary	6,H	point Blade/a612	E,F, prefix labels	Blade/a612	point	not-run-in-full	fold+6 rays+matrices	-	trees 2 Critical9 python -B trees.py Blade/a612
+trees	3	primary	6,H	point Blade/a630	E,F, prefix labels	Blade/a630	point	not-run-in-full	fold+6 rays+matrices	-	trees 3 Critical9 python -B trees.py Blade/a630
+trees	4	primary	6,H	point Blade/a650	E,F, prefix labels	Blade/a650	point	not-run-in-full	fold+6 rays+matrices	-	trees 4 Critical9 python -B trees.py Blade/a650
+trees	5	primary	6,H	point Blade/a660	E,F, prefix labels	Blade/a660	point	not-run-in-full	fold+6 rays+matrices	-	trees 5 Critical9 python -B trees.py Blade/a660
+trees	6	primary	6,H	point Blade/ax595	E,F, prefix labels	Blade/ax595	point	not-run-in-full	fold+6 rays+matrices	-	trees 6 Critical9 python -B trees.py Blade/ax595
+trees	7	primary	6,H	point Blade/b630	E,F, prefix labels	Blade/b630	point	not-run-in-full	fold+6 rays+matrices	-	trees 7 Critical9 python -B trees.py Blade/b630
+trees	8	primary	6,H	point Blade/b650	E,F, prefix labels	Blade/b650	point	not-run-in-full	fold+6 rays+matrices	-	trees 8 Critical9 python -B trees.py Blade/b650
+trees	9	primary	6,H	point Blade/b660	E,F, prefix labels	Blade/b660	point	not-run-in-full	fold+6 rays+matrices	-	trees 9 Critical9 python -B trees.py Blade/b660
+trees	10	primary	6,H	point Blade/by577	E,F, prefix labels	Blade/by577	point	not-run-in-full	fold+6 rays+matrices	-	trees 10 Critical9 python -B trees.py Blade/by577
+trees	11	primary	6,H	point Blade/by595	E,F, prefix labels	Blade/by595	point	not-run-in-full	fold+6 rays+matrices	-	trees 11 Critical9 python -B trees.py Blade/by595
+trees	12	primary	6,H	point Blade/by612	E,F, prefix labels	Blade/by612	point	not-run-in-full	fold+6 rays+matrices+compact	-	trees 12 Critical9 python -B trees.py Blade/by612
+trees	13	primary	6,H	point Blade/j672	E,F, prefix labels	Blade/j672	point	not-run-in-full	fold+6 rays+matrices	-	trees 13 Critical9 python -B trees.py Blade/j672
+trees	14	primary	6,H	point Blade/j685	E,F, prefix labels	Blade/j685	point	not-run-in-full	fold+6 rays+matrices	-	trees 14 Critical9 python -B trees.py Blade/j685
+trees	15	primary	6,H	point Blade/j710	E,F, prefix labels	Blade/j710	point	not-run-in-full	fold+6 rays+matrices	-	trees 15 Critical9 python -B trees.py Blade/j710
+trees	16	primary	6,H	point Blade/j735	E,F, prefix labels	Blade/j735	point	not-run-in-full	fold+6 rays+matrices	-	trees 16 Critical9 python -B trees.py Blade/j735
+trees	17	primary	6,H	point Forge/f12p	E,F, prefix labels	Forge/f12p	point	not-run-in-full	fold+6 rays+matrices	-	trees 17 Critical9 python -B trees.py Forge/f12p
+trees	18	primary	6,H	point Forge/f12r	E,F, prefix labels	Forge/f12r	point	not-run-in-full	fold+6 rays+matrices	-	trees 18 Critical9 python -B trees.py Forge/f12r
+trees	19	primary	6,H	point Forge/f12s	E,F, prefix labels	Forge/f12s	point	not-run-in-full	fold+6 rays+matrices	-	trees 19 Critical9 python -B trees.py Forge/f12s
+trees	20	primary	6,H	point Forge/f12t	E,F, prefix labels	Forge/f12t	point	not-run-in-full	fold+6 rays+matrices	-	trees 20 Critical9 python -B trees.py Forge/f12t
+trees	21	primary	6,H	point Forge/f12z	E,F, prefix labels	Forge/f12z	point	not-run-in-full	fold+6 rays+matrices	-	trees 21 Critical9 python -B trees.py Forge/f12z
+trees	22	primary	6,H	point Forge/g1m	E,F, prefix labels	Forge/g1m	point	not-run-in-full	fold+6 rays+matrices	-	trees 22 Critical9 python -B trees.py Forge/g1m
+trees	23	primary	6,H	point Forge/g1n	E,F, prefix labels	Forge/g1n	point	not-run-in-full	fold+6 rays+matrices	-	trees 23 Critical9 python -B trees.py Forge/g1n
+trees	24	primary	6,H	point Forge/g2m	E,F, prefix labels	Forge/g2m	point	not-run-in-full	fold+6 rays+matrices	-	trees 24 Critical9 python -B trees.py Forge/g2m
+trees	25	primary	6,H	point Forge/g2n	E,F, prefix labels	Forge/g2n	point	not-run-in-full	fold+6 rays+matrices	-	trees 25 Critical9 python -B trees.py Forge/g2n
+trees	26	primary	6,H	point Forge/h34s	E,F, prefix labels	Forge/h34s	point	not-run-in-full	fold+6 rays+matrices	-	trees 26 Critical9 python -B trees.py Forge/h34s
+trees	27	primary	6,H	point Forge/h34t	E,F, prefix labels	Forge/h34t	point	not-run-in-full	fold+6 rays+matrices	-	trees 27 Critical9 python -B trees.py Forge/h34t
+trees	28	primary	6,H	point Forge/h34z	E,F, prefix labels	Forge/h34z	point	not-run-in-full	fold+6 rays+matrices	-	trees 28 Critical9 python -B trees.py Forge/h34z
+trees	29	primary	6,H	point Forge/h3m	E,F, prefix labels	Forge/h3m	point	not-run-in-full	fold+6 rays+matrices+compact	-	trees 29 Critical9 python -B trees.py Forge/h3m
+trees	30	primary	6,H	point Forge/h3n	E,F, prefix labels	Forge/h3n	point	not-run-in-full	fold+6 rays+matrices	-	trees 30 Critical9 python -B trees.py Forge/h3n
+trees	31	primary	6,H	point Forge/h3q	E,F, prefix labels	Forge/h3q	point	not-run-in-full	fold+6 rays+matrices	-	trees 31 Critical9 python -B trees.py Forge/h3q
+trees	32	primary	6,H	point Forge/h4m	E,F, prefix labels	Forge/h4m	point	not-run-in-full	fold+6 rays+matrices	-	trees 32 Critical9 python -B trees.py Forge/h4m
+trees	33	primary	6,H	point Forge/h4n	E,F, prefix labels	Forge/h4n	point	not-run-in-full	fold+6 rays+matrices	-	trees 33 Critical9 python -B trees.py Forge/h4n
+trees	34	primary	6,H	point Forge/h4q	E,F, prefix labels	Forge/h4q	point	not-run-in-full	fold+6 rays+matrices	-	trees 34 Critical9 python -B trees.py Forge/h4q
+joins	1	mixed	C	inherited joins incl. alternatives	R8 points, curves1,6	-	reduced	not-run-in-full	-	-	joins 1 Critical9/Critical8 python -B replay.py --joins --interior
+joins	2	primary	C	affine sweeps	old28,29	-	reduced	exit-0	-	joins2.log	joins 2 Critical9/Critical8/thirdref python -B ContactAffine.py
+joins	3	diagnostic	E	integer control samples	point arrays	-	reduced	not-run-in-full	-	-	joins 3 Critical9/int9 python -B check.py --final
+joins	4	mixed	6,H	final cover incl. alternate	R9 points, curves1,6	-	reduced	not-run-in-full	-	-	joins 4 Critical9 python -B replay.py
+audit	1	cross-check	2,4-6	supplementary arithmetic and attacks	see commands	-	same-command	not-run-in-full	-	-	audit 1 Critical9/highref9 python -B audit.py
+audit	2	cross-check	2,4-6	supplementary arithmetic and attacks	see commands	-	same-command	not-run-in-full	-	-	audit 2 Critical9/highref9 python -B doubleaudit.py
+audit	3	cross-check	2,4-6	supplementary arithmetic and attacks	see commands	-	same-command	not-run-in-full	-	-	audit 3 Critical9/large9 python -B double_audit.py
+audit	4	cross-check	2,4-6	supplementary arithmetic and attacks	see commands	-	same-command	not-run-in-full	-	-	audit 4 Critical9/pairref9 python -B square.py
+audit	5	cross-check	2,4-6	supplementary arithmetic and attacks	see commands	-	same-command	not-run-in-full	-	-	audit 5 Critical9/pairref9 python -B review.py
+audit	6	cross-check	2,4-6	supplementary arithmetic and attacks	see commands	-	same-command	not-run-in-full	-	-	audit 6 Critical9/bounds9 python -B future.py
+audit	7	cross-check	2,4-6	supplementary arithmetic and attacks	see commands	-	same-command	not-run-in-full	-	-	audit 7 Critical9/refcurve9 python -B base.py
+audit	8	cross-check	2,4-6	supplementary arithmetic and attacks	see commands	-	same-command	not-run-in-full	-	-	audit 8 Critical9/coldderive9 python -B contactcold.py
+audit	9	cross-check	2,4-6	supplementary arithmetic and attacks	see commands	-	same-command	not-run-in-full	-	-	audit 9 Critical9/coldderive9 python -B arccold.py
+audit	10	cross-check	2,4-6	supplementary arithmetic and attacks	see commands	-	same-command	not-run-in-full	-	-	audit 10 Critical9/coldattack9 python -B contact_cold.py
+audit	11	cross-check	2,4-6	supplementary arithmetic and attacks	see commands	-	same-command	not-run-in-full	-	-	audit 11 Critical9/bladeref9 python -B release.py
+audit	12	cross-check	2,4-6	supplementary arithmetic and attacks	see commands	-	reduced	not-run-in-full	-	-	audit 12 Critical9/forgeref9 python -B audit.py

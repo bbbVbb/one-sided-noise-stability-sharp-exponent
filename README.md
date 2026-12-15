@@ -1,24 +1,40 @@
 # The sharp upper exponent for one-sided noise stability on the Boolean cube
 
-**Fangge Cui · C9.3 · 16 December 2026 · Revised preprint**
+**Fangge Cui · C9.4 · 16 December 2026 · Revised preprint for review**
 
-[Paper](Cui-Upper-C9.3.pdf) · [TeX](Cui-Upper-C9.3.tex) · [Supplement](Cui-C9.3-supplement.zip) · [Changes](CHANGES-C9.3.md) · [Proof route](DEPENDENCIES.md) · [Recomputation](RESULTS.md)
+[Paper](Cui-Upper-C9.4.pdf) · [TeX](Cui-Upper-C9.4.tex) · [Supplement](Cui-C9.4-supplement.zip) · [Changes](CHANGES-C9.4.md) · [Verification results](RESULTS.md) · [Dependencies](DEPENDENCIES.md)
 
-Section 2 gives the strict majority obstruction for every larger real order. The reverse inequality and the exclusion of additional equalities remain conditional on the specified certificate obligations. No previous signature applies to these files.
+Three-bit majority ties a coordinate at the isolated contact of order 9.861349946653404739… and beats it at the same correlation at every larger order. Section 2 establishes the upper bound. The matching all-dimensional bound and the classification of maximizers remain conditional on the certificate inequalities in Theorem 1.1.
 
-Extract the complete supplement to a short local path. Run the following inside its C9.3 directory with 64-bit CPython 3.12, NumPy 2.3.5 on Windows, UTF-8 enabled and assertions on. Use one numerical worker. Read its README before any large replay.
+## What changed
+
+Section 8 gives the full record for the 116 selected compact spatial trees and a worked example at Blade/by612. Appendices A, E and F clarify the roles of the interval tests, the spatial supports, the joint maximization and the tail. The auxiliary matrix checker now uses rational zero throughout the edge calculation. An integer check tests 41,328 principal minors. The original point inputs and prices are unchanged. See the [manuscript differences](C9.4-manuscript.diff) and [spectral patch](C9.4-spectra.patch).
+
+## Reading the evidence
+
+| Register | Use |
+|---|---|
+| [Coverage](C9.4-COVERAGE.tsv) | Disjoint statuses of all 285 commands, including 71 earlier and 32 subsequent direct runs. |
+| [Proof route](C9.4-ROUTE.tsv) | Dependencies and historical C9.3 run columns. |
+| [Point selection](C9.4-USE.tsv) | 116 selected points and 48 alternatives. The compactRun column is historical. |
+| [Compact traversals](C9.4-COMPACT.tsv) | 12,992 initial intervals and 12,578,004 leaves. The source `local` means the follow-up check on C9.3. |
+| [Joint prices](C9.4-FOLD.tsv) | Raw components, integer updates and exterior minima for 164 indexed points. |
+| [Final cover](C9.4-ARCS.tsv) | 46 intervals with two directions each. |
+
+## First replay
+
+Extract the complete supplement into a **separate, short directory**. Work in its `C9.4` subdirectory. The reference environment uses Windows x64, CPython 3.12.14 and NumPy 2.3.5. Use one job at a time, assertions enabled and UTF-8 mode. Write logs outside the extraction. The first checks use the standard library.
 
 ~~~powershell
-python -B -X utf8 verify.py index
-python -B -X utf8 verify.py quick
-python -B -X utf8 checks/route.py
-python -B -X utf8 checks/parents.py
-python -B -X utf8 checks/spectra.py
-python -B -X utf8 checks/transfer.py
+$env:PYTHONUTF8 = "1"
+Remove-Item Env:PYTHONOPTIMIZE -ErrorAction SilentlyContinue
+python -B verify.py index
+python -B checks/coverage.py
+python -B checks/spectra.py
+python -B checks/minors.py
+python -B checks/transfer.py
 ~~~
 
-The stage ledger is [C9.3-ROUTE.tsv](C9.3-ROUTE.tsv). [C9.3-USE.tsv](C9.3-USE.tsv) distinguishes selected anchors. [C9.3-FOLD.tsv](C9.3-FOLD.tsv) gives the raw price reconstruction. The supplement includes all three tables under indices, the old records and the new logs. Additional evidence links in the documentation refer to that extracted package.
+The internal README gives full numerical replay instructions, including `python -B checks/selected.py ../compact --all` for a resumable traversal of all selected trees. The coverage check reads the traversal records. The [clean-extraction test](C9.4-clean-replay.txt) includes two new full compact traversals as a packaging check. The [results](RESULTS.md) give the provenance of the other runs.
 
-Compile a copy of the TeX source in an empty directory with `tectonic --only-cached --keep-logs Cui-Upper-C9.3.tex` and a provisioned TeX bundle. The outer file hashes are in [C9.3-SHA256SUMS.txt](C9.3-SHA256SUMS.txt).
-
-The [C9.2 tag](https://github.com/bbbVbb/one-sided-noise-stability-sharp-exponent/tree/C9.2) preserves the earlier paper, supplement and signature. Use the C9.2 manifest only for that version.
+The outer PDF, TeX, patch and six TSV files match the corresponding files inside the supplement. The outer guides use links suitable for this directory. [SHA-256 checksums](C9.4-SHA256SUMS.txt) cover the other files here. The extracted supplement has its own SHA256SUMS. These are integrity checks. The candidate is unsigned.

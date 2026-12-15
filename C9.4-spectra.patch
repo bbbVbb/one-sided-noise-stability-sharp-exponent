@@ -1,0 +1,25 @@
+--- a/checks/spectra.py
++++ b/checks/spectra.py
+@@ -1,4 +1,4 @@
+-"""C9.3 App. F. All operations rational. Run in C9.3 with Python 3.12.
++"""C9.4 App. F. Exact matrix checks. Run in C9.4 with Python 3.12.
+ Reassemble slots from FOLD.tsv. Run fold.py to regenerate the joint planes.
+ No imports from the supplement. No spatial tree verification here."""
+ import os,sys,csv,json
+@@ -59,7 +59,7 @@
+     T=[a**i for i in range(K+4)]
+     J=[s*(i-1)*z for i,z in enumerate(T)]
+     def edge(d):
+-        if d<2:return 0
++        if d<2:return F(0)
+         i=d+d%2
+         j=2*d+1-i
+         return sum(x*y for x,y in zip(p[46:53],[T[i],T[j],J[i],J[j],T[i]*T[j],J[i]*T[j],T[i]*J[j]]))
+@@ -91,6 +91,7 @@
+         lm=-(gp+(p[61] if d==2 else 0))/2 if d>1 else 0
+         lr=-gr/2
+         mr=(loss(int(d>1),1)-y-z)/2
++        assert all(isinstance(n,(int,F)) for n in (x,y,z,lm,lr,mr))
+         assert min(x,y,z,x*y-lm**2,x*z-lr**2,y*z-mr**2,x*y*z+2*lm*lr*mr-x*mr**2-y*lr**2-z*lm**2)>=0,(row['key'],d)
+     carry=F(0)
+     for d in range(D+1,K+3):

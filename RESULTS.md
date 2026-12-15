@@ -1,44 +1,59 @@
-# C9.3 verification results
+# C9.4 verification record
 
-**16 December 2026 · C9.3 · serial execution, Windows x64, CPython 3.12.14, NumPy 2.3.5, assertions enabled**
+*Paths to scripts and evidence refer to the extracted [supplement](Cui-C9.4-supplement.zip).*
 
-## What was rerun
+**16 December 2026 · Windows x64 · CPython 3.12.14 · NumPy 2.3.5**
 
-The new extraction was built from the supplied C9.2 archive. Arithmetic was run one job at a time with numerical thread counts set to one. [ROUTE.tsv](C9.3-ROUTE.tsv) separates the old evidence category and the current command status. The current count is **71 complete direct invocations out of 285**, plus 25 recorded checks outside those identifiers. Each complete direct run uses its specified working directory, arguments and script with assertions enabled. The outer runner has separate extraction tests. `evidence/new/runs.jsonl` contains the executable details, exit status, time and digest of the saved stdout per run. Some legacy runners use a sequence of child interpreters. No two numerical jobs were run concurrently.
+Section 2 gives the upper bound. The matching comparison and the classification of maximizers are conditional on the certificate inequalities specified in Theorem 1.1. This record identifies the numerical tests for that implication. The argument and the range of every inequality are given in the paper and [dependency guide](DEPENDENCIES.md).
 
-| Stage | Complete direct calls | Ordinals rerun in full | Remaining top-level commands |
-|---|---:|---|---|
-| quick | 4 | 1–4 | — |
-| old | 25 | 1–4, 8–14, 18–30, 35 | 5–7, 15–17, 31–34, 36–46 |
-| branches | 36 | 1–3, 5–13, 16–30, 32–35, 41, 43–46 | 4, 14–15, 31, 36–40, 42 |
-| curves | 2 | 1, 6 | 2–5 |
-| ordinary | 3 | 1–3 | — |
-| parent | 0 | — | 1–130 |
-| trees | 0 | — | 1–34 |
-| joins | 1 | 2 | 1, 3–4 |
-| audit | 0 | — | 1–12 |
+## What the counts mean
 
-Of the 57 entries open at the C9.2 cutoff, 56 ran as full commands. The remaining one, branches 4, completed by the five disjoint batches below. It keeps its separate batch status. The 214 commands without complete new direct invocations include alternatives and the original point runners, some with new component checks. The table does not equate them with unresolved mathematical claims.
+[Coverage](C9.4-COVERAGE.tsv) assigns exactly one status to each of the 285 original identifiers. An identifier may include several child programs. Some complete commands also test other paths. The C9.2 cutoff record (`RECORD.md`) remains historical.
 
-## Parent and boundary tests
+| Status | Count | Evidence |
+|---|---:|---|
+| `C93-direct` | 71 | Direct runs in the C9.3 register (`evidence/new/runs.jsonl`). There are also 25 additional records outside these identifiers. |
+| `local-direct` | 32 | Direct commands run in a clean extraction of C9.3. The follow-up ledger (`evidence/followup/runs.jsonl`) includes these calls. |
+| `C93-batches` | 1 | Five disjoint batches of branches 4, covering the full input grid. |
+| `selected-components` | 116 | Compact traversal, joint and exterior checks, corrected spectral budgets and the relevant transfer. The original point wrappers were not invoked afresh as a group. |
+| `unselected` | 48 | Other R8 point commands. Their compact trees lie outside the selected joins. |
+| `outside` | 17 | Curves 2–5, joins 3 and audit 1–12. No complete new calls credited. |
 
-* Old 12 and branches 1 regenerated the two majority annuli. The 254 and 1,022 price intervals have positive lower bounds of 2573707257673 and 1069329260480 respectively in units of 10 to the power −18. Their spatial counts are 288,776 and 322,736.
-* The initial branches 4 run stopped at 55 seconds. Its incomplete output was discarded from the evidence. In Critical9/Critical8/five8 use `python -B outer.py space 225 1001` and `python -B outer.py price L H` with (L,H) equal to (225,487), (487,525), (525,600) and (600,992). Each batch selects starting grid indices by a half-open test, while each mathematical interval is closed. `checks/receipts.py` checks all 35 support nodes and 34 consecutive pairs against the input and the archived numerical fields. This gives 407,178 spatial leaves and 1,406 price intervals. The minimum lower numerator is 101363281055267 at scale 10 to the power 20.
-* The 7, 9, 11 and 13 bit gates, the weighted threshold rows and their support links were checked. Old 27 checked 16 SimpleG and 57 TightG boxes. Old 28 and 29 checked the 24 and 14 Verified rows with 4,618 and 2,170 leaves. The first attempt at old 30 stopped after 19 rows at its 60-second cap. A complete new invocation then processed all 34 rows. Old 23–26 outputs match ends, ga, gaext and half records. The 35 required double rows and 590 uses of Verified inputs are linked separately.
-* Branches 24–30 recomputed 22+16+2 barriers. Their least .75 height is .003900520. The node values on the two high boxes at .75 are .003900520 and .003918270, compared with .003745321 and .003765546 at .77. The five real affine sweeps started at .425 and met the required right endpoint. The regression test also rejected 4501, 5000, a short right endpoint, zero slack and negative slack.
-* The eight Max points listed in MAX.tsv and 511-7500 were rerun directly with their actual thresholds and ceilings, including the exterior row 50 contribution. Their 970,560 leaves were reconciled with the archived counts. This is partial coverage of old 45, which also has additional points, repricing and curvature work.
+The 32 further direct calls are old 5–7, 15–17, 31–34 and 36–46, branches 14–15, 31, 36–40 and 42, and joins 1 and 4. Together the records cover all 46 old identifiers, 45 direct branches and the remaining batched calculation. The other direct calls are quick 1–4, curves 1 and 6, ordinary 1–3 and joins 1, 2 and 4. Joins 1 and 4 use earlier prices on some paths. A successful assembly requires the parent inequalities separately.
 
-## Anchor computations
+## Compact spatial tests
 
-* All 164 joint plane sets were evaluated from the integer points. [FOLD.tsv](C9.3-FOLD.tsv) records the raw dot product, maximizing row, Gaussian cost, affine summands, final integers and exterior minima for each key. Its regeneration is a distinct computation from a point command. It shares the family plane generator, Gaussian routine and exterior coefficient construction. It checked 984 rays and the full reduced multiplier vector against the original reducer.
-* `checks/spectra.py` uses no family code. It verifies the rounded pair from these summands, 5,904 finite blocks, 8,784 explicit tail levels and 328 limiting parities. Journal costs serve as proposed budgets. The proof that each analytic row dominates its target is still needed.
-* Three complete compact traversals, Blade/by612, Six/p660 and Forge/h3m, covered 109,862, 108,147 and 108,604 leaves. They checked all control arrays and recomputed each minimizing control with scalar integer arithmetic. These partial views of trees 12, parent 5 and trees 29 are recorded as extra checks. The geometry and the 326,613 leaves are not credited as three original point commands.
-* `checks/transfer.py` recomputes the 25 short tests, the preceding four chains, three ordinary bridges and all 92 primary directions with exact rational integrals. The tightest earlier excess is 4003 units of 10 to the power −12 at Six/p660. The final minimum is 1165183 such units at Blade/by612. The final overlap is .00025. In a sensitivity test substituting the acceptance ceiling for the rounded total lost strictness of the computed upper-cost test in 84 directions. This is not a violation of the stated comparison.
+| Evidence | Keys | Initial intervals | Nodes | Accepted leaves |
+|---|---:|---:|---:|---:|
+| C9.3, Blade/by612, Six/p660, Forge/h3m | 3 | 336 | 330,330 | 326,613 |
+| Subsequent unrestricted traversals on C9.3 | 113 | 12,656 | 12,340,366 | 12,251,391 |
+| Selected keys | **116** | **12,992** | **12,670,696** | **12,578,004** |
 
-## What remains conditional
+The selected set comprises 57 earlier keys in C.3, 25 in C.4 and 34 in Sections 6 and H. Every initial interval starts with 961 roots. For every cut, twice the leaf count less the node count equals 961. The greatest depth is 29 at Blade/ax595. At 47 keys the minimum equals the integer threshold, which is allowed. See the [per-key minima](C9.4-COMPACT.tsv) and cut records (`evidence/followup/cuts.tsv`). The latter include lower and upper endpoints, counts, depth, raw minimum, threshold and traversal digest. The original journals give cumulative counts and depths. Digests of the minimizing controls belong to the later traversal.
 
-The other 113 selected compact trees (12,251,391 accepted leaves) rely on the original implementation record. The 48 unselected points are outside the chosen cover. For the older spatial tables and derivative families see the non-rerun ordinals above, especially the remaining parent calculations in old and branches. A positive receipt or input digest does not prove a support inequality. The analytic derivations of the plane bounds, fixed-width integer limits and range hypotheses must be checked with their implementations. A complete fresh 285-command replay and a wholly separate implementation of the compact polynomial construction are not claimed. No missing essential file or failed mathematical assertion was found in the exercised path.
+Each traversal shares the original coefficient and control routines. A scalar integer calculation repeats a minimizing entry on every accepted leaf. The separate polynomial check (`checks/audit_space.py`) checked 85,683 controls on 39 sample boxes from 13 families. The support check (`checks/audit_support.py`) checked 5,084 initial posterior intervals and 656 deep intervals. The sample does not give a second complete traversal of the trees.
 
-## Reproducibility
+## Corrected arithmetic and exterior tests
 
-The local inventory uses SHA-256 for identity. It is unsigned. `evidence/C92-inventory.txt` is the previous package inventory for provenance, not a current manifest. The fresh record is `evidence/new`. `checks/route.py` verifies command ordering and relative paths, hashes the new records and compares all previous files still present. `RECORD.md` refers exclusively to C9.2. See [README.md](README.md) for commands and [DEPENDENCIES.md](DEPENDENCIES.md) for the proof order.
+The C9.3 auxiliary `checks/spectra.py` returned an integer zero for an edge below layer two. Division by two introduced floating-point values in the first two layers. The diagnostic (`checks/regression.py`) executes both versions and compares the six matrix entries and determinant in each block. The layer-two determinant differed from its exact value at all 164 points. No sign decision changed. C9.3 spectral success messages are retained only as historical evidence. The original point kernels are unchanged.
+
+The patch (`evidence/spectra.patch`) returns rational zero and asserts the types of all six entries. The corrected test (`checks/spectra.py`) passed 5,904 finite blocks, 8,784 explicit tail layers and 328 limiting parity representatives. The integer calculation (`checks/minors.py`) checks division types and clears a common positive denominator in each block. It tests 41,328 principal minors with a different determinant expansion and the same matrix construction. The rounded costs and the input points are unchanged.
+
+The C9.3 [FOLD table](C9.4-FOLD.tsv) records all 164 joint prices. The follow-up regenerated 198,548 planes and 696 rays for the 116 selected keys. See the selected budgets (`evidence/followup/charges.tsv`). The C9.4 joint calculation (`checks/audit_joint.py`) builds an alternative sufficient bound, sharing the phase definitions. It tested 126,745 nodes with 11,179 row-74 crossings and 976 cap crossings over all 164 keys. Every bound was at most the recorded raw price. The separate exterior calculation matched all 10,824 polynomial coefficients on 984 rays. The revision ledger (`evidence/revision/runs.jsonl`) gives the commands, times and log hashes for these and the spectral tests. The diagnostic is separate from the proof checks.
+
+## Parents and transfer
+
+* The five-bit outer calculation covers 35 spatial nodes and 34 consecutive price pairs with 407,178 leaves and 1,406 price intervals. The minimum lower numerator is 101363281055267 in units of 10^−20. The five batches (`evidence/followup/five.tsv`) select the starting grid indices by a half-open test. The mathematical intervals are closed.
+* The forty middle barriers have minimum height .003900520 at .75. Use the interior height at .75 even when the last node is at .77. The five affine sweeps start at .425 and reach .56. They supply a stationary exclusion. They give no ordinary starting price at .56.
+* Old 31 supplies the seven low stationary parents. The adjoining .425–.4375 argument uses a lower bound of −.023 at .450. The 25 subintervals have minimum separation 2906600/125419 in the comparison of the two bounds for the second derivative. Branches 39 tests tolerances over [.225,.715]. Branches 40 uses the fixed coefficient .61 over [.90,.97], with 16 tables, 21,187 leaves and eight pricing intervals.
+* The seven R6 runners (`evidence/followup/R6.tsv`) account for 70 entries and 7,563,217 leaves. The freeze calculations (`evidence/followup/freeze.tsv`) use 48 distinct R6 points 264 times. The Max run has 20 entries, with 18 at correlations of at least .750. The earlier nine separate Max calculations overlap this run. Their leaves are counted only in their own records.
+* The primary transfer uses curves 1 and 6. Continuous derivative estimates and discrete anchor error allowances have different domains. The transfer (`checks/transfer.py`) checks the 25 short tests, four earlier chains, three ordinary bridges and the 46 final intervals, with two directions per interval and 24 extensions. The smallest earlier slack rounded down is 4003 × 10^−12 at Six/p660. The final minimum is 1165183 × 10^−12 at Blade/by612 and the minimum overlap is .00025. The sensitivity test (`evidence/followup/transfer.tsv`) loses strictness in 84 final directions if the ceiling replaces the actual sum rounded upward once. These slacks refer to the contradiction at a proposed minimum.
+* The closed rectangles (`evidence/followup/cover.tsv`) check 157 pieces under the stated head bounds, prefix restrictions and comparison hypotheses. The representative remains fixed across each continuation.
+
+## Provenance and limits
+
+The baseline is C9.3 commit `a1379510bddfd964847cba586be3f1d978878d2e`. The source ZIP SHA-256 is `3b8ca7703575ae50d87b33366faec1dba1408c0d8eb0dcf77a58409dff746172`. Its inner manifest (`evidence/C93-inventory.txt`) has SHA-256 `0387997f1cf2c8fd22c15fb714935556d21f6d75ade234d75adaffb93d26588b`. All 1,797 files under `Critical9`, the 102 earlier evidence files and the original command list are byte-identical to C9.3.
+
+The 183 serial follow-up jobs comprise 113 compact runs, 29 plane batches, 32 direct calls, seven component checks and two index checks. The follow-up export uses `python` for the interpreter path. The nine filenames in the old17 output are relative to its working directory, with the original output digest in `source_sha256`. The public digest is for the exported file. All other follow-up logs preserve the recorded bytes. The `manifest` field identifies the original C9.3 extraction. The follow-up `check_spectra` used C9.3 and is superseded by the C9.4 spectral checks.
+
+See the [instructions](README.md) for a clean replay. The package manifest is unsigned. The records cover specific numerical assertions. Their mathematical interpretation, the analytic estimates, the validity of the implementations on their stated ranges and the parent implications remain essential. A complete fresh run of all 285 commands and a wholly separate full compact implementation are outside this record.

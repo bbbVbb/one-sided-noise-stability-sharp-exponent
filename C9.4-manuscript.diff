@@ -1,0 +1,381 @@
+--- a/Cui-Upper-C9.3.tex
++++ b/Cui-Upper-C9.4.tex
+@@ -30,7 +30,7 @@
+ \pagestyle{fancy}\fancyhf{}
+ \fancyhead[L]{\small\color{ink}\textsf{One-sided noise stability}}
+ \fancyhead[R]{\small\color{ink}Fangge Cui}
+-\fancyfoot[L]{\footnotesize\color{ink}Preprint \enspace / \enspace C9.3 \enspace / \enspace 16 December 2026}
++\fancyfoot[L]{\footnotesize\color{ink}Preprint \enspace / \enspace C9.4 \enspace / \enspace 16 December 2026}
+ \fancyfoot[R]{\small\thepage}
+ \renewcommand{\headrulewidth}{.3pt}
+ \setcounter{tocdepth}{1}
+@@ -40,7 +40,7 @@
+ \begin{document}
+ \thispagestyle{plain}
+ \begin{center}
+-{\footnotesize\color{accent}\textsf{Preprint \quad C9.3 \quad 16 December 2026}}\\[15pt]
++{\footnotesize\color{accent}\textsf{Preprint \quad C9.4 \quad 16 December 2026}}\\[15pt]
+ {\LARGE\bfseries\color{ink} The sharp upper exponent for one-sided\\[4pt]
+ noise stability on the Boolean cube}\\[12pt]
+ {\large Fangge Cui}
+@@ -50,13 +50,14 @@
+ the real moments of its conditional success probability under noise.
+ We prove that three-bit majority ties a coordinate at a unique interior
+ contact at order $b_A=9.861349946653404739\ldots$ and beats it at that
+-same correlation at every larger real order. This gives an upper bound
+-for the universal exponent. For the reverse inequality we reduce a
+-counterexample or an extra equality to a nonpositive minimum for one
+-fixed function. The resulting all-dimensional comparison and the
+-exhaustion of equality cases are conditional on the certificate
+-inequalities specified here. Section~\ref{sec:record} separates the
+-checks of these inputs from the contact argument.
++same correlation at every larger real order. This proves the upper
++bound $b_{\rm all}\le b_A$. For the converse we reduce a violation or an
++additional equality to a nonpositive minimum of a single function.
++The matching all-dimensional bound and the classification of maximizers
++are conditional on the stated certificate inequalities. We give the
++reductions and report the verification of all 116 selected compact
++spatial trees, together with exact spectral tests and directed estimates.
++Section~\ref{sec:record} specifies the scope of these checks.
+ \end{abstract}
+ 
+ \section{The comparison and its endpoint}\label{sec:result}
+@@ -494,50 +495,78 @@
+ The same record reports separate rational calculations of the joint prices, $984$ exterior half-lines, $5904$ finite spectral blocks, $8784$ explicit tail tests and $328$ parity limits. Both interval covers were checked with the recomputed costs, each with 46 pairs of directed estimates. These checks reuse the given point data. The spatial traversal above used the original implementation.
+ 
+ \paragraph{A tail coefficient.}
+-Of the 18 earlier Max tables checked, the small-weight comparison uses eight. Use $R_6/\file{High/upper/Max/tail.py}$ for them. Row 50 contains $Lyz-a^3eL^2$. With multiplier $p_{50}$ it contributes both to the $yz$ term and to the quadratic coefficient through $-p_{50}ea^3$. Removing the row and charging only $|L|/4$ for $Lyz$ would omit this second term. The primary calculation retains both contributions on all six exterior branches.
+-
+-\paragraph{Replay scope in C9.3.}
+-The 285 command identifiers are retained. The original cutoff record
+-is kept separately. It has 43 reduced runs, 21 runs of corresponding
+-commands in a larger archive, 164 original point runs and 57 open
+-entries. These are historical categories. The current ledger
+-\file{indices/ROUTE.tsv} records the role, mathematical parent and
+-fresh status of each identifier. The selected joins use 82 of the 130
+-earlier tables and all 34 later ones. The other 48 are outside this
+-choice of joins. Max tables and older spatial families are separate.
+-The files in \file{evidence/new} contain the new run outputs.
+-
+-Both three-bit annuli, the 57 original middle rows, the two
+-\file{Verified} families and the forty middle barriers were rerun.
++The Max runner has 20 entries, two at $.700$ and $.725$ and 18 at
++correlations at least $.750$. The smaller-weight comparison uses the
++eight listed in \file{indices/MAX.tsv}. The two starting prices at
++$.75$ use \file{504-7500} and \file{511-7500}, each with its own lift
++adjustment. Only the first belongs to the list of eight.
++Use $R_6/\file{High/upper/Max/tail.py}$ for the exterior test.
++Row 50 contains $Lyz-a^3eL^2$. Its multiplier $p_{50}$ contributes
++both to the $yz$ term and to the quadratic coefficient through
++$-p_{50}ea^3$. Charging only $|L|/4$ for $Lyz$ would omit the second
++term. The calculation retains both contributions on all six branches.
++
++\paragraph{Scope of the computations in C9.4.}
++The supplement lists the original 285 command identifiers in
++\file{indices/ROUTE.tsv}. The new \file{indices/COVERAGE.tsv} separates
++71 direct runs recorded in C9.3 from 32 further direct runs on the
++same inputs. One five-bit calculation was run in five batches. The
++remaining entries comprise 116 selected point commands checked by
++component, 48 points outside the selected joins and 17 other commands.
++The selection uses 82 earlier tables and all 34 later ones. The Max
++tables are separate. Some joins read recorded parent values. Each
++parent inequality must hold in its own right.
++
++The direct runs include both three-bit annuli, the 57 original middle
++rows, both \file{Verified} families and the forty middle barriers.
+ At $.75$ the least of the forty node heights is $.003900520$.
+-The revised affine test requires the left endpoint to be at most
+-$.45$ as well as a right endpoint at least $.56$ and positive slack.
+-The recorded and fresh checks do not constitute an independent replay
+-of every required spatial leaf or every inherited inequality.
+-Theorem~\ref{thm:main} and the corollaries that use its forward
+-comparison retain those hypotheses. In particular, a successful
+-assembly of the intervals alone proves a conditional implication.
+-
+-\paragraph{Current checks by component.}
+-The five-bit outer calculation was split at the level of the spatial
+-nodes and the successive price intervals. The union, checked against
+-the input grid, gives 407,178 bounded leaves and 1,406 price
+-intervals. The eight Max points indexed for the smaller-weight
+-calculation and the additional point 511 at $.75$ give 970,560 leaves.
+-The raw joint sums and six exterior rays were regenerated for all
+-164 indexed anchors. Using the resulting integer pair, the rational
+-matrix test covers all 5,904 finite blocks, 8,784 explicit tail layers
+-and 328 limiting parities.
+-
+-For the compact part a second traversal checked all 112 initial
+-intervals at each of \file{Blade/by612}, \file{Six/p660} and
+-\file{Forge/h3m}. These three trees account for 326,613 of the
+-12,578,004 accepted leaves in the selected 116 tables. The other
+-113 selected trees still rely on the earlier implementation record
+-for their compact part. The checks share the plane generators and
+-the spatial control arrays as specified in Appendices E and F. The
+-ledger distinguishes a new evaluation of one component from a new
+-run of a complete point command.
++The affine test requires a left endpoint at most $.45$, a right
++endpoint at least $.56$ and positive slack. The seven $R_6$ runners
++cover 70 entries with $7{,}563{,}217$ leaves. For the five-bit outer
++calculation the batches cover the 35 spatial nodes and 34 successive
++price pairs, with $407{,}178$ leaves and $1{,}406$ price intervals.
++
++\paragraph{Compact spatial checks.}
++Each selected table starts with 56 intervals on the $L$ axis for
++$e=0$ and 28 for each of $e=1,-1$. Each interval has $31^2$ initial
++posterior cells. The three earlier traversals used \file{Blade/by612},
++\file{Six/p660} and \file{Forge/h3m}. The same checker subsequently
++traversed every remaining selected tree without restricting the cuts.
++\begin{center}
++\small
++\begin{tabular}{@{}lrrrr@{}}
++\toprule
++Traversal & Tables & Intervals & Nodes & Accepted leaves\\\midrule
++C9.3 record & 3 & 336 & 330\,330 & 326\,613\\
++Further runs & 113 & 12\,656 & 12\,340\,366 & 12\,251\,391\\\midrule
++Selected & 116 & 12\,992 & 12\,670\,696 & 12\,578\,004\\
++\bottomrule
++\end{tabular}
++\end{center}
++The largest depth is 29. In 47 tables the least integer control
++equals the required threshold. This is allowed by the weak pointwise
++inequality in Appendix E. Strictness enters later in the exclusion of
++a nonpositive minimum. The checker shares the coefficient construction
++and array operations with the point programs and re-evaluates a
++minimizing entry of each accepted leaf by scalar integer arithmetic.
++
++\paragraph{Spectral checks and transfer.}
++The joint sums and six exterior rays per point were regenerated for
++all 164 indexed anchors. In the C9.3 auxiliary matrix checker, division
++of an integer zero by two introduced floating-point arithmetic in
++the first two layers. The corrected checker uses rational zero and
++checks the types of the matrix entries. With the same inputs and prices
++it verifies $5{,}904$ finite blocks, $8{,}784$ explicit tail layers
++and 328 limiting parity representatives. Clearing denominators gives a
++second determinant calculation for all $41{,}328$ principal minors.
++
++For the final 46 pairs of directed estimates use the total cost rounded
++up once at each anchor. The least slack is at least
++$1{,}165{,}183\cdot10^{-12}$. Substitution of the acceptance ceiling
++would lose strictness in 84 of the 92 directions. The checks described below evaluate specific
++inequalities. Their applicability over the stated ranges and the
++remaining parent implications are hypotheses of
++Theorem~\ref{thm:main} and its corollaries.
+ 
+ \paragraph{An inherited label change.}
+ In \file{pair8/Proof/low49.py},
+@@ -551,6 +580,45 @@
+ matches each raw vector, tests the effective labels and uses the
+ fresh result for all 34 rows. The selected high-weight anchor joins
+ in Appendix C are identified separately in \file{indices/USE.tsv}.
++\paragraph{From a terminal box to a directed estimate.}
++Consider the example \file{Blade/by612} in Section~\ref{sec:anchors}.
++At scale $20{,}000$ its spatial threshold is $260$. The least control
++equals $260$ on initial intervals $(e,k)=(0,32),(0,34),(-1,0)$,
++where $k$ starts at zero. The full compact run gives $109{,}862$
++leaves and $112{,}092$ nodes. With $L_0$ leaves, $N_0$ nodes and $r_0$
++roots, a forest in which each split creates two children satisfies
++$2L_0-N_0=r_0$. Here
++\[
++  2\cdot109{,}862-112{,}092=107{,}632=112\cdot31^2 .
++\]
++This identity checks the counts. Coverage follows from the initial
++partition, the use of both closed children at each split and the test
++of every accepted box.
++
++In the second cell of Appendix H the left endpoint is $.59508$.
++The radius is $.01692$ and the extension has length
++$(3/5)\cdot.01692=.010152$. The cost available before integration is
++$T-U_c=.012867869067$. The slack after charging the directed estimate,
++rounded down in units of $10^{-12}$, is $1{,}165{,}183$.
++Substituting $.0008$ for $U_c$ would remove $.000667869067$,
++which exceeds this slack. In particular the spatial threshold can
++be attained even when the directed inequality is strict.
++
++\paragraph{Additional checks of Appendices E and F.}
++The supplement includes a separate construction of the joint upper
++bound using the same definitions of the phase rows. It tests all 164
++recorded joint prices. The exterior test compares the eleven
++polynomial coefficients on each of 984 half-lines. In the compact
++region a second construction checks $85{,}683$ controls on 39 boxes
++from 13 families. This last calculation is a sample. The full counts
++above come from the shared spatial routines.
++
++To locate the calculations, match the point key in \file{indices/USE.tsv}
++to \file{indices/COMPACT.tsv} and \file{indices/FOLD.tsv}. The first
++gives the choice of join, the second the compact minimum and the last
++the integer updates used for the spectrum. The cut records are in
++\file{evidence/followup/cuts.tsv}. The corrected spectral tests and
++the additional calculations are recorded in \file{evidence/revision}.
+ 
+ \clearpage
+ 
+@@ -1335,6 +1403,9 @@
+  \qquad \lambda_{32}\ge0
+ \]
+ for \(w\in[.44,.695]\), \(m\le.616\).
++These are the fixed-coefficient tests in \file{upper8/Proof/verify.py}
++(command \file{branches 40}). The separate tolerance calculation
++in \file{mix8/verify.py} (\file{branches 39}) covers $[.225,.715]$.
+ The spatial coefficients remain fixed in each price adjustment.
+ In particular, for an original weight interval \([l,W]\) with \(w\le W\)
+ the quartic correction uses
+@@ -1459,6 +1530,9 @@
+ \(Y(t)\le0,\ Y'(t)\ge0\). At \(c,d\) the respective lower bounds on
+ \(\mu Y-\gamma Y'\) are \(.15,-.023\), with
+ \(.09\le\gamma\le.1\), \(0<\mu-10\gamma\le.4\).
++The second lower bound is negative. Here the two endpoint
++estimates are used together with the bound on the third derivative.
++The adjacent stationary tests use their own positive margins.
+ For \(Z(u)=e^{-10(u-t)}Y(u)\), \texttt{third8} gives
+ \(Z'''(u)\ge-6000e^{-10(u-t)}\) on \([c,d]\), since
+ \(5831+1053/11+11<6000\). Expand
+@@ -3324,6 +3398,23 @@
+  {1-q_0\tau}.
+ \]
+ This lower bound also holds if $B=0$.
++\paragraph{Signs in the edge estimate.}
++For a decreasing edge, the contribution from its two orientations to
++$\sum_\omega b_c(\omega)^2\mathcal N h(\omega)$ is
++$d(b^2-b'^2)$. Its contribution to $2\sum_\omega b_c(\omega)G(\omega)$
++is $2d^2(b+b')$. Thus the deficit is counted once per unoriented edge.
++On the high side the two conditional means are $h+(1-a)d/a$ and
++$h-(1+a)d/a$. They give both restrictions on $d$ used above.
++For $G>0$ the weighted mean of the signed numbers $2d_i$ with weights
++$d_i^2/G$ is $v$. A negative $d_i$ contributes zero to
++$(2d_i-b_c)_+$. This explains why the Jensen estimate uses the full
++$G$. In the radical estimate we use
++\[
++  1-\frac{v^2}{4G}\le 1-2\tau v+4\tau^2G,
++  \qquad G=rxY_0/s .
++\]
++The inequality follows by completing a square. If $G=0$, then
++$B=Y_0=v=0$ and the asserted lower support for $v$ is nonpositive.
+ 
+ \subsection{The eight conditional bounds for the spatial calculation}
+ \label{app:caps}
+@@ -3502,6 +3593,22 @@
+ moves entries starting at 247 to index 147 for the call to
+ \texttt{configure}. Floating-point choices only select supports subject
+ to the stated rational checks.
++\paragraph{Certification of a proposed support.}
++On a cut interval write $t=h$
++and $x=1-t$. For the active cuts let $U_i=\sum_c u_c c^i$ for $i=0,1,2$.
++Write $v_0=A(x)Y_0+D(x)$, with $A$ affine and $D$ quadratic.
++In descending powers of $Y_0$ the three coefficients to be transformed are
++\begin{gather*}
++ \Omega_0(t)(tU_0-U_1)A(x),\\
++ x(\eta-Z_0)+\Omega_0(t)\{(tU_0-U_1)D(x)-t^2U_0+2tU_1-U_2\},\\
++ -\eta B_{\max}(t).
++\end{gather*}
++For $v_0-b_c\le0$ the substituted hinge contribution is nonpositive.
++For $v_0-b_c>0$ each nonnegative factor has been decreased. Thus a guessed hinge location or minimizer of the expression in
++$Y_0$ can affect the quality of the bound without affecting its validity. All factors defining the support are checked
++after conversion to rationals. If $L(t)$ is the returned affine function,
++one can directly subtract $L$ from the constant coefficient and test
++each of the five resulting quadratics on $[0,2]$.
+ 
+ \paragraph{Compact part of the $L$ axis.}
+ For $|L|\le R_*=21/4$, use the three axes $u_+,u_-\in[-1,1]$ and $L$.
+@@ -3688,7 +3795,10 @@
+  x_6\le\max_{r\in\{u^4,\min(v^4,x)\}}
+        \big[r^{3/2}+(x-r)^{3/2}\big].
+ \]
+-The latter expression at the switch from the left is at most $v^2x$.
++At $x=2u^4$ both $r$ and $x-r$ lie in $[0,v^4]$ for the indicated
++choices of $r$. Thus the left limit is at most $v^2x$. Using this
++right-hand value at the knot can only raise an upper chord on the
++preceding interval.
+ If a separate lower bound $x-m^4\ge g_0$ is available, replace
+ $\min(v^4,x)$ by $\min(v^4,x-g_0)$ throughout.
+ 
+@@ -3784,6 +3894,13 @@
+ Use $\pi ts>4n$ to get $e^{\pi t(s-s_0)}\le(s/s_0)^{4n}$
+ and use $s^4/n^3\le x-u^4$. For $s>s_0$ one has $s_0^2=nl'$
+ and the cosine bound follows by Jensen alone.
++\paragraph{The transition at the fourth-moment cutoff.}
++For $s\le s_0$ the sum of squared residual angles is at least
++$t^2 l'+n\pi^2-2\pi ts$. Subtracting the proposed lower bound leaves
++at least $n[(\pi-ts_0/n)^2-\delta^2]\ge0$ since $s_0\le s_1$.
++Moreover $\log(s_0/s)\le(s_0-s)/s$ and
++$\pi ts>n\pi^2/2>4n$. This gives the power $4n$. For $s>s_0$,
++$s^4/n^3>d_0$, so the fourth-moment factor equals one.
+ 
+ On Blade strips meeting the first zero, $tv<3\pi/2$. The same proof
+ without removing a coordinate uses $C=1$, $b_*=b_n(v)$,
+@@ -3975,6 +4092,13 @@
+ $\tau Q(x)\le\delta\tau+T_e(Q(x)-\delta)_+$.
+ Thus slot 8 receives $\delta$ and the joint calculation tests both
+ endpoints of $[0,T_e]$. The offset may have either sign.
++\paragraph{The phase estimate without an additional charge.}
++The power estimate for $\phi$ applies also to a row with $k=at$
++for which no fourth-moment improvement is retained, provided $tM\le1.13$.
++Indeed $r\ge2$ gives $\phi(tc_i)\le2BM(c_i/M)^2$, hence $|Z|\le H_*$.
++Thus $\theta=1$ is admissible, and
++$\max(V_0,(V_0+U_0)/2)\le V_0+U_0/2=b_2$. Tables omitting the
++offset and its companion column may use zero for this cost.
+ 
+ \subsection{How row 74 uses the commutator}
+ 
+@@ -4065,6 +4189,18 @@
+ If positive at both ends, the bracket before taking the positive part
+ is positive and concave throughout. The product is log-concave there
+ by factoring $s^2-R$.
++\paragraph{Separate uses of the degree-three mass.}
++With $\alpha_1=R$ and $\alpha_i=0$ for $i>1$, retain the exact
++difference $X_3-R\sum_{|S|=3,\,1\in S}\widehat g(S)^2$.
++It is at least $(m^2-R)\sum_{|S|=3,\,1\in S}\widehat g(S)^2$.
++Consequently the amount available in the two upper commutator rows is
++at least
++\[
++ 2(X_2+X_3)\ge 2R h_0(m)-2R\sum_{d\ge4}\mu_d+
++ (m^2-R)\left(2m-\frac{1-\ell}{1-m}\right)_+^2 .
++\]
++Only the first two terms are needed when the last improvement is
++omitted. The lower commutator saving uses separate nonnegative terms.
+ 
+ \paragraph{Common maximization.}
+ The routine \texttt{Prices.planes} splits the $x$ interval at all
+@@ -4086,6 +4222,25 @@
+ slots 0 and 15, rounding each upwards to $10^{-9}$. This is
+ \texttt{spectrum.reduce\_table}. The offset has already been assigned
+ to slot 8. Retain the $.36p_{74}$ term on layers $d\ge4$.
++\paragraph{Why one joint row suffices.}
++Fix a strip and an interval between consecutive knots. For every
++feasible common $x$, use the same barycentric weights in every column.
++The individual lower chords for the row 74 gain have an upper envelope
++that is affine between its switches. Negating this envelope gives the
++required upper cost on each such piece. At least one of the three signed-product bounds holds. If the uncapped chords at slots $113,117,129$
++have values $C,D,E$ and nonnegative weights $p_i$, the largest of the three
++capped sums equals the uncapped sum less
++\[
++ \min\{p_{113} C,\ p_{117}(D-.006)_+,\ p_{129}(E-.25)_+\}.
++\]
++Here $C\ge0$. Split at the two cap crossings when present. On each
++remaining interval the total is bounded above by a maximum of affine
++functions, since the even mass can also be sent to either endpoint.
++Its maximum occurs at an endpoint. An uncapped row at a node where
++one cap is already met dominates all the capped possibilities at that
++node. A capped crossing preserves the interpolated value of slot 80.
++This argument recovers $x$ before any rounding and permits either sign
++of the offset because the entry $-T_e$ is represented exactly.
+ 
+ The bounds above can all be evaluated using directed rational
+ arithmetic. In \texttt{Wave.py} the sine and cosine series are
+@@ -4290,6 +4445,18 @@
+ used by the anchors provided the indicated integer and interval
+ tests pass on the specified tables. No uniform degree bound on $g$
+ was assumed.
++\paragraph{The two limiting layers.}
++After the decaying terms have been removed, $J=F=\alpha_d=0$ for
++$d>K$ in the tail form. Completing the square leaves no outgoing
++edge from $K+1$. Its incoming diagonal transfer is nonnegative and
++its incoming squared edge only decreases the pivot. Hence the checked
++pivot at $K+1$ bounds the isolated diagonal of the same parity at every
++later occurrence. The isolated representative at $K+2$ handles the other
++parity. For the discarded part, $a\le((N-1)/N)^2$ implies
++$a^2((d+2)/(d+1))^3\le1$ for $d\ge K+1$. This justifies the cubic
++weight in the $J_d$ estimate. The constant Walsh component of $Lg$
++equals $w$, so the nonconstant squared norm is $w-w^2$. All lower
++weight endpoints here exceed $1/2$.
+ 
+ \subsection{Fourth-moment restrictions in the earlier tables}\label{subsec:quarticfloors}
+ 
