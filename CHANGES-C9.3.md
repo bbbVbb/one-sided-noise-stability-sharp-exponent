@@ -1,0 +1,9 @@
+# Changes from C9.2 to C9.3
+
+**Fangge Cui · 16 December 2026 · Revised preprint**
+
+* The upper obstruction is stated independently. The matching comparison and its equality classification retain explicit hypotheses. Section 8 gives the direction of inference and identifies the historical record.
+* Appendix B no longer contains the embedded editing instruction. Appendix C requires the entire affine span. Appendix E gives a per-leaf replay entry. Appendix F specifies the raw integer increments to slots 0 and 15 and the separate charge ceiling.
+* `Critical9/Critical8/thirdref/ContactAffine.py` checks the left endpoint against 4500. Its right endpoint and positive margin tests are retained. `checks/affine.py` includes positive and negative regression inputs. `Critical9/Critical8/pairref/mid_check.py` asserts the .75 height on the actual grid and prints three labeled nodes. The old rows, scripts consuming the original logs, point multipliers and logs are unchanged.
+* `checks/` supplies a second contact calculation, a rational spectral calculation, direct integrals, the joint-price reconstruction, the compact traversal and receipt checks. `indices/FOLD.tsv` records exact joint components. `indices/USE.tsv` names the selected joins. `indices/ROUTE.tsv` aligns all 285 identifiers. [RESULTS.md](RESULTS.md) distinguishes complete commands, partial checks and remaining obligations.
+* `evidence/C92-inventory.txt` reproduces the original internal inventory. `evidence/C92-source.txt` identifies the original archive. `evidence/new/` contains new calculation records only. The original C9.2 command ledger remains unchanged, including evidence for the previous versions of modified programs. `verify.py` retains its command ordering. Manifests were regenerated for this revision. No signing key or prior signature is attached.

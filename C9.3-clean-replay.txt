@@ -1,0 +1,263 @@
+python -B -X utf8 verify.py index exit 0
+PASS SHA256SUMS 1942 files in C9.3
+PASS FILES.sha256 1796 files in Critical9
+PASS SHA256SUMS 409 files in Round5
+PASS ledger labels, rounding and interval geometry. Stored margins only.
+PASS indices for 164 anchors, 46 arcs, 8 Max inputs, 35 pieces and 590 parent uses.
+
+python -B -X utf8 verify.py quick exit 0
+PASS SHA256SUMS 1942 files in C9.3
+PASS FILES.sha256 1796 files in Critical9
+PASS SHA256SUMS 409 files in Round5
+PASS ledger labels, rounding and interval geometry. Stored margins only.
+PASS indices for 164 anchors, 46 arcs, 8 Max inputs, 35 pieces and 590 parent uses.
+RUN quick 1 . shortcut.py
+2250_2550_0_7200_0_7500.json floor lower, ceil upper, floor gap (1e-9) 49970642 14827834 35142808
+
+2550_2850_0_7200_0_7500.json floor lower, ceil upper, floor gap (1e-9) 61575299 19380487 42194813
+
+2850_3150_0_7200_0_7500.json floor lower, ceil upper, floor gap (1e-9) 71190140 25543766 45646374
+
+3150_3400_0_7200_0_7500.json floor lower, ceil upper, floor gap (1e-9) 82990681 32254341 50736341
+
+3400_3650_0_7200_0_7500.json floor lower, ceil upper, floor gap (1e-9) 90324284 40811710 49512574
+
+3650_3850_0_7200_0_7000.json floor lower, ceil upper, floor gap (1e-9) 43812697 37721805 6090892
+
+3850_4000_0_7200_0_7000.json floor lower, ceil upper, floor gap (1e-9) 57898621 43451177 14447445
+
+PASS conditional stationary test on [.225,.4] for .44<=w<=.685, m<=.60
+
+
+RUN quick 2 . verify_middle.py Critical9/Critical8
+19/40 upper 2786507/48000000 net at least 9/125 gap 669493/48000000
+
+4987/10000 upper 5579003599/100000000000 net at least 61/1000 gap 520996401/100000000000
+
+13/25 upper 17707685371/400000000000 net at least 231/5000 gap 772314629/400000000000
+
+27/50 upper 656413/15000000 net at least 23/500 gap 33587/15000000
+
+14/25 upper 24799/600000 net at least 211/5000 gap 521/600000
+
+PASS conditional short estimate on [.45,.56], 25 derivative tables
+
+
+RUN quick 3 Critical9/auditglobal9 contact9.py
+p interval [249,252]/1000; min curvature x1e6 >= 3845447
+
+p0 left/right oriented slopes x1e60 >= 4304 4306
+
+b0 min gap, b1 point deficit x1e80 >= 862988453467864472 693806098867866616
+
+Exterior closed cells 62 {'slope': 1, 'value-slope': 60, 'curvature': 1}
+
+PASS. Unique internal contact for the signed-majority comparison only.
+
+
+RUN quick 4 Critical9/auditglobal9 mid.py --both
+Fixed ledger
+
+box 0 490 6100 6300 arcs 10 min overlap x1e6 1620
+
+box 0 490 6300 6500 arcs 10 min overlap x1e6 250
+
+box 490 550 6190 6500 arcs 7 min overlap x1e6 1400
+
+box 520 550 6500 6790 arcs 7 min overlap x1e6 1620
+
+box 550 600 6400 6650 arcs 6 min overlap x1e6 3300
+
+box 550 600 6650 6850 arcs 6 min overlap x1e6 1570
+
+points 34 leaves 3701032 arcs 46 new minimum slack floor x1e12 1165183
+
+Checking global coverage with inherited and ordinary inputs
+
+prefixes 5/4 67/40 33/16 7619/3200 16877/6400 73539/25600
+
+inherited boxes 30 archived contact anchors 15
+
+smallw9 boxes 5
+
+pair9 boxes 36
+
+exact 3D cells 1380 gaps 0
+
+PASS conditional on the point, curve and ordinary theorem inputs.
+
+Extra comparison only: old left arm at a650 before enlargement, floor x1e12 805483
+
+Independent assembly
+
+box 0 490 6100 6300 arcs 10 min overlap x1e6 1620
+
+box 0 490 6300 6500 arcs 10 min overlap x1e6 250
+
+box 490 550 6190 6500 arcs 7 min overlap x1e6 1400
+
+box 520 550 6500 6790 arcs 7 min overlap x1e6 1620
+
+box 550 600 6400 6650 arcs 6 min overlap x1e6 3430
+
+box 550 600 6650 6850 arcs 6 min overlap x1e6 1590
+
+points 34 leaves 3701032 arcs 46 new minimum slack floor x1e12 1165183
+
+Checking global coverage with inherited and ordinary inputs
+
+prefixes 5/4 67/40 33/16 7619/3200 16877/6400 73539/25600
+
+inherited boxes 30 archived contact anchors 15
+
+smallw9 boxes 5
+
+pair9 boxes 36
+
+exact 3D cells 1380 gaps 0
+
+PASS conditional on the point, curve and ordinary theorem inputs.
+
+PASS both assemblies on the same six closed boxes.
+
+
+PASS quick 1 4 of 4 invocations
+Only the requested arithmetic checks have run. See README.md for the mathematical dependencies.
+
+python -B -X utf8 verify.py joins --first 2 --last 2 exit 0
+PASS SHA256SUMS 1942 files in C9.3
+PASS FILES.sha256 1796 files in Critical9
+PASS SHA256SUMS 409 files in Round5
+PASS ledger labels, rounding and interval geometry. Stored margins only.
+PASS indices for 164 anchors, 46 arcs, 8 Max inputs, 35 pieces and 590 parent uses.
+RUN joins 2 Critical9/Critical8/thirdref ContactAffine.py
+d .245 .250 w<= .619 key 630 range 4250 5600
+
+d .225 .245 w<= .619 key 630 range 4250 7280
+
+d .220 .225 w<= .640 key 630 range 4250 5600
+
+d .210 .220 w<= .640 key 630 range 4250 5600
+
+d .200 .215 w<= .640 key 640 range 4250 7430
+
+PASS conditional on Pair.md archived inputs
+
+
+PASS joins 2 2 of 4 invocations
+Only the requested arithmetic checks have run. See README.md for the mathematical dependencies.
+
+python -B -X utf8 verify.py branches --first 30 --last 30 exit 0
+PASS SHA256SUMS 1942 files in C9.3
+PASS FILES.sha256 1796 files in Critical9
+PASS SHA256SUMS 409 files in Round5
+PASS ledger labels, rounding and interval geometry. Stored margins only.
+PASS indices for 164 anchors, 46 arcs, 8 Max inputs, 35 pieces and 590 parent uses.
+RUN branches 30 Critical9/Critical8/pairref mid_above.py
+NODES 4000 7500 7700 11000000 3900520 3745321
+
+1850 1875 4172 12 399 7810 (4108, 4120) 11000000 3745321
+
+NODES 4000 7500 7700 11000000 3918270 3765546
+
+1875 1900 4198 15 339 46338 (4045, 4060) 11000000 3765546
+
+PASS w>=.695; units 10^-13
+
+
+PASS branches 30 30 of 46 invocations
+Only the requested arithmetic checks have run. See README.md for the mathematical dependencies.
+
+python -B -X utf8 checks/contact.py exit 0
+curvature >= 3845447 *10^- 6
+-left >= 4304 *10^- 60
+right >= 4306 *10^- 60
+min b0 >= 862988453467864472 *10^- 80
+-value b1 >= 693806098867866616 *10^- 80
+exterior [slope, curvature, Taylor] [1, 0, 13] [0, 1, 14]
+K(9.86135,1-2p0) -8.304968810071560776568232254907558496207127522801458102657703803128323620858696170204900000001E-10 -8.304968810071560776568232254907558496207127522801458102657703803128323620858696170142999999999E-10
+
+python -B -X utf8 checks/affine.py exit 0
+PASS 2 accepted, 5 rejected, including the former 5000 boundary
+
+python -B -X utf8 checks/route.py exit 0
+C9.2 files identical 1817 of 1826 differences ['Critical9/Critical8/pairref/mid_check.py', 'Critical9/Critical8/thirdref/ContactAffine.py', 'Critical9/FILES.sha256', 'Cui-Upper-C9.2.pdf', 'Cui-Upper-C9.2.tex', 'NOTICES.md', 'PATHS.md', 'README.md', 'verify.py']
+PASS 285 command links, fresh direct commands 71 extra runs 25
+unreplayed open entries branches4
+selected 116 bounded leaves 12578004
+
+python -B -X utf8 checks/joins.py exit 0
+PASS old12 intervals 254 minimum 2573707257673
+PASS branches1 intervals 1022 minimum 1069329260480
+PASS original 57 endpoint rows and 24+14 parent spans
+PASS 40 barriers. Minimum actual .75 height in 1e-9 units 3900520
+PASS 5 affine sweeps and 36 starting labels, conditional on the right-hand bounds
+
+python -B -X utf8 checks/receipts.py exit 0
+PASS Max points 9 including the 8 small-weight points and both .75 starts. Leaves 970560
+PASS five-bit outer shell assembled from full space and price batches. Leaves 407178, intervals 1406
+PASS threshold gate receipt fields
+
+python -B -X utf8 checks/parents.py exit 0
+PASS 35 two-slice repricings bound to fresh parent logs
+PASS Proof49Low 34 rows, leaves 4403
+PASS low-weight first ten spans [(2250, 2550), (2550, 2850), (2850, 3150), (3150, 3400), (3400, 3550), (3550, 3650), (3650, 3850), (3850, 3925), (3925, 3962), (3962, 4000)]
+PASS each of the two-slice ODE parent uses has a verified file
+PASS lift receipts and three ordinary comparisons, conditional on the stated physical rows
+
+python -B -X utf8 checks/spectra.py exit 0
+PASS tables, finite, tail, limiting parities 164 5904 8784 328
+
+python -B -X utf8 checks/transfer.py exit 0
+Counter({('parent', 'point'): 130, ('trees', 'point'): 34, ('branches', 'open'): 33, ('old', 'open'): 24, ('old', 'follow-up'): 16, ('branches', 'follow-up'): 11, ('audit', 'same-command'): 11, ('curves', 'same-command'): 6, ('old', 'reduced'): 5, ('quick', 'reduced'): 4, ('joins', 'reduced'): 4, ('ordinary', 'same-command'): 2, ('old', 'same-command'): 1, ('branches', 'reduced'): 1, ('branches', 'same-command'): 1, ('ordinary', 'reduced'): 1, ('audit', 'reduced'): 1})
+positive rounding counts Counter({'8': 94, '9': 23})
+[0, 490, 6100, 6300] 20 overlap E5 162 min slack E12 (2200423, 'Blade/a660', 1) failures using cap 18
+[0, 490, 6300, 6500] 20 overlap E5 25 min slack E12 (1165183, 'Blade/by612', 1) failures using cap 18
+[490, 550, 6190, 6500] 14 overlap E5 140 min slack E12 (15800333, 'Forge/f12p', 1) failures using cap 13
+[520, 550, 6500, 6790] 14 overlap E5 162 min slack E12 (6102841, 'Forge/f12t', -1) failures using cap 13
+[550, 600, 6400, 6650] 12 overlap E5 330 min slack E12 (9128518, 'Forge/h3q', 1) failures using cap 11
+[550, 600, 6650, 6850] 12 overlap E5 157 min slack E12 (7819390, 'Forge/h34s', 1) failures using cap 11
+[0, 490, 6600, 6710] 26 overlap E5 34 min slack E12 (4003, 'Six/p660', 1) failures using cap 0
+[0, 395, 6500, 6600] 28 overlap E5 81 min slack E12 (4560495, 'Peak/ps535', -1) failures using cap 0
+[395, 490, 6500, 6600] 28 overlap E5 89 min slack E12 (3517721, 'Peak/pb615', 1) failures using cap 0
+[490, 520, 6500, 6740] 30 overlap E5 109 min slack E12 (2411577, 'Wide/ww595', 1) failures using cap 0
+short direct (4398173226, 'Block/cb56', 1, False)
+short direct (5117413429, 'Block/ca56', 1, False)
+short direct (6985067395, 'Gain/fa56', 1, False)
+short direct (5857511564, 'Gain/fb56', 1, False)
+short direct (6236926175, 'Gain/fc56', 1, False)
+bridge floor E12 9160601969
+bridge floor E12 7237311053
+bridge floor E12 8049747287
+selected Blade/a578 Blade/a612 Blade/a630 Blade/a650 Blade/a660 Blade/ax595 Blade/b630 Blade/b650 Blade/b660 Blade/by577 Blade/by595 Blade/by612 Blade/j672 Blade/j685 Blade/j710 Blade/j735 Block/ba52 Block/ba54 Block/bb54 Block/ca56 Block/cb52 Block/cb56 Block/ma Block/mb Block/mc Block/md Echo/ea588 Echo/eb575 Echo/eb580 Echo/ex630 Echo/ex655 Forge/f12p Forge/f12r Forge/f12s Forge/f12t Forge/f12z Forge/g1m Forge/g1n Forge/g2m Forge/g2n Forge/h34s Forge/h34t Forge/h34z Forge/h3m Forge/h3n Forge/h3q Forge/h4m Forge/h4n Forge/h4q Gain/fa54 Gain/fa56 Gain/fb54 Gain/fb56 Gain/fc54 Gain/fc56 Gain/ga52 Gain/gb52 Gain/gc52 Gain/na Gain/nb Gain/nc Gain/oa Gain/ob Gain/oc High/h680 High/h740 High/h770 High/hs710 Link/lx505 Link/lx575 Link/lx586 Link/lx605 Link/lx662 Link/lx675 Peak/e595 Peak/hx670 Peak/hx710 Peak/hx740 Peak/hx770 Peak/hy685 Peak/pa575 Peak/pa605 Peak/pa615 Peak/pa660 Peak/pb605 Peak/pb615 Peak/pb660 Peak/pc595 Peak/ps535 Peak/ps555 Peak/ps650 Six/p52 Six/p555 Six/p595 Six/p635 Six/p660 Six/q475 Six/q535 Six/q650 Six/r500 Six/r575 Six/r585 Six/r605 Six/r615 Wide/ww487 Wide/ww525 Wide/ww540 Wide/ww555 Wide/ww595 Wide/ww615 Wide/ww630 Wide/ww650 Wide/ww685 Wide/ww710 Wide/ww740 Wide/ww750
+distinct direct uses 116 Counter({'Forge': 18, 'Peak': 17, 'Blade': 16, 'Gain': 15, 'Six': 13, 'Wide': 12, 'Block': 10, 'Link': 6, 'Echo': 5, 'High': 4})
+
+python -B -X utf8 checks/fold.py Blade/by612 Six/p660 Forge/h3m exit 0
+PASS Blade/by612 planes 3878 slots -2688615466 305731635376 0 rays 6
+PASS Forge/h3m planes 944 slots -2464751984 285994291809 0 rays 6
+PASS Six/p660 planes 1065 slots 6252938691 474688307617 0 rays 6
+
+python -B -X utf8 checks/leaves.py Blade/by612 --cut 0 17 --trace ../trace.tsv exit 0
+memory 17.675 18.451
+verified 0 17 961 961 0 6381738 260 4a971d9908a2ec312710438b520f8867cda5382981500f028b4a3e46dfacb205
+PASS compact only Blade/by612 cuts 1 leaves 961 full False
+
+python -B -X utf8 checks/replay.py ../rerun affine branches30 exit 0
+START affine
+Exited 0 affine byte-identical stdout True
+START branches30
+Exited 0 branches30 byte-identical stdout True
+Inspect the numerical fields. Timing and memory lines can differ.
+
+python -B -X utf8 checks/replay.py ../rerun affine branches30 exit 0
+Previously recorded here affine
+Previously recorded here branches30
+Inspect the numerical fields. Timing and memory lines can differ.
+
+python -B -X utf8 verify.py index exit 0
+PASS SHA256SUMS 1942 files in C9.3
+PASS FILES.sha256 1796 files in Critical9
+PASS SHA256SUMS 409 files in Round5
+PASS ledger labels, rounding and interval geometry. Stored margins only.
+PASS indices for 164 anchors, 46 arcs, 8 Max inputs, 35 pieces and 590 parent uses.
+
