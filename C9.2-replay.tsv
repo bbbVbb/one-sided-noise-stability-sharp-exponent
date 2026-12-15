@@ -1,0 +1,286 @@
+stage	ordinal	initial	at_cutoff	key_or_group	record_sha256	command
+quick	1	reduced	reduced	Q	61854d10e2240337a860caa15e30d1992c322f99de53ba5b96ea0d1f122d2981	quick 1 . python -B shortcut.py
+quick	2	reduced	reduced	Q	61854d10e2240337a860caa15e30d1992c322f99de53ba5b96ea0d1f122d2981	quick 2 . python -B verify_middle.py Critical9/Critical8
+quick	3	reduced	reduced	Q	61854d10e2240337a860caa15e30d1992c322f99de53ba5b96ea0d1f122d2981	quick 3 Critical9/auditglobal9 python -B contact9.py
+quick	4	reduced	reduced	Q	61854d10e2240337a860caa15e30d1992c322f99de53ba5b96ea0d1f122d2981	quick 4 Critical9/auditglobal9 python -B mid.py --both
+old	1	same-command	same-command	scalars	d84cf90e4beffa5e1f4b67c5013b8a620c006329c1967c3f36448ef6a5c3c3cb	old 1 Critical9/Critical8/Order98Round7/Checks/fundamental7 python -B scalars.py
+old	2	open	open			old 2 Critical9/Critical8/Order98Round7/Lower64/mid/Lower64/Audit python -B AmplitudeWide.py
+old	3	open	open			old 3 Critical9/Critical8/Order98Round7/Round6/Round5/auditlow python -B LowCold.py
+old	4	open	open			old 4 Critical9/Critical8/Order98Round7/Round6/Round5/auditlow python -B NearCold.py
+old	5	open	follow-up	o05.001	15f0dfe149fdde696df597f520c1b964019b6071b99039121512c504b7dad049	old 5 Critical9/Critical8/Order98Round7/Round6/Round5/high python -B HighTen.py
+old	6	open	follow-up	o06.001	601d5d4c6faa1f6d52c44081fb2260e32306d50c7672d4f4cd04f36ce8367404	old 6 Critical9/Critical8/Order98Round7/Round6/Round5/upper/Upper python -B wide.py
+old	7	open	follow-up	o07.001	ef858763624fa99037c58c037c75dfe44356fd92e8f03ceb745f28231a4b6807	old 7 Critical9/Critical8/Order98Round7/Round6/Round5/upper/Upper python -B check.py
+old	8	open	open			old 8 Critical9/Critical8/Order98Round7/Round6/Round5/out/Low python -B verify.py
+old	9	open	open			old 9 Critical9/Critical8/Order98Round7/Round6/Round5/lead/band python -B checkband.py
+old	10	open	open			old 10 Critical9/Critical8/Order98Round7/Round6/Round5/critical python -B contact.py
+old	11	open	open			old 11 Critical9/Critical8/Order98Round7/Round6/Round5/critical python -B join.py
+old	12	open	open			old 12 Critical9/Critical8/Order98Round7/Round6/Round5/major/ten python -B verify.py
+old	13	open	open			old 13 Critical9/Critical8/Order98Round7/Round6/Round5/hunt/freeze python -B Weighted.py
+old	14	open	open			old 14 Critical9/Critical8/Order98Round7/Round6/Round5/hunt/extensions/freeze python -B BoundFinal.py
+old	15	reduced	reduced	S	54e515357cc6280625a84753d8645cfd0f033e17fc7e9668f828ecbaefb6cb74	old 15 Critical9/Critical8/Order98Round7/Prior/independent7 python -B head_check.py ../../Round6
+old	16	reduced	reduced	S	54e515357cc6280625a84753d8645cfd0f033e17fc7e9668f828ecbaefb6cb74	old 16 Critical9/Critical8/Order98Round7/Round6/Heads/heads/Sharp python -B test.py S2_475000_500000_672912_0.json
+old	17	reduced	reduced	H	ba40647864a62e94ec024af930e2ead911702beb05bd8b55b1f5c59f604f1808	old 17 Critical9/Critical8/Order98Round7/Round6/Round5/cap/Middle python -B first.py
+old	18	open	open			old 18 Critical9/Critical8/Order98Round7/Round6/Heads/heads/Spread python -B check.py
+old	19	open	open			old 19 Critical9/Critical8/Order98Round7/Round6/Round5/near python -B Cap.py
+old	20	open	open			old 20 Critical9/Critical8/Order98Round7/Round6/Round5/near python -B near10.py
+old	21	open	open			old 21 Critical9/Critical8/Order98Round7/Round6/Round5/near python -B bridge.py
+old	22	open	open			old 22 Critical9/Critical8/Order98Round7/Round6/Round5/near/ends python -B level.py
+old	23	open	open			old 23 Critical9/Critical8/Order98Round7/Round6/Round5/near/ends python -B vends.py
+old	24	open	open			old 24 Critical9/Critical8/Order98Round7/Round6/Round5/near/ends python -B vga.py
+old	25	open	open			old 25 Critical9/Critical8/Order98Round7/Round6/Round5/near/ends python -B vgext.py
+old	26	open	open			old 26 Critical9/Critical8/Order98Round7/Round6/Round5/near/ends python -B vhalf.py
+old	27	open	open			old 27 Critical9/Critical8/Order98Round7/Round6/Round5/mid/ProofMid python -B check.py
+old	28	open	open			old 28 Critical9/Critical8/Order98Round7/Round6/Round5/mid50/Verified630 python -B verify.py
+old	29	open	open			old 29 Critical9/Critical8/Order98Round7/Round6/Round5/mid50/Verified640 python -B verify.py
+old	30	open	open			old 30 Critical9/Critical8/Order98Round7/Round6/Mid/mid/Proof49Low python -B check.py
+old	31	reduced	reduced	L	c9e5384ad5d8cb5ae65771f119a81e2939d299b59988fb2562c9a629f74f739e	old 31 Critical9/Critical8/Order98Round7/Round6/Round5/out/G python -B verify.py
+old	32	open	follow-up	o32.001	e07fcde034c5ce9900154a2a74ba69807bb289cade7f16682578c7713fc9ff90	old 32 Critical9/Critical8/Order98Round7/Round6/Round5/out/GSharp python -B verify.py
+old	33	open	follow-up	o33.001	c1c14487befe8e757f2d0e33a74cac85d41da38172658ac6d0352f35fef5f33d	old 33 Critical9/Critical8/Order98Round7/Round6/Round5/out/GEdge python -B verify.py
+old	34	open	follow-up	o34.001	98ba3bcdb807f989259d96e7fea0fda46ec5e0218f051bece45a0b31c890d168	old 34 Critical9/Critical8/Order98Round7/Round6/Round5/upper/G python -B check.py
+old	35	open	open			old 35 Critical9/Critical8/Order98Round7/Round6/Round5/auditWinSpec python -B caps.py
+old	36	open	follow-up	o36.001	0c308abe8ed3e5bb2f8f354fd5ebeeb11aed49a810c2f3bf17c9d105eac0fc07	old 36 Critical9/Critical8/Order98Round7/Round6/Round5/center/Curvature python -B Check.py
+old	37	open	follow-up	o37.001	af80ecc696409a9608013ea724279b956ee6cea8eed975bd679a84b8ca016a0a	old 37 Critical9/Critical8/Order98Round7/Round6/Round5/Wide98/Left python -B cert.py
+old	38	open	follow-up	o38.001	d2cc99309eab2fba73a6612cf73aac32c88d1afcf82cf6329309af27d2b59e18	old 38 Critical9/Critical8/Order98Round7/Round6/Round5/Wide98/Left python -B extra.py
+old	39	open	follow-up	o39.001	8bbe1caa55704238748ce2114736a8f0a32be0cc01b71fa1d0db52cecaa51a25	old 39 Critical9/Critical8/Order98Round7/Round6/Small/small/Low61 python -B check.py
+old	40	open	follow-up	o40.001	70cb4dd96fe2799bdd467e1e0e6396b7ed47a72aea267f38e48d23a1d8780b33	old 40 Critical9/Critical8/Order98Round7/Round6/Low62/mid/Low62 python -B check.py
+old	41	open	follow-up	o41.001	040d581ebc0ef17dc39d299dbad3f83726121011c8b57df11b0fed11d2e4f7b8	old 41 Critical9/Critical8/Order98Round7/Round6/High/upper/LowBand python -B verify.py
+old	42	open	follow-up	o42.001	fbbcae2dbe3b1ac98aff34cd4699d30fe68d80e1c30ac01419506ba199db6977	old 42 Critical9/Critical8/Order98Round7/Round6/High/upper/LowPlus python -B verify.py
+old	43	open	follow-up	o43.001	9672d80d314bbcd14776b277ffa266d6e4cb3ec4522a4d86fda97fdc36decd89	old 43 Critical9/Critical8/Order98Round7/Round6/Plus/upper/LowCaps python -B verify.py
+old	44	open	follow-up	o44.001	f4aa5c64721830a7d1556201e839e7b6375fcb347495a9940f7ce66e8506697f	old 44 Critical9/Critical8/Order98Round7/Round6/End63/upper/BandEnd python -B verify.py
+old	45	open	follow-up	o45.001	0c5eef2c006ac14d6b9eadeee787c2829b9487c68ddd7c491a0d6907b9226bd9	old 45 Critical9/Critical8/Order98Round7/Round6/High/upper/Max python -B verify.py
+old	46	reduced	reduced	S	54e515357cc6280625a84753d8645cfd0f033e17fc7e9668f828ecbaefb6cb74	old 46 Critical9/Critical8/Order98Round7/Round6/Round5/near/ends python -B aextra.py
+branches	1	open	open			branches 1 Critical9/Critical8/major8/freeze python -B check8.py
+branches	2	open	open			branches 2 Critical9/Critical8/five8 python -B endpoints.py
+branches	3	open	open			branches 3 Critical9/Critical8/five8 python -B inner.py
+branches	4	open	open			branches 4 Critical9/Critical8/five8 python -B outer.py
+branches	5	open	open			branches 5 Critical9/Critical8/gates79 python -B final79.py 7 9
+branches	6	open	open			branches 6 Critical9/Critical8/gates79 python -B final79.py 11 13
+branches	7	open	open			branches 7 Critical9/Critical8/weighted8 python -B support.py
+branches	8	open	open			branches 8 Critical9/Critical8/weighted8 python -B orbit8.py
+branches	9	open	open			branches 9 Critical9/Critical8/weighted8 python -B joint8.py
+branches	10	open	open			branches 10 Critical9/Critical8/weighted8 python -B close8.py
+branches	11	open	open			branches 11 Critical9/Critical8/weightplus python -B gate.py
+branches	12	open	open			branches 12 Critical9/Critical8/weightplus python -B gate13.py
+branches	13	open	open			branches 13 Critical9/Critical8/weightplus python -B support_plus.py
+branches	14	open	follow-up	b14.001	f8ade715be442ad08427ae1a54adebcb7a6880196f40f8fcbbad30c8450a5066	branches 14 Critical9/Critical8/head8 python -B verify.py
+branches	15	open	follow-up	b15.001	5fe23b011d514b122a9202cdc0bd890708b51bc6551de4913ec96080571909c7	branches 15 Critical9/Critical8/far8 python -B bridge8.py
+branches	16	open	open			branches 16 Critical9/Critical8/far8 python -B harmonic.py
+branches	17	open	open			branches 17 Critical9/Critical8/far8 python -B harmonic20.py
+branches	18	open	open			branches 18 Critical9/Critical8/pair8/Proof python -B check.py
+branches	19	open	open			branches 19 Critical9/Critical8/far8 python -B join8.py
+branches	20	open	open			branches 20 Critical9/Critical8/far8 python -B boost8.py
+branches	21	open	open			branches 21 Critical9/Critical8/pairmid8/Proof python -B main.py
+branches	22	open	open			branches 22 Critical9/Critical8/pairref python -B mid_support.py
+branches	23	open	open			branches 23 Critical9/Critical8/pairref python -B mid_low.py
+branches	24	open	open			branches 24 Critical9/Critical8/pairref python -B mid_check.py 0 8
+branches	25	open	open			branches 25 Critical9/Critical8/pairref python -B mid_check.py 8 15
+branches	26	open	open			branches 26 Critical9/Critical8/pairref python -B mid_check.py 15 22
+branches	27	open	open			branches 27 Critical9/Critical8/pairref python -B mid_below.py 0 6
+branches	28	open	open			branches 28 Critical9/Critical8/pairref python -B mid_below.py 6 11
+branches	29	open	open			branches 29 Critical9/Critical8/pairref python -B mid_below.py 11 16
+branches	30	reduced	reduced	B	6acffac5f3da1ff2ab999c3aa17db427ec0cf6328e8010a112ac7c24a76e40b4	branches 30 Critical9/Critical8/pairref python -B mid_above.py
+branches	31	open	follow-up	b31.001	ccbe7d798cd058fba3880e07ac263103d21be2ad4c49caf7e88652d91f485ed1	branches 31 Critical9/Critical8/pairmid8/Upper python -B check.py
+branches	32	open	open			branches 32 Critical9/Critical8/pairref python -B impact60.py
+branches	33	open	open			branches 33 Critical9/Critical8/low8 python -B ordinary.py
+branches	34	open	follow-up	b34.001	622b545f3288f02df9d553caaf4276ee16b4b402f23f3d22d65a9b8ece6043b6	branches 34 Critical9/Critical8/low8 python -B extra.py
+branches	35	open	follow-up	b35.001	8b3eee7e7893aada7f1585d2608fa47b9a48f620881d338d930713b54f4e1633	branches 35 Critical9/Critical8/lowref python -B close.py
+branches	36	open	follow-up	b36.001	43928d5c589ec9f5a0f45c0eaaaaa6b2b8d61af23649830303c9cab74dc90177	branches 36 Critical9/Critical8/loww8/freeze python -B verify.py
+branches	37	open	follow-up	b37.001	c02dc18c1cc37b07dd3ca854b7cfd67e546b9083a391a098ef703cb6eba07ed1	branches 37 Critical9/Critical8/loww8/freeze61 python -B verify.py
+branches	38	open	follow-up	b38.001	b064a52819929732b55a3194d4d9378d17b77eb66399f7965f56ea178f40585f	branches 38 Critical9/Critical8/loww8/freeze62 python -B verify.py
+branches	39	open	follow-up	b39.001	43023046a36b270a4cc02e721edcbf0b2436e525e2eabb8e3cb6babf9b71aab4	branches 39 Critical9/Critical8/mix8 python -B verify.py
+branches	40	open	follow-up	b40.001	0949b905db58f1496ad51dc01ab386a9724df41619fc766d4d12a2b21d264bd8	branches 40 Critical9/Critical8/upper8/Proof python -B verify.py
+branches	41	same-command	same-command	lift	f306e6a897bbc02921cb8846b5d6e8561593ed9def66e04093525f6dd26ee1d6	branches 41 Critical9/Critical8/upper8/Lift/Proof python -B verify.py
+branches	42	open	follow-up	b42.001	abe1d5befe25bff1ad77bf1c10dbd37571dc418ea17fbe0f329a1e6e54679dfd	branches 42 Critical9/Critical8/upperref/Lift python -B partial.py
+branches	43	open	open			branches 43 Critical9/Critical8/smallgain python -B verify.py
+branches	44	open	open			branches 44 Critical9/Critical8/smallref python -B double_check.py
+branches	45	open	open			branches 45 Critical9/Critical8/upper8/WCost python -B Low.py
+branches	46	open	open			branches 46 Critical9/Critical8/pairmid8/Curve python -B check.py
+curves	1	same-command	same-command	r8verify	d30e6c8158ef85d6136f257eb7c4eed4ad7008c8177acf6d6d69fc9af621eedd	curves 1 Critical9/Critical8/third8 python -B verify.py
+curves	2	same-command	same-command	r8perturb	4da53e9ed0129448ac269de738a0f7f5393d1a7d10468960399a82802cabb9fa	curves 2 Critical9/Critical8/third8 python -B perturb.py
+curves	3	same-command	same-command	r8layers	872c67ba4f940ee75db4269852e3e2a3ef11c607339af62150534f5b15abca23	curves 3 Critical9/Critical8/thirdref python -B layers.py
+curves	4	same-command	same-command	r8power	593df1098b3a9dd8c9ed566fcc2f655f7cee249fb88a291308dce63459b70087	curves 4 Critical9/Critical8/thirdref python -B power.py
+curves	5	same-command	same-command	r8trans	5d9f022c973227972019605a4535315ebf517dce1e0143d08d8cd8db6bfbca8a	curves 5 Critical9/Critical8/thirdref python -B trans.py
+curves	6	same-command	same-command	cold_power	4035133eaa9a6af74c4f634752647cc303be8f13a817ef217018fa0a23dc61db	curves 6 Critical9/coldderive9 python -B powercold.py
+ordinary	1	same-command	same-command	sw_check	2dc1a0e99547fba1c473b4e9aeb69a21568eb3fa8b2071d896a307f79cf9be40	ordinary 1 Critical9/smallw9 python -B check.py
+ordinary	2	reduced	reduced	S	54e515357cc6280625a84753d8645cfd0f033e17fc7e9668f828ecbaefb6cb74	ordinary 2 Critical9/smallw9 python -B double.py
+ordinary	3	same-command	same-command	pair_verify	06eb895fb5d659c0605d60cda064c7e7996fa5302dd541b75d2b00fe9c0502a3	ordinary 3 Critical9/pair9 python -B verify.py
+parent	1	point	point	Six/p52	8069f7c91ab353ea585424cccc3673ea54ca0fe75bae20c7e8ea99dcd46e9b56	parent 1 Critical9 python -B parents.py Six/p52
+parent	2	point	point	Six/p555	2fdb913c5e777b9d007159d5e8a24fdd7a3f25211e6d324d623d4f6020e85f38	parent 2 Critical9 python -B parents.py Six/p555
+parent	3	point	point	Six/p595	fca53f1e71950b9f2460cc967b86451af980de926f0a38bb0f637b7ac8ea4348	parent 3 Critical9 python -B parents.py Six/p595
+parent	4	point	point	Six/p635	fa974368421799c0c84b7ab2a0d2c8b5f404e3c25b5694a5ba17162f6d488e94	parent 4 Critical9 python -B parents.py Six/p635
+parent	5	point	point	Six/p660	a380a81201a25257659d745aee12e4d620f2a4ac6f6399b5c5c071ea25bb0f9c	parent 5 Critical9 python -B parents.py Six/p660
+parent	6	point	point	Six/q475	6f44fe1cfc12fe86b3eb30a03b13cd88adb288994087480bbf30761e536dac6f	parent 6 Critical9 python -B parents.py Six/q475
+parent	7	point	point	Six/q535	8ef9784ab9e8698520ed7e59fe389abd67c450de26bc1caaa6aeced2c949f2cb	parent 7 Critical9 python -B parents.py Six/q535
+parent	8	point	point	Six/q650	07bf387a7ee48072bb6883b3041a00415836979dcf212fa5923cf7ba92052753	parent 8 Critical9 python -B parents.py Six/q650
+parent	9	point	point	Six/r500	5b9de0339ec0dae5e99d9e1ed7289a244dfb72b65ea834970c305a521f38dda4	parent 9 Critical9 python -B parents.py Six/r500
+parent	10	point	point	Six/r575	d29ded7c73834f14b063fa50dd2395b9b9841fb2f871e62c34917a07f09b93d0	parent 10 Critical9 python -B parents.py Six/r575
+parent	11	point	point	Six/r585	c2e6a2b731e3c27b2b693f3539a98f4cd2efa04c935fa05e845d93497fcdb5d3	parent 11 Critical9 python -B parents.py Six/r585
+parent	12	point	point	Six/r605	897a390c72ef2d563be7ed3fe32b3de32bfe18a5c2d175ac60dce94fc3b7c781	parent 12 Critical9 python -B parents.py Six/r605
+parent	13	point	point	Six/r615	070e0445d2075b8ef2d9b5037195a084b8627041531301d401103675f9af1623	parent 13 Critical9 python -B parents.py Six/r615
+parent	14	point	point	Six/s1	a0610350e89436ec42c27800cc918197f321c51da0e37a52e85cabc297feff5c	parent 14 Critical9 python -B parents.py Six/s1
+parent	15	point	point	Six/s2	ca4aedfedc94f4c0af12a15f54846cdb1b1f6536549f85f29adcf47946c3c6ef	parent 15 Critical9 python -B parents.py Six/s2
+parent	16	point	point	High/h680	34ef1c60795013508efe0edb9563f3ce13d1cd69701247111a6f0c127035f131	parent 16 Critical9 python -B parents.py High/h680
+parent	17	point	point	High/h740	e554dc4e3a309672d276d89589eff0f9649a8e75f7497909f5f3a07f53eff4d4	parent 17 Critical9 python -B parents.py High/h740
+parent	18	point	point	High/h770	fffda2741d58af6aedb53b00fd093e38fc4fc4366cd79da267ef7729a77e2a0a	parent 18 Critical9 python -B parents.py High/h770
+parent	19	point	point	High/hs710	55f63d2db720c3a4cb2485f3d82ff85960efacfe16c98c93244de456ffaaabfb	parent 19 Critical9 python -B parents.py High/hs710
+parent	20	point	point	Peak/e595	71056f25bc08427c6a9b5c21bfded7263c8276cba034096f6d2973d679d0ff46	parent 20 Critical9 python -B parents.py Peak/e595
+parent	21	point	point	Peak/hx670	542834609917a90966d6c542539cdf4af751b9378aa3f01ff49bf2996764d467	parent 21 Critical9 python -B parents.py Peak/hx670
+parent	22	point	point	Peak/hx710	b698f47a444c91befc8ccc32f3f63775f1010857b161ece71b1899c4b5c0756d	parent 22 Critical9 python -B parents.py Peak/hx710
+parent	23	point	point	Peak/hx740	a685fd618190ce61305c287757ac8be0edd18614fee112e16fdb3191f9d366b3	parent 23 Critical9 python -B parents.py Peak/hx740
+parent	24	point	point	Peak/hx770	71dd73ae1e63fe7291169affe85d29bd63529f73f3a6860a30eaae672120d9a5	parent 24 Critical9 python -B parents.py Peak/hx770
+parent	25	point	point	Peak/hy685	1e0a1f304354c220522b5d0f99a5059c65543a8c1180db5e3be2398b8379833d	parent 25 Critical9 python -B parents.py Peak/hy685
+parent	26	point	point	Peak/hy700	6069bebefb044d7e28175a7077b2dfa48b42a708d228558c136626499633d520	parent 26 Critical9 python -B parents.py Peak/hy700
+parent	27	point	point	Peak/hy730	d6e824214b92059514864dcdd3e1384444c741aa149c7692c4c00c43f51b22d4	parent 27 Critical9 python -B parents.py Peak/hy730
+parent	28	point	point	Peak/hy750	3eae3ffd98f769806475fdd6ca4d6d8a2f5399589c8dded727d4c5956a52b041	parent 28 Critical9 python -B parents.py Peak/hy750
+parent	29	point	point	Peak/pa575	9f6207ffd08598026dda210739eb4d77a71cf3f78f2a05488cc9183ae98ac376	parent 29 Critical9 python -B parents.py Peak/pa575
+parent	30	point	point	Peak/pa605	614c5a39cd34ab1278d65987bea07a00448619baa910d5caa3bfb78b1fa3661b	parent 30 Critical9 python -B parents.py Peak/pa605
+parent	31	point	point	Peak/pa615	f4b484956257dbc306c222e7f2c7cbcb3905270ee159474b2c85184255c99897	parent 31 Critical9 python -B parents.py Peak/pa615
+parent	32	point	point	Peak/pa660	0269fde307daeb9f2bbc1a06dfc71a6a4fb29d76d22b3db999c392b97abe04df	parent 32 Critical9 python -B parents.py Peak/pa660
+parent	33	point	point	Peak/pb605	ec7b10852c8a23e9e01b301d84f0e55223d85bb2136bc2eced127a723e363537	parent 33 Critical9 python -B parents.py Peak/pb605
+parent	34	point	point	Peak/pb615	229d4937ba41235563b40dbb608a56a584648e710c4c2618f0a7a8013d03dda6	parent 34 Critical9 python -B parents.py Peak/pb615
+parent	35	point	point	Peak/pb660	6a2b331af3292d7ce25b7c54ff77c14408ba643ce5a30c2217cc92516e80bd64	parent 35 Critical9 python -B parents.py Peak/pb660
+parent	36	point	point	Peak/pc498	10736c849d8087acf67032165b5bc2715d69429cb47e31c03012f48294bebffd	parent 36 Critical9 python -B parents.py Peak/pc498
+parent	37	point	point	Peak/pc595	7bdb2083537a407e0b4ca380e64be201475a05d80b18ef077220e7bbbc1bd386	parent 37 Critical9 python -B parents.py Peak/pc595
+parent	38	point	point	Peak/pe498	0d2ac64c498ab14ae26649fb448f30d2eaf6daf512f4d4df0bf11b85f49644c7	parent 38 Critical9 python -B parents.py Peak/pe498
+parent	39	point	point	Peak/ps535	80070b4a688a75d16d41ac7cbb5043b56fd1f4f8ab4add60c924ea7e6c7e05f3	parent 39 Critical9 python -B parents.py Peak/ps535
+parent	40	point	point	Peak/ps555	ffdfb372cfc85caf4549074170c4690f6ade3726c7d9dafc0adb9f536b0c08a0	parent 40 Critical9 python -B parents.py Peak/ps555
+parent	41	point	point	Peak/ps650	522e78fa4cedf8b68ce120243d81d92423436b2abba8fcb9ab792c9bc4441ea8	parent 41 Critical9 python -B parents.py Peak/ps650
+parent	42	point	point	Echo/ea588	3e19af42f4a9436b8a9fa49b74bed2de2c0785a6abe0b7f52cf1eadd16ebe480	parent 42 Critical9 python -B parents.py Echo/ea588
+parent	43	point	point	Echo/ea590	1a611ce68388e84294f58e1759fb60f09d34435a552a4a6281c547bf0d8257c6	parent 43 Critical9 python -B parents.py Echo/ea590
+parent	44	point	point	Echo/eb575	4a3139c24f20896a5a55ec2c6f0aace96a33a966053a97c189dc09e2c788046f	parent 44 Critical9 python -B parents.py Echo/eb575
+parent	45	point	point	Echo/eb580	9e833755236fe8c2776dd99154f1f4946596b71fb47d29f01986b35315796d9b	parent 45 Critical9 python -B parents.py Echo/eb580
+parent	46	point	point	Echo/eb632	529a8eae75807226283aa029c58a6661e12c15e38ebd34c714ec7f67783b8ab8	parent 46 Critical9 python -B parents.py Echo/eb632
+parent	47	point	point	Echo/ex630	7523392b17a1549ea28abd8f4dc177c3d29af10fd35d89f0959700f06ddc17e6	parent 47 Critical9 python -B parents.py Echo/ex630
+parent	48	point	point	Echo/ex655	04c760c048e4683108703ba00549d4e5a4fba09ef1b460c8bf6c102ef262f1b5	parent 48 Critical9 python -B parents.py Echo/ex655
+parent	49	point	point	Wide/ww487	452e5c19e09513ccc15455aaff4fd3c02f21b27a5587df0d54c6b284a97ae69d	parent 49 Critical9 python -B parents.py Wide/ww487
+parent	50	point	point	Wide/ww500	d3b076db0c1773616fc6569b4a520be1c977cf88e2e2bdb7fb8c35735295673c	parent 50 Critical9 python -B parents.py Wide/ww500
+parent	51	point	point	Wide/ww525	5aca62a6a3de336343fdfc45b5da04d1208ccdfa25c658d10c20ea52b2df6824	parent 51 Critical9 python -B parents.py Wide/ww525
+parent	52	point	point	Wide/ww540	f146a0df1be4723215d2464818faaaf149e41aa132fa82ce83c9ab0eea718416	parent 52 Critical9 python -B parents.py Wide/ww540
+parent	53	point	point	Wide/ww555	43a7ec56ac704212ba0e847c4d1e39285636800f27fbecbc0bd1a897a67825c6	parent 53 Critical9 python -B parents.py Wide/ww555
+parent	54	point	point	Wide/ww595	e6686fcaba3ecb06181c14190a1d9b240420696a11f636633437306d0c1c6409	parent 54 Critical9 python -B parents.py Wide/ww595
+parent	55	point	point	Wide/ww615	6108ada42b885d47a7ba93822c5ff5432c587e82d144329236021a22f29fb6b3	parent 55 Critical9 python -B parents.py Wide/ww615
+parent	56	point	point	Wide/ww630	a91c44e8a8a130c812420dff43126fa7b10e4e5cc776dcfebfe8c58adda7ea86	parent 56 Critical9 python -B parents.py Wide/ww630
+parent	57	point	point	Wide/ww650	82f3feae0430fce5c99dee37c89365ca0ac1bd99f31de571ff9ae6cdecd4538d	parent 57 Critical9 python -B parents.py Wide/ww650
+parent	58	point	point	Wide/ww685	4a825f5eee2687e03027e5ccc42f615a9304a9f7e9a522d0fb526be36daec12e	parent 58 Critical9 python -B parents.py Wide/ww685
+parent	59	point	point	Wide/ww710	c1cd3cea2f5bf2bd2598fe218fa3474729daa170c7acf0216eb6a43dc5b6bab2	parent 59 Critical9 python -B parents.py Wide/ww710
+parent	60	point	point	Wide/ww740	a972173e43763366a7566ce731aa71a1650a73790effe82e7556b875cd09d4d6	parent 60 Critical9 python -B parents.py Wide/ww740
+parent	61	point	point	Wide/ww750	ab1e7f57de55498b3531fcf422cfad6281c5dc1b0cce7d212df763250dc81561	parent 61 Critical9 python -B parents.py Wide/ww750
+parent	62	point	point	Link/lx505	12d6b3129ad65b349cdfe2acbe5f294d751ae480440ebc2ebd4ba1ce3f53353b	parent 62 Critical9 python -B parents.py Link/lx505
+parent	63	point	point	Link/lx575	e1fa73e4805560e81c5e1218871c77bf808f77f107a60dadf5f8cbaf6af640b4	parent 63 Critical9 python -B parents.py Link/lx575
+parent	64	point	point	Link/lx586	bc8be7d014c036730417f8a6b687af4fb69c9517c3c7697a509185305111e2b6	parent 64 Critical9 python -B parents.py Link/lx586
+parent	65	point	point	Link/lx605	e8315a2a7f8122b3620fc8da3bf1c5d7f4018da4536eab6baccf848086b3535c	parent 65 Critical9 python -B parents.py Link/lx605
+parent	66	point	point	Link/lx662	ad8a9dcf538d90d49021aaae79dc7a93e3fe236f97dd30fcf035012912fc1f61	parent 66 Critical9 python -B parents.py Link/lx662
+parent	67	point	point	Link/lx675	0cd2aba0ad6d0c3d1fc5dfbda67c68a4dcfe08470b495ed41319c75b1cdf4303	parent 67 Critical9 python -B parents.py Link/lx675
+parent	68	point	point	Link/lx685	d470504f5092bd91324a6e727826cee07c80c511081c36968cd432824dddfb4f	parent 68 Critical9 python -B parents.py Link/lx685
+parent	69	point	point	Link/lx710	130c6127b8f27d0e0132b7a16a3f215053efa62907fc700b00461144c2999528	parent 69 Critical9 python -B parents.py Link/lx710
+parent	70	point	point	Link/lx740	eb2eb1ac5f704fef19c735cf80548f614144cfe2fcef30769eea969ed7f1598e	parent 70 Critical9 python -B parents.py Link/lx740
+parent	71	point	point	Block/ba52	752d8de2e865719bc70efe93f382c1ca9e0ebc89b5f6f1095446fad993bef00d	parent 71 Critical9 python -B parents.py Block/ba52
+parent	72	point	point	Block/ba54	b6a697b9602f2ae1499b1076f5460d5a0088a0e506c8dcb325b5c68d4f916f71	parent 72 Critical9 python -B parents.py Block/ba54
+parent	73	point	point	Block/bb54	fa18feb8306b89248c0894fafcd2aa82eb27f81784a49af8f1abeb27df4d2fff	parent 73 Critical9 python -B parents.py Block/bb54
+parent	74	point	point	Block/bx350	e6fecf3605e81b72dd4542cd5aa407787bf1d6805d8b2a3be6e9e9df090f8793	parent 74 Critical9 python -B parents.py Block/bx350
+parent	75	point	point	Block/bx395	b1cc2419714a05a6379c82a50fbac3608887f1324db4491a0bd75f8e24a0eadf	parent 75 Critical9 python -B parents.py Block/bx395
+parent	76	point	point	Block/bx490	e4daab723b2b307a94ee6090302915fe269a4f2fd20590d0e818b66b810b202a	parent 76 Critical9 python -B parents.py Block/bx490
+parent	77	point	point	Block/by350	ea7ba6a2ea75f43b48c77b253e15efb730a78278fad89fa1ce79268a5287e7e8	parent 77 Critical9 python -B parents.py Block/by350
+parent	78	point	point	Block/ca56	46cf5a7b28940ab2deb22b310f1dc62136a3b3ffb55e4d46c49b750e631895dd	parent 78 Critical9 python -B parents.py Block/ca56
+parent	79	point	point	Block/cb52	8a4a7fa237fbd49bc43bf4a8520ef525c9bb6984dc665c891f5923cb7252baaf	parent 79 Critical9 python -B parents.py Block/cb52
+parent	80	point	point	Block/cb56	343f40c6c69d9e26d3deacd2ed091e5f6a50675d1c5be148c423fdd70b0ddb0b	parent 80 Critical9 python -B parents.py Block/cb56
+parent	81	point	point	Block/ki	eeb4de49638cade62f6a09d7ea5576b9291c083cfb41b49c60e4fc74d2cb3ac3	parent 81 Critical9 python -B parents.py Block/ki
+parent	82	point	point	Block/kj	ab5519d68caba15f05fbc34f537b376d1daaf375478989882e1494e9f7a9c1b6	parent 82 Critical9 python -B parents.py Block/kj
+parent	83	point	point	Block/kk	f979494eb920f2c8e9cc42d37b57229eba8b6b00a37938a07480dabe9be4bb6c	parent 83 Critical9 python -B parents.py Block/kk
+parent	84	point	point	Block/kl	298a4071bc3decc4fbe934c0e6da899120877b5f025431c5a934957138961bd6	parent 84 Critical9 python -B parents.py Block/kl
+parent	85	point	point	Block/km	0218989b755c72429c0bf1656ac2c4ba9cb63ba82ecd27c316ba78bf85d177e4	parent 85 Critical9 python -B parents.py Block/km
+parent	86	point	point	Block/kn	4fd8789d3263603ceed264e62fe5d60a170dd82aa17f2ee5f614e77670a640f8	parent 86 Critical9 python -B parents.py Block/kn
+parent	87	point	point	Block/ko	086b8f8d3ae38467d32fa81d2e0607d9816513eafde18c22b7bab986f4f64f8a	parent 87 Critical9 python -B parents.py Block/ko
+parent	88	point	point	Block/kp	8bb0823e7c753ad8bf212d618eed3f9cf817a7ff5a607865f62b0383fc2350d4	parent 88 Critical9 python -B parents.py Block/kp
+parent	89	point	point	Block/kq	a3d774f80e2588dcae3c74a9ec2fa707573a02b404b820ce7eb33c333d06614f	parent 89 Critical9 python -B parents.py Block/kq
+parent	90	point	point	Block/ma	18006ffa7d5cb84de0d7a83429e37034df9d9b73ad8ec0164d86835401162e2a	parent 90 Critical9 python -B parents.py Block/ma
+parent	91	point	point	Block/mb	57ebe6eeb72569f638ddb51e6aa9961db3e093c4672d5e5d51153e50efa7fc7e	parent 91 Critical9 python -B parents.py Block/mb
+parent	92	point	point	Block/mc	f7893dbf7b90f58e817640c3ac69942512cff4df86156f28772e3bab6889280c	parent 92 Critical9 python -B parents.py Block/mc
+parent	93	point	point	Block/md	ef0917ea9af0fe42195225619c0b8fcfed230670363a63ae486e9b96d18a57ed	parent 93 Critical9 python -B parents.py Block/md
+parent	94	point	point	Pulse/y395	3ec874b150bddf07d009016366e53df224d60296a4691c95ad7bc5c67ccc508c	parent 94 Critical9 python -B parents.py Pulse/y395
+parent	95	point	point	Pulse/y490	79117fe087f3238596e6a0703c0d31fa18e292cfd853ffbcb96fd16e3b9e5048	parent 95 Critical9 python -B parents.py Pulse/y490
+parent	96	point	point	Pulse/z350	a8e6abbcefc9925f90053933cabb2eca082d34342a86a09249b42d84cda8d720	parent 96 Critical9 python -B parents.py Pulse/z350
+parent	97	point	point	Pulse/z395	d676dd879f72b62fd6f8e950a89aa23447a0f6a9705b99d391e696bc34a0f574	parent 97 Critical9 python -B parents.py Pulse/z395
+parent	98	point	point	Pulse/z490	cc9530636f83dd61427213cc40612735abafd5c8bd957427937ed7d747ea9d0d	parent 98 Critical9 python -B parents.py Pulse/z490
+parent	99	point	point	Short/s525	e76cbf980347fd0e51a83a577e03132bb8065bd19b2740c6ec134b38be34e755	parent 99 Critical9 python -B parents.py Short/s525
+parent	100	point	point	Short/s526	69018534d26534075cf0237392ad62f38bc69557c0d03c41c9be328692d2bfdc	parent 100 Critical9 python -B parents.py Short/s526
+parent	101	point	point	Short/s555	89e974d4c6e285ad5983b002f89e63798ee63a71f78965c26e295186096e8fac	parent 101 Critical9 python -B parents.py Short/s555
+parent	102	point	point	Reach/rs556	1d40308fd9fc1d8a6716c30739706bb2b6a691e9ef141f77cd2ef52cf2e77644	parent 102 Critical9 python -B parents.py Reach/rs556
+parent	103	point	point	Reach/rs640	85ee4248fa581696d13b28cfbfab6bd1ca78da53530825a88d7ee087e59affa3	parent 103 Critical9 python -B parents.py Reach/rs640
+parent	104	point	point	Gain/fa54	8114eae211a61a50071980fbe0195845213d2155c1289a7665cabec3f9b98538	parent 104 Critical9 python -B parents.py Gain/fa54
+parent	105	point	point	Gain/fa56	93ee9b822c7b75e14a9432baba0e088f56d183b61fd5808c8cfeb9e357a8929a	parent 105 Critical9 python -B parents.py Gain/fa56
+parent	106	point	point	Gain/fb54	a12c4932d4ff46627b314174a7ba08506909ca9e662087a522ccf7cc5617857c	parent 106 Critical9 python -B parents.py Gain/fb54
+parent	107	point	point	Gain/fb56	cc1d4fc3b99c09c570edd2b4049ba83ca6e6bfa25c89afade39f6eaebb7a8642	parent 107 Critical9 python -B parents.py Gain/fb56
+parent	108	point	point	Gain/fc54	066c1ee1bf3a3a76892404f52734837d2dcbc3aa6da5f663ccea2e0911fc1a79	parent 108 Critical9 python -B parents.py Gain/fc54
+parent	109	point	point	Gain/fc56	6ba60a6907f3d6dbfcec76caa773947c48c842ef21d26c6abaf60e1d79d54655	parent 109 Critical9 python -B parents.py Gain/fc56
+parent	110	point	point	Gain/ga52	7ff28d0a0c91077dd99d1e84f0887a5780d3d54f202179b1d4fea69e2d8f8251	parent 110 Critical9 python -B parents.py Gain/ga52
+parent	111	point	point	Gain/gb52	5765307599be830852d2da09d74171e030e596162ea9882fcbd8b3f612f94f4a	parent 111 Critical9 python -B parents.py Gain/gb52
+parent	112	point	point	Gain/gc52	fc09b5d050e8d5481754c50d61faa2895e9a5d27b3b553c8f6359e7ca28a3f4f	parent 112 Critical9 python -B parents.py Gain/gc52
+parent	113	point	point	Gain/i56	456772c5d7a52e821ddd9e5142c9d8f0ccde6dfd1797bc1e3cbcfc227402148a	parent 113 Critical9 python -B parents.py Gain/i56
+parent	114	point	point	Gain/i58	54f1e97dea3ee7f632164e796f6445f1aecd947cdcec2c77d122899728ef16f0	parent 114 Critical9 python -B parents.py Gain/i58
+parent	115	point	point	Gain/i60	35dbfebab4ac09b684a1a66f74f5f2762e90a5145f38e866b7cc5083a3590917	parent 115 Critical9 python -B parents.py Gain/i60
+parent	116	point	point	Gain/j56	180416e4bc95a8c5406df499e3c691af67ba586d3639ae338aeadf3091d22df1	parent 116 Critical9 python -B parents.py Gain/j56
+parent	117	point	point	Gain/j58	9f050bdd3a2f020875fd2bfbc2681461590879b53c4494967bcf1601e8950e94	parent 117 Critical9 python -B parents.py Gain/j58
+parent	118	point	point	Gain/j60	70129436e88efaba78025f83072397bb57e7e4b91f6b60de9e2cb3e4e4a656b6	parent 118 Critical9 python -B parents.py Gain/j60
+parent	119	point	point	Gain/ka	8dc293485e6c917c6c750a99dad37084db205aade8efcf9d7c882a1e120db972	parent 119 Critical9 python -B parents.py Gain/ka
+parent	120	point	point	Gain/kb	23646ad91b40b52355524c0cac273cc4f35a13121fa301c69ac70236c044eb47	parent 120 Critical9 python -B parents.py Gain/kb
+parent	121	point	point	Gain/kc	8e5d7cb432b231a56ac358169f06f5f832c7be1e393b03763c9798885b80ecca	parent 121 Critical9 python -B parents.py Gain/kc
+parent	122	point	point	Gain/kd	5e8cbdef027b83520d58ace0497e781e8c8548c105810227ff48abb07afd3ebd	parent 122 Critical9 python -B parents.py Gain/kd
+parent	123	point	point	Gain/ke	9bd750368e500a504fc3a905e57e3ce4152c3eb475ec0cc91c73d7da37f3f6bb	parent 123 Critical9 python -B parents.py Gain/ke
+parent	124	point	point	Gain/kf	ca0b2e5a95a2127a12c7997a4fc4c89f94d7d617c06dbb2752ddd1663579020c	parent 124 Critical9 python -B parents.py Gain/kf
+parent	125	point	point	Gain/na	6ef20779f36842a31c523548247a95faca26c84786ae55992d7e2eeffc505c7f	parent 125 Critical9 python -B parents.py Gain/na
+parent	126	point	point	Gain/nb	25b22cb28af1075009eea44675b42b4117d8ba2e7cfad9467a6ad2d751d4effe	parent 126 Critical9 python -B parents.py Gain/nb
+parent	127	point	point	Gain/nc	a95e6095c696d0af45a19e12aa76663cd552f88e6eb15acab48f78d625f9ff88	parent 127 Critical9 python -B parents.py Gain/nc
+parent	128	point	point	Gain/oa	76ceb44f85ce4cc11aa42be523bb6baba5dcad7b7858a762b157ff854f9d47fd	parent 128 Critical9 python -B parents.py Gain/oa
+parent	129	point	point	Gain/ob	d677d25d02779306cde75e50b42c236176ccf6be94c5f89073bb21029fb22f95	parent 129 Critical9 python -B parents.py Gain/ob
+parent	130	point	point	Gain/oc	838329e2da1aef5bd23c90bf1e7f054b4768466f76d249658b7a6ef22f29fb51	parent 130 Critical9 python -B parents.py Gain/oc
+trees	1	point	point	Blade/a578	7511c5f76dd4639205ceaf76d32541d4e1feea3cb34c78f8cd808ca573ce8071	trees 1 Critical9 python -B trees.py Blade/a578
+trees	2	point	point	Blade/a612	0cbadc4ff7fec1369e2a33a2e49d35e56c6f5701f46d553ae9fe55e24a7ae81c	trees 2 Critical9 python -B trees.py Blade/a612
+trees	3	point	point	Blade/a630	2161ec41bfe9f8f887162cd2003aef3db398ddf4226bd7a989432ec952c5edcf	trees 3 Critical9 python -B trees.py Blade/a630
+trees	4	point	point	Blade/a650	75cff5aac8081a6c9731a5df7fb5805a8f90a9100dd54fed8b5c57dc8e035e23	trees 4 Critical9 python -B trees.py Blade/a650
+trees	5	point	point	Blade/a660	e4ffe8cba64df58afdd1e1a034abd9d1d09f3e5ebb9389acc26ffea6828bfb18	trees 5 Critical9 python -B trees.py Blade/a660
+trees	6	point	point	Blade/ax595	71629165f34b2805b24465abe77a2d49ac0199cfb157434aeb966e64f1cbfa9b	trees 6 Critical9 python -B trees.py Blade/ax595
+trees	7	point	point	Blade/b630	db5bdf0ca954e1691bdbdb949ac4f46700ec66d96d238fe8879cdfbf02d4bd8e	trees 7 Critical9 python -B trees.py Blade/b630
+trees	8	point	point	Blade/b650	069912a6f20d52efb9455cd0abddea0306f56a9dca8c774040675a9699def1b5	trees 8 Critical9 python -B trees.py Blade/b650
+trees	9	point	point	Blade/b660	a26839276844a9c148e56030df4d1aea5291ced59b0865100d1f1e0ed6961388	trees 9 Critical9 python -B trees.py Blade/b660
+trees	10	point	point	Blade/by577	678fe9b6a8f85b84787be4e20aab4e48d5ad5486c263e2bfb0a30159058883f5	trees 10 Critical9 python -B trees.py Blade/by577
+trees	11	point	point	Blade/by595	74b776db1a29d7d62c1d9b58b0ae69a0a5845db6dace36538ccad5db001803ec	trees 11 Critical9 python -B trees.py Blade/by595
+trees	12	point	point	Blade/by612	ad627b65756b69622832ffc2dc5263e4d0a0f4d0eed4a9e9286b17c54f9f8f89	trees 12 Critical9 python -B trees.py Blade/by612
+trees	13	point	point	Blade/j672	1450c52b688c5263003c8db687d377beb28f6b3e4119f9ca0e1fffe6c002856d	trees 13 Critical9 python -B trees.py Blade/j672
+trees	14	point	point	Blade/j685	9b524b991cbe2f351c0ae91281316d56ab1c585c55c204bb9b2a66b3e53069aa	trees 14 Critical9 python -B trees.py Blade/j685
+trees	15	point	point	Blade/j710	e81b168c1a81490ed2f8b03ade85333d07384c4a0bf33cff3a11f4119c470feb	trees 15 Critical9 python -B trees.py Blade/j710
+trees	16	point	point	Blade/j735	85fff3de3bc7b79ca0aaff9fdb0c22f893906d3421ef9053cac062b5338c659f	trees 16 Critical9 python -B trees.py Blade/j735
+trees	17	point	point	Forge/f12p	9e9522dbea12e9afee57a9a804b7df15589395c67b93bbdd850d10ab7377dfbe	trees 17 Critical9 python -B trees.py Forge/f12p
+trees	18	point	point	Forge/f12r	4c5cfef2438c1d9afdb1923e1823a932c9a1bbde939c0168f0c0446de2d13759	trees 18 Critical9 python -B trees.py Forge/f12r
+trees	19	point	point	Forge/f12s	b7d3154db07f35d883d828f729218f6abc3a3c7ba3b6431119bd7e445142434b	trees 19 Critical9 python -B trees.py Forge/f12s
+trees	20	point	point	Forge/f12t	ed2a4b68b265f2b8e2aab35bbeb23718e7c5c13f03048decc4656ee32fef41c7	trees 20 Critical9 python -B trees.py Forge/f12t
+trees	21	point	point	Forge/f12z	92477a6b79be9dd8d92b74ec3564555bb6b80a46b912ed245a94ada54a9cf66a	trees 21 Critical9 python -B trees.py Forge/f12z
+trees	22	point	point	Forge/g1m	4e6a6825fcee1a9ccb375367f95fedd93489b2fe9f6711fbf770f7d73c483af1	trees 22 Critical9 python -B trees.py Forge/g1m
+trees	23	point	point	Forge/g1n	00f6f3af6cd3ec4f2f83d123a885088e901430835908b915d70e226261a24096	trees 23 Critical9 python -B trees.py Forge/g1n
+trees	24	point	point	Forge/g2m	60da748834cb3841debd0fb6d0c25fb8dd3c9eb6f6fdd5cc94145cf173e56aa1	trees 24 Critical9 python -B trees.py Forge/g2m
+trees	25	point	point	Forge/g2n	5bab648ecbadea6a7fe128b1e8d9c3e95ebb6b7680abd37ee3b5d30a7742b868	trees 25 Critical9 python -B trees.py Forge/g2n
+trees	26	point	point	Forge/h34s	094abf46fdb069236a0a34173d223e6cc2b4a449856a317bdd2bef9e18438635	trees 26 Critical9 python -B trees.py Forge/h34s
+trees	27	point	point	Forge/h34t	b9a0035cf53004682d17018a162c525342ae2ea9e765a12ef3f204880fd70ac7	trees 27 Critical9 python -B trees.py Forge/h34t
+trees	28	point	point	Forge/h34z	eecb5b3e1419478948e5f8424384e1a2d07e418c7319ae57be434b4c35a98fde	trees 28 Critical9 python -B trees.py Forge/h34z
+trees	29	point	point	Forge/h3m	8eb01f08edb583ba35d00f10dbbaf299d60e0ee282d075d5486797da18b26663	trees 29 Critical9 python -B trees.py Forge/h3m
+trees	30	point	point	Forge/h3n	1f64e398417123cbf17997416922f8d5e90ba1965d4706f5ea07f6112eca261a	trees 30 Critical9 python -B trees.py Forge/h3n
+trees	31	point	point	Forge/h3q	8cb294cf513ea39c4018592cf64102570563f35ed0fa638bff270bc3ff3e099b	trees 31 Critical9 python -B trees.py Forge/h3q
+trees	32	point	point	Forge/h4m	3e53371fdf449934e0648a73db63da809a6725f0d4e99d5126cc4ea25b7adcbb	trees 32 Critical9 python -B trees.py Forge/h4m
+trees	33	point	point	Forge/h4n	5522a6b7b30231a30bf2d2dc09766915a1d6574bc056cb9345d724be50586129	trees 33 Critical9 python -B trees.py Forge/h4n
+trees	34	point	point	Forge/h4q	df4721ee06fbde9414a77b8ac7277c1ae204adb721fe44b4a0076803491022d9	trees 34 Critical9 python -B trees.py Forge/h4q
+joins	1	reduced	reduced	J	48237cd8eb7f0a951dee8c9e4655f3bf288b35b18603ed4974a9163c7d0b46f2	joins 1 Critical9/Critical8 python -B replay.py --joins --interior
+joins	2	reduced	reduced	J	48237cd8eb7f0a951dee8c9e4655f3bf288b35b18603ed4974a9163c7d0b46f2	joins 2 Critical9/Critical8/thirdref python -B ContactAffine.py
+joins	3	reduced	reduced	J	48237cd8eb7f0a951dee8c9e4655f3bf288b35b18603ed4974a9163c7d0b46f2	joins 3 Critical9/int9 python -B check.py --final
+joins	4	reduced	reduced	J	48237cd8eb7f0a951dee8c9e4655f3bf288b35b18603ed4974a9163c7d0b46f2	joins 4 Critical9 python -B replay.py
+audit	1	same-command	same-command	high_audit	265399995de074d921b620d4e366929019611a9ac7f5719bf2b42f73d9d2ac50	audit 1 Critical9/highref9 python -B audit.py
+audit	2	same-command	same-command	high_double	b3f3d776a51548b218a91c611c3f0baa201527f68fdd607c1ca4c086f66c2496	audit 2 Critical9/highref9 python -B doubleaudit.py
+audit	3	same-command	same-command	large_double	f90d8960ab52c3ca14334d444b415a4a63bf184724b2dfca1df0b635b17ea11e	audit 3 Critical9/large9 python -B double_audit.py
+audit	4	same-command	same-command	pair_square	31aed649ae11f5dd8a866268ac2cc6c0517bba6223a3e58d354ae200ee79fb6e	audit 4 Critical9/pairref9 python -B square.py
+audit	5	same-command	same-command	pair_review	40af056d3f6853a21f5bc07c05f468b1e7066c28ba4fa0e34062451047d8ecb4	audit 5 Critical9/pairref9 python -B review.py
+audit	6	same-command	same-command	future	6e11b420616ee1ba10a18774ea323c2fd7df34a6916ea304dedb1f4daf7d482e	audit 6 Critical9/bounds9 python -B future.py
+audit	7	same-command	same-command	base	0dd36e170ba1ee11060402132ab0a118169a957058db7183ca532f31148380e0	audit 7 Critical9/refcurve9 python -B base.py
+audit	8	same-command	same-command	cold_contact	70cbc6156322634d6e0cf9507eed39f39e1a5fead3162c6982a2ccf529528792	audit 8 Critical9/coldderive9 python -B contactcold.py
+audit	9	same-command	same-command	cold_arc	fe8c2de66a9b831554aeb1a3bb164978e6bdbaa8a10b418d3cfe14f66531ccfa	audit 9 Critical9/coldderive9 python -B arccold.py
+audit	10	same-command	same-command	attack	15bdc974356d702ae9fe257977a2a870588358ce59e111fe094e9f5c2a0658db	audit 10 Critical9/coldattack9 python -B contact_cold.py
+audit	11	same-command	same-command	release	494ec779fafd4ff012d1afd58178a2555d980263e66ee4c88c94374cd425f6b8	audit 11 Critical9/bladeref9 python -B release.py
+audit	12	reduced	reduced	S	54e515357cc6280625a84753d8645cfd0f033e17fc7e9668f828ecbaefb6cb74	audit 12 Critical9/forgeref9 python -B audit.py
